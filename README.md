@@ -6,4 +6,6 @@
 
 ## Обзор
 
-[Статьи, инструменты и наборы данных](review/literature.xlsx)
+В [обзоре](review/README.md) собраны статьи, инструменты Process Mining, наборы данных и методы объединения событий в трассы.
+
+[Дополнительные материалы на Google Диске](https://drive.google.com/drive/folders/1hhIjDdlAouX7xs_51yRQAAoEQnPjiBam?usp=sharing)
