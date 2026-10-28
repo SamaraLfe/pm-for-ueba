@@ -9,3 +9,11 @@
 В [обзоре](review/README.md) собраны статьи, инструменты Process Mining, наборы данных и методы объединения событий в трассы.
 
 [Дополнительные материалы на Google Диске](https://drive.google.com/drive/folders/1hhIjDdlAouX7xs_51yRQAAoEQnPjiBam?usp=sharing)
+
+## DARPA 2000. Агрегация сетевых событий
+
+На журнале LLDOS 1.0 сравнили Alpha+ и Inductive Miner для трёх способов формирования трасс одного узла. Использовали окна в одну и пять минут, а также сеансы с перерывом между событиями до 30 секунд.
+
+На пятиминутных окнах Inductive Miner выявил 31 из 48 размеченных трасс, Alpha+ — 16 из 48. На 896 фоновых трассах модели дали 41 и 11 ложных тревог соответственно.
+
+[Код, данные и запуск](experiments/aggregation/) · [Интерактивный отчёт](https://samaralfe.github.io/pm-for-ueba/experiments/aggregation/report.html)
