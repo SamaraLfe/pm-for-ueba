@@ -32,4 +32,4 @@ google drive: [https://drive.google.com/drive/folders/1hhIjDdlAouX7xs_51yRQAAoEQ
 В отчёте представлены результаты обнаружения и локализации аномалий,
 проверка влияния метки на срабатывание и разбор трасс на сетях Петри.
 
-[Интерактивный отчёт](DARPA_detection_feature_experiment/report.html)
+[Открыть интерактивный отчёт в браузере](https://samaralfe.github.io/pm-for-ueba/DARPA_detection_feature_experiment/report.html)
