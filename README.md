@@ -17,3 +17,9 @@
 На пятиминутных окнах Inductive Miner выявил 31 из 48 размеченных трасс, Alpha+ — 16 из 48. На 896 фоновых трассах модели дали 41 и 11 ложных тревог соответственно.
 
 [Код, данные и запуск](experiments/aggregation/) · [Интерактивный отчёт](https://samaralfe.github.io/pm-for-ueba/experiments/aggregation/report.html)
+
+## DARPA 2000. Признаки сетевых обменов
+
+На тех же пятиминутных трассах проверили, как меняются решения Inductive Miner при уточнении меток по числу пакетов, длительности обмена или среднему размеру кадра.
+
+[Код, данные и запуск](experiments/features/) · [Интерактивный отчёт](https://samaralfe.github.io/pm-for-ueba/experiments/features/report.html)
