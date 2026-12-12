@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="366pt" height="169pt" viewBox="0.00 0.00 366.00 169.00" role="img" aria-label="Схема сети Петри balanced_bad_dos">
+<g id="balanced_bad_dos-graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 158.32)">
+<polygon fill="white" stroke="none" points="-10.8,10.8 -10.8,-158.32 354.83,-158.32 354.83,10.8 -10.8,10.8" />
+
+<g id="balanced_bad_dos-node1" class="node" data-node="n0">
+<title>n0</title>
+<ellipse fill="none" stroke="#4b5c68" cx="329.59" cy="-82.76" rx="10.44" ry="10.44" />
+<ellipse fill="none" stroke="#4b5c68" cx="329.59" cy="-82.76" rx="14.44" ry="14.44" />
+</g>
+
+<g id="balanced_bad_dos-node2" class="node" data-node="n1">
+<title>n1</title>
+<ellipse fill="none" stroke="#4b5c68" cx="10.44" cy="-82.76" rx="10.44" ry="10.44" />
+<text xml:space="preserve" text-anchor="middle" x="10.44" y="-77.51" font-family="Arial" font-size="15.00">●</text>
+</g>
+
+<g id="balanced_bad_dos-node3" class="node" data-node="n2">
+<title>n2</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M233.77,-147.52C233.77,-147.52 102.25,-147.52 102.25,-147.52 96.25,-147.52 90.25,-141.52 90.25,-135.52 90.25,-135.52 90.25,-112 90.25,-112 90.25,-106 96.25,-100 102.25,-100 102.25,-100 233.77,-100 233.77,-100 239.77,-100 245.77,-106 245.77,-112 245.77,-112 245.77,-135.52 245.77,-135.52 245.77,-141.52 239.77,-147.52 233.77,-147.52" />
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-127.51" font-family="Arial" font-size="15.00">in_UDP</text>
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-109.51" font-family="Arial" font-size="15.00">host_count_2s ≠ zero</text>
+</g>
+
+<g id="balanced_bad_dos-edge1" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#5c6974" d="M20.79,-86.01C26.07,-87.8 32.81,-90.01 38.88,-91.76 53.11,-95.87 68.32,-99.94 83.11,-103.73" />
+<polygon fill="#5c6974" stroke="#5c6974" points="82.28,-105.61 88.4,-105.08 83.28,-101.68 82.28,-105.61" />
+</g>
+
+<g id="balanced_bad_dos-node4" class="node" data-node="n3">
+<title>n3</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M285.15,-83.52C285.15,-83.52 50.88,-83.52 50.88,-83.52 44.88,-83.52 38.88,-77.52 38.88,-71.52 38.88,-71.52 38.88,-12 38.88,-12 38.88,-6 44.88,0 50.88,0 50.88,0 285.15,0 285.15,0 291.15,0 297.15,-6 297.15,-12 297.15,-12 297.15,-71.52 297.15,-71.52 297.15,-77.52 291.15,-83.52 285.15,-83.52" />
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-63.51" font-family="Arial" font-size="15.00">in_UDP</text>
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-45.51" font-family="Arial" font-size="15.00">host_count_2s = zero</text>
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-27.51" font-family="Arial" font-size="15.00">host_unique_sources_100 = 5_to_19</text>
+<text xml:space="preserve" text-anchor="middle" x="168.01" y="-9.51" font-family="Arial" font-size="15.00">host_same_src_port_100 = zero</text>
+</g>
+
+<g id="balanced_bad_dos-edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#5c6974" d="M20.71,-80.32C23.71,-79.53 27.35,-78.57 31.5,-77.47" />
+<polygon fill="#5c6974" stroke="#5c6974" points="31.85,-79.48 36.94,-76.04 30.81,-75.56 31.85,-79.48" />
+</g>
+
+<g id="balanced_bad_dos-edge2" class="edge">
+<title>n2-&gt;n0</title>
+<path fill="none" stroke="#5c6974" d="M246.03,-104.98C262.9,-100.74 280.65,-96.18 297.15,-91.76 300.83,-90.78 304.73,-89.69 308.5,-88.62" />
+<polygon fill="#5c6974" stroke="#5c6974" points="308.99,-90.59 314.01,-87.04 307.87,-86.69 308.99,-90.59" />
+</g>
+
+<g id="balanced_bad_dos-edge4" class="edge">
+<title>n3-&gt;n0</title>
+<path fill="none" stroke="#5c6974" d="M297.44,-74.76C301.42,-75.78 305.14,-76.73 308.52,-77.6" />
+<polygon fill="#5c6974" stroke="#5c6974" points="307.77,-79.51 313.9,-78.98 308.78,-75.57 307.77,-79.51" />
+</g>
+</g>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1195pt" height="199pt" viewBox="0.00 0.00 1195.00 199.00" role="img" aria-label="Схема сети Петри balanced_bad_r2l">
+<g id="balanced_bad_r2l-graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 188.32)">
+<polygon fill="white" stroke="none" points="-10.8,10.8 -10.8,-188.32 1184.27,-188.32 1184.27,10.8 -10.8,10.8" />
+
+<g id="balanced_bad_r2l-node1" class="node" data-node="n0">
+<title>n0</title>
+<ellipse fill="none" stroke="#4b5c68" cx="1159.03" cy="-88.76" rx="10.44" ry="10.44" />
+<ellipse fill="none" stroke="#4b5c68" cx="1159.03" cy="-88.76" rx="14.44" ry="14.44" />
+</g>
+
+<g id="balanced_bad_r2l-node2" class="node" data-node="n3">
+<title>n3</title>
+<ellipse fill="none" stroke="#4b5c68" cx="10.44" cy="-88.76" rx="10.44" ry="10.44" />
+<text xml:space="preserve" text-anchor="middle" x="10.44" y="-83.51" font-family="Arial" font-size="15.00">●</text>
+</g>
+
+<g id="balanced_bad_r2l-node6" class="node" data-node="n7">
+<title>n7</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M254.4,-155.52C254.4,-155.52 50.88,-155.52 50.88,-155.52 44.88,-155.52 38.88,-149.52 38.88,-143.52 38.88,-143.52 38.88,-102 38.88,-102 38.88,-96 44.88,-90 50.88,-90 50.88,-90 254.4,-90 254.4,-90 260.4,-90 266.4,-96 266.4,-102 266.4,-102 266.4,-143.52 266.4,-143.52 266.4,-149.52 260.4,-155.52 254.4,-155.52" />
+<text xml:space="preserve" text-anchor="middle" x="152.64" y="-135.51" font-family="Arial" font-size="15.00">in_TCP</text>
+<text xml:space="preserve" text-anchor="middle" x="152.64" y="-117.51" font-family="Arial" font-size="15.00">service_group = mail</text>
+<text xml:space="preserve" text-anchor="middle" x="152.64" y="-99.51" font-family="Arial" font-size="15.00">host_same_src_port_100 ≠ zero</text>
+</g>
+
+<g id="balanced_bad_r2l-edge7" class="edge">
+<title>n3-&gt;n7</title>
+<path fill="none" stroke="#5c6974" d="M21.08,-91.1C24.01,-91.81 27.52,-92.66 31.47,-93.62" />
+<polygon fill="#5c6974" stroke="#5c6974" points="30.94,-95.58 37.05,-94.97 31.89,-91.63 30.94,-95.58" />
+</g>
+
+<g id="balanced_bad_r2l-node7" class="node" data-node="n8">
+<title>n8</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M529.92,-101.52C529.92,-101.52 296.4,-101.52 296.4,-101.52 290.4,-101.52 284.4,-95.52 284.4,-89.52 284.4,-89.52 284.4,-12 284.4,-12 284.4,-6 290.4,0 296.4,0 296.4,0 529.92,0 529.92,0 535.92,0 541.92,-6 541.92,-12 541.92,-12 541.92,-89.52 541.92,-89.52 541.92,-95.52 535.92,-101.52 529.92,-101.52" />
+<text xml:space="preserve" text-anchor="middle" x="413.16" y="-81.51" font-family="Arial" font-size="15.00">out_TCP</text>
+<text xml:space="preserve" text-anchor="middle" x="413.16" y="-63.51" font-family="Arial" font-size="15.00">host_same_service_100 ≠ all</text>
+<text xml:space="preserve" text-anchor="middle" x="413.16" y="-45.51" font-family="Arial" font-size="15.00">service_group ≠ mail</text>
+<text xml:space="preserve" text-anchor="middle" x="413.16" y="-27.51" font-family="Arial" font-size="15.00">host_unique_sources_100 ≠ 5_to_19</text>
+<text xml:space="preserve" text-anchor="middle" x="413.16" y="-9.51" font-family="Arial" font-size="15.00">service_group ≠ web</text>
+</g>
+
+<g id="balanced_bad_r2l-edge9" class="edge">
+<title>n3-&gt;n8</title>
+<path fill="none" stroke="#5c6974" d="M20.76,-85.97C26.03,-84.5 32.77,-82.79 38.88,-81.76 117.16,-68.62 205.65,-60.96 276.82,-56.55" />
+<polygon fill="#5c6974" stroke="#5c6974" points="276.91,-58.58 282.58,-56.2 276.67,-54.52 276.91,-58.58" />
+</g>
+
+<g id="balanced_bad_r2l-node3" class="node" data-node="n2">
+<title>n2</title>
+<ellipse fill="none" stroke="#4b5c68" cx="413.16" cy="-127.76" rx="10.44" ry="10.44" />
+</g>
+
+<g id="balanced_bad_r2l-node9" class="node" data-node="n6">
+<title>n6</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M805.44,-177.52C805.44,-177.52 571.92,-177.52 571.92,-177.52 565.92,-177.52 559.92,-171.52 559.92,-165.52 559.92,-165.52 559.92,-88 559.92,-88 559.92,-82 565.92,-76 571.92,-76 571.92,-76 805.44,-76 805.44,-76 811.44,-76 817.44,-82 817.44,-88 817.44,-88 817.44,-165.52 817.44,-165.52 817.44,-171.52 811.44,-177.52 805.44,-177.52" />
+<text xml:space="preserve" text-anchor="middle" x="688.68" y="-157.51" font-family="Arial" font-size="15.00">out_TCP</text>
+<text xml:space="preserve" text-anchor="middle" x="688.68" y="-139.51" font-family="Arial" font-size="15.00">host_same_service_100 ≠ all</text>
+<text xml:space="preserve" text-anchor="middle" x="688.68" y="-121.51" font-family="Arial" font-size="15.00">service_group ≠ mail</text>
+<text xml:space="preserve" text-anchor="middle" x="688.68" y="-103.51" font-family="Arial" font-size="15.00">host_unique_sources_100 ≠ 5_to_19</text>
+<text xml:space="preserve" text-anchor="middle" x="688.68" y="-85.51" font-family="Arial" font-size="15.00">service_group ≠ web</text>
+</g>
+
+<g id="balanced_bad_r2l-edge4" class="edge">
+<title>n2-&gt;n6</title>
+<path fill="none" stroke="#5c6974" d="M423.89,-127.72C445.34,-127.65 499.02,-127.45 552.4,-127.25" />
+<polygon fill="#5c6974" stroke="#5c6974" points="552.28,-129.29 558.07,-127.23 552.27,-125.23 552.28,-129.29" />
+</g>
+
+<g id="balanced_bad_r2l-node4" class="node" data-node="n1">
+<title>n1</title>
+<ellipse fill="none" stroke="#4b5c68" cx="845.88" cy="-88.76" rx="10.44" ry="10.44" />
+</g>
+
+<g id="balanced_bad_r2l-node5" class="node" data-node="n4">
+<title>n4</title>
+<path fill="#ffffff" stroke="#4b5c68" d="M1114.59,-177.52C1114.59,-177.52 886.32,-177.52 886.32,-177.52 880.32,-177.52 874.32,-171.52 874.32,-165.52 874.32,-165.52 874.32,-88 874.32,-88 874.32,-82 880.32,-76 886.32,-76 886.32,-76 1114.59,-76 1114.59,-76 1120.59,-76 1126.59,-82 1126.59,-88 1126.59,-88 1126.59,-165.52 1126.59,-165.52 1126.59,-171.52 1120.59,-177.52 1114.59,-177.52" />
+<text xml:space="preserve" text-anchor="middle" x="1000.46" y="-157.51" font-family="Arial" font-size="15.00">in_TCP</text>
+<text xml:space="preserve" text-anchor="middle" x="1000.46" y="-139.51" font-family="Arial" font-size="15.00">service_group ≠ mail</text>
+<text xml:space="preserve" text-anchor="middle" x="1000.46" y="-121.51" font-family="Arial" font-size="15.00">dominant_service ≠ dispersed</text>
+<text xml:space="preserve" text-anchor="middle" x="1000.46" y="-103.51" font-family="Arial" font-size="15.00">repeat_scale ≠ 6_to_20</text>
+<text xml:space="preserve" text-anchor="middle" x="1000.46" y="-85.51" font-family="Arial" font-size="15.00">host_same_service_100 ≠ over_half</text>
+</g>
+
+<g id="balanced_bad_r2l-edge10" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#5c6974" d="M856.42,-91.14C859.35,-91.87 862.86,-92.74 866.83,-93.73" />
+<polygon fill="#5c6974" stroke="#5c6974" points="866.34,-95.7 872.46,-95.13 867.32,-91.76 866.34,-95.7" />
+</g>
+
+<g id="balanced_bad_r2l-node8" class="node" data-node="n5">
+<title>n5</title>
+<polygon fill="#68747d" stroke="#4b5c68" points="1004.06,-60.04 996.86,-60.04 996.86,-43.48 1004.06,-43.48 1004.06,-60.04" />
+</g>
+
+<g id="balanced_bad_r2l-edge1" class="edge">
+<title>n1-&gt;n5</title>
+<path fill="none" stroke="#5c6974" d="M853.89,-81.7C859.07,-76.94 866.55,-70.95 874.32,-67.76 914.55,-51.21 967.69,-50.71 989.48,-51.32" />
+<polygon fill="#5c6974" stroke="#5c6974" points="989.2,-53.34 995.08,-51.53 989.36,-49.28 989.2,-53.34" />
+</g>
+
+<g id="balanced_bad_r2l-edge2" class="edge">
+<title>n4-&gt;n0</title>
+<path fill="none" stroke="#5c6974" d="M1126.72,-96.36C1130.71,-95.39 1134.44,-94.48 1137.84,-93.66" />
+<polygon fill="#5c6974" stroke="#5c6974" points="1138.09,-95.69 1143.24,-92.35 1137.13,-91.74 1138.09,-95.69" />
+</g>
+
+<g id="balanced_bad_r2l-edge8" class="edge">
+<title>n7-&gt;n2</title>
+<path fill="none" stroke="#5c6974" d="M266.65,-124.95C316.15,-125.9 368.88,-126.92 395.18,-127.43" />
+<polygon fill="#5c6974" stroke="#5c6974" points="395.11,-129.46 400.95,-127.54 395.19,-125.4 395.11,-129.46" />
+</g>
+
+<g id="balanced_bad_r2l-edge3" class="edge">
+<title>n8-&gt;n1</title>
+<path fill="none" stroke="#5c6974" d="M542.39,-36.82C623.59,-32.63 729.49,-35.89 817.44,-67.76 822.87,-69.73 828.09,-73.18 832.5,-76.73" />
+<polygon fill="#5c6974" stroke="#5c6974" points="831.11,-78.21 836.81,-80.5 833.78,-75.15 831.11,-78.21" />
+</g>
+
+<g id="balanced_bad_r2l-edge6" class="edge">
+<title>n5-&gt;n0</title>
+<path fill="none" stroke="#5c6974" d="M1004.3,-51.65C1018.2,-51.22 1080.23,-50.41 1126.59,-67.76 1131.75,-69.69 1136.9,-72.61 1141.5,-75.66" />
+<polygon fill="#5c6974" stroke="#5c6974" points="1140.23,-77.25 1146.14,-78.95 1142.58,-73.94 1140.23,-77.25" />
+</g>
+
+<g id="balanced_bad_r2l-edge5" class="edge">
+<title>n6-&gt;n1</title>
+<path fill="none" stroke="#5c6974" d="M817.85,-95.38C821.63,-94.45 825.12,-93.6 828.26,-92.83" />
+<polygon fill="#5c6974" stroke="#5c6974" points="828.65,-94.82 833.8,-91.47 827.69,-90.88 828.65,-94.82" />
+</g>
+</g>
+</svg>

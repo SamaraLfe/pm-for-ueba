@@ -1,0 +1,5651 @@
+{
+  "archives": {
+    "truth-week1.tar.gz": "09af541a0030ca651622b420cc5ec508f5f9f30d864f64105041d30085902ba3",
+    "truth-week2.tar.gz": "b03a15658e752de619a1e9fe2226a223485a13e4bd3bddd9c5fef0224a6688f3"
+  },
+  "smoothing": 0.01,
+  "ranking": {
+    "in_ICMP": [
+      {
+        "feature": "largest_gap",
+        "iv": 11.052037635104801,
+        "categories": [
+          {
+            "value": "2_to_10s",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.973614468300372,
+            "contribution": 0.1839923952260855
+          },
+          {
+            "value": "single",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 1.0,
+            "woe": -5.697093486505405,
+            "contribution": 5.64012255164035
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.632778653994199,
+            "contribution": 5.227922688238366
+          }
+        ]
+      },
+      {
+        "feature": "median_gap",
+        "iv": 11.052037635104801,
+        "categories": [
+          {
+            "value": "1_to_5s",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.973614468300372,
+            "contribution": 0.1839923952260855
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.632778653994199,
+            "contribution": 5.227922688238366
+          },
+          {
+            "value": "single",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 1.0,
+            "woe": -5.697093486505405,
+            "contribution": 5.64012255164035
+          }
+        ]
+      },
+      {
+        "feature": "repeat_band",
+        "iv": 11.052037635104801,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.973614468300372,
+            "contribution": 0.1839923952260855
+          },
+          {
+            "value": "one",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 1.0,
+            "woe": -5.697093486505405,
+            "contribution": 5.64012255164035
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.632778653994199,
+            "contribution": 5.227922688238366
+          }
+        ]
+      },
+      {
+        "feature": "same_second_share",
+        "iv": 11.052037635104801,
+        "categories": [
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.632778653994199,
+            "contribution": 5.227922688238366
+          },
+          {
+            "value": "none",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.973614468300372,
+            "contribution": 0.1839923952260855
+          },
+          {
+            "value": "single",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 1.0,
+            "woe": -5.697093486505405,
+            "contribution": 5.64012255164035
+          }
+        ]
+      },
+      {
+        "feature": "dominant_service",
+        "iv": 7.359120562428523,
+        "categories": [
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.229101255859354,
+            "contribution": 4.853259603094463
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.0625,
+            "background_share": 1.0,
+            "woe": -2.6999175319424222,
+            "contribution": 2.5058609593340604
+          }
+        ]
+      },
+      {
+        "feature": "host_unique_sources_100",
+        "iv": 7.359120562428523,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.229101255859354,
+            "contribution": 4.853259603094463
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.0625,
+            "background_share": 1.0,
+            "woe": -2.6999175319424222,
+            "contribution": 2.5058609593340604
+          }
+        ]
+      },
+      {
+        "feature": "peer_service_diversity",
+        "iv": 7.359120562428523,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.229101255859354,
+            "contribution": 4.853259603094463
+          },
+          {
+            "value": "one",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.0625,
+            "background_share": 1.0,
+            "woe": -2.6999175319424222,
+            "contribution": 2.5058609593340604
+          }
+        ]
+      },
+      {
+        "feature": "repeat_scale",
+        "iv": 7.359120562428523,
+        "categories": [
+          {
+            "value": "1_to_5",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.0625,
+            "background_share": 1.0,
+            "woe": -2.6999175319424222,
+            "contribution": 2.5058609593340604
+          },
+          {
+            "value": "over_100",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.229101255859354,
+            "contribution": 4.853259603094463
+          }
+        ]
+      },
+      {
+        "feature": "service_diversity",
+        "iv": 7.359120562428523,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.9375,
+            "background_share": 0.0,
+            "woe": 5.229101255859354,
+            "contribution": 4.853259603094463
+          },
+          {
+            "value": "one",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.0625,
+            "background_share": 1.0,
+            "woe": -2.6999175319424222,
+            "contribution": 2.5058609593340604
+          }
+        ]
+      },
+      {
+        "feature": "active_seconds",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          },
+          {
+            "value": "one",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          }
+        ]
+      },
+      {
+        "feature": "host_count_2s",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          }
+        ]
+      },
+      {
+        "feature": "host_other_service_2s",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          }
+        ]
+      },
+      {
+        "feature": "host_same_service_100",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "up_to_half",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          }
+        ]
+      },
+      {
+        "feature": "service_count_2s",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          }
+        ]
+      },
+      {
+        "feature": "service_other_host_2s",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          }
+        ]
+      },
+      {
+        "feature": "start_span",
+        "iv": 0.164438434564421,
+        "categories": [
+          {
+            "value": "1_to_10s",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.0625,
+            "background_share": 0.0,
+            "woe": 2.59338729278207,
+            "contribution": 0.1604658387408906
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.9375,
+            "background_share": 1.0,
+            "woe": -0.06420356886513795,
+            "contribution": 0.003972595823530411
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "uniform",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer_port",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "duration_band",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "1s_or_less",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "duration_spread",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "local_port_band",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "local_port_diversity",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "local_port_presence",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "median_duration",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "peer_fanout",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_band",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_diversity",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_reuse",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "port_pair_diversity",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      },
+      {
+        "feature": "service_group",
+        "iv": 0.0,
+        "categories": [
+          {
+            "value": "ICMP",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 1.0,
+            "background_share": 1.0,
+            "woe": 0.0,
+            "contribution": 0.0
+          }
+        ]
+      }
+    ],
+    "in_TCP": [
+      {
+        "feature": "service_group",
+        "iv": 2.6279325551772077,
+        "categories": [
+          {
+            "value": "file",
+            "attack_steps": 1,
+            "background_steps": 374,
+            "attack_share": 0.01932451943136885,
+            "background_share": 0.05538599321403354,
+            "woe": -0.9993654112847598,
+            "contribution": 0.03567820368256381
+          },
+          {
+            "value": "mail",
+            "attack_steps": 1,
+            "background_steps": 2844,
+            "attack_share": 0.0772980777254754,
+            "background_share": 0.6798785314656853,
+            "woe": -2.1551726181843933,
+            "contribution": 1.2856782452124877
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 67,
+            "background_steps": 450,
+            "attack_share": 0.44833855214229296,
+            "background_share": 0.10720634817300158,
+            "woe": 1.4189597705630128,
+            "contribution": 0.4792123451371614
+          },
+          {
+            "value": "other",
+            "attack_steps": 618,
+            "background_steps": 59,
+            "attack_share": 0.23280687724011953,
+            "background_share": 0.0109204451697013,
+            "woe": 2.923404551775404,
+            "contribution": 0.6421771674369461
+          },
+          {
+            "value": "remote",
+            "attack_steps": 4,
+            "background_steps": 125,
+            "attack_share": 0.16425841516663522,
+            "background_share": 0.04259705613438678,
+            "woe": 1.3210921233602537,
+            "contribution": 0.15911860450345922
+          },
+          {
+            "value": "web",
+            "attack_steps": 1,
+            "background_steps": 225,
+            "attack_share": 0.05797355829410655,
+            "background_share": 0.10401162584319422,
+            "woe": -0.5719462963727251,
+            "contribution": 0.026067989204589456
+          }
+        ]
+      },
+      {
+        "feature": "service_diversity",
+        "iv": 1.6663298572915795,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 266,
+            "background_steps": 451,
+            "attack_share": 0.4638684125355963,
+            "background_share": 0.10733698790976007,
+            "woe": 1.439973339268431,
+            "contribution": 0.5082617886118704
+          },
+          {
+            "value": "one",
+            "attack_steps": 345,
+            "background_steps": 3626,
+            "attack_share": 0.3615476287468143,
+            "background_share": 0.8926630120902389,
+            "woe": -0.898310470200541,
+            "contribution": 0.47233544464455257
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 81,
+            "background_steps": 0,
+            "attack_share": 0.17458395871758767,
+            "background_share": 0.0,
+            "woe": 3.967484878250438,
+            "contribution": 0.6857326240351564
+          }
+        ]
+      },
+      {
+        "feature": "dominant_service",
+        "iv": 1.5154331659684432,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 134,
+            "background_steps": 167,
+            "attack_share": 0.4098754555248171,
+            "background_share": 0.03641384360621905,
+            "woe": 2.340648923606365,
+            "contribution": 0.8654010947461089
+          },
+          {
+            "value": "majority",
+            "attack_steps": 213,
+            "background_steps": 284,
+            "attack_share": 0.2285769157283678,
+            "background_share": 0.07092314430354096,
+            "woe": 1.1385172734884126,
+            "contribution": 0.17769662657778168
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 345,
+            "background_steps": 3626,
+            "attack_share": 0.3615476287468143,
+            "background_share": 0.8926630120902389,
+            "woe": -0.898310470200541,
+            "contribution": 0.47233544464455257
+          }
+        ]
+      },
+      {
+        "feature": "local_port_diversity",
+        "iv": 1.3686153660223424,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 265,
+            "background_steps": 539,
+            "attack_share": 0.40589485424148974,
+            "background_share": 0.12150837588428404,
+            "woe": 1.1917435924130506,
+            "contribution": 0.33552660571760146
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "one",
+            "attack_steps": 345,
+            "background_steps": 3425,
+            "attack_share": 0.3615476287468143,
+            "background_share": 0.8596365528858176,
+            "woe": -0.862088891472448,
+            "contribution": 0.42510295918104063
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 80,
+            "background_steps": 113,
+            "attack_share": 0.11661040042348124,
+            "background_share": 0.018855071229898986,
+            "woe": 1.7177917362382038,
+            "contribution": 0.16624406369536102
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_band",
+        "iv": 1.276144607609934,
+        "categories": [
+          {
+            "value": "dynamic",
+            "attack_steps": 303,
+            "background_steps": 0,
+            "attack_share": 0.06267151937001675,
+            "background_share": 0.0,
+            "woe": 3.466435723123298,
+            "contribution": 0.21507432563097337
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 4.067210108745818,
+            "contribution": 0.46686547182083515
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 111,
+            "background_steps": 84,
+            "attack_share": 0.1922757794775287,
+            "background_share": 0.014314269476824794,
+            "woe": 2.476104983716516,
+            "contribution": 0.43624486800423495
+          },
+          {
+            "value": "system",
+            "attack_steps": 6,
+            "background_steps": 227,
+            "attack_share": 0.019643405890632362,
+            "background_share": 0.03514175421434708,
+            "woe": -0.5396517582007064,
+            "contribution": 0.008280073812878624
+          },
+          {
+            "value": "user",
+            "attack_steps": 270,
+            "background_steps": 3766,
+            "attack_share": 0.6094621786736131,
+            "background_share": 0.9505439763088256,
+            "woe": -0.44327134209824437,
+            "contribution": 0.14967986834101202
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_reuse",
+        "iv": 1.1677726822043946,
+        "categories": [
+          {
+            "value": "all_distinct",
+            "attack_steps": 386,
+            "background_steps": 1371,
+            "attack_share": 0.3873450043382076,
+            "background_share": 0.4109688555375108,
+            "woe": -0.058829256354797875,
+            "contribution": 0.001375875862308489
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "reused",
+            "attack_steps": 207,
+            "background_steps": 283,
+            "attack_share": 0.28632949918028033,
+            "background_share": 0.047188711533019685,
+            "woe": 1.7596381119119036,
+            "contribution": 0.41659323161618367
+          },
+          {
+            "value": "single",
+            "attack_steps": 97,
+            "background_steps": 2423,
+            "attack_share": 0.21037837989330144,
+            "background_share": 0.5418424329294736,
+            "woe": -0.9387852775512998,
+            "contribution": 0.3080618372975632
+          }
+        ]
+      },
+      {
+        "feature": "duration_spread",
+        "iv": 1.0629903500826543,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 11,
+            "background_steps": 402,
+            "attack_share": 0.0007015502103797273,
+            "background_share": 0.10511135242331737,
+            "woe": -3.507269002698699,
+            "contribution": 0.36253133025054485
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 5,
+            "background_steps": 484,
+            "attack_share": 0.20097500208623606,
+            "background_share": 0.12287738940408438,
+            "woe": 0.4841375600500395,
+            "contribution": 0.03743188777317323
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 7,
+            "background_steps": 279,
+            "attack_share": 0.4096798119450196,
+            "background_share": 0.08540609550684701,
+            "woe": 1.5449645808052734,
+            "contribution": 0.4959814923192387
+          },
+          {
+            "value": "zero",
+            "attack_steps": 669,
+            "background_steps": 2912,
+            "attack_share": 0.3886436357583621,
+            "background_share": 0.686605162665753,
+            "woe": -0.5662911288761168,
+            "contribution": 0.16704563973969744
+          }
+        ]
+      },
+      {
+        "feature": "host_same_service_100",
+        "iv": 1.008029104066325,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 2,
+            "background_steps": 172,
+            "attack_share": 0.058245734624125835,
+            "background_share": 0.06183199477245,
+            "woe": -0.05780394139574791,
+            "contribution": 0.0002052269717291995
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 23,
+            "attack_share": 0.02925895547707255,
+            "background_share": 0.008244818942090722,
+            "woe": 1.1142098885019407,
+            "contribution": 0.023180017138350596
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 5,
+            "background_steps": 2707,
+            "attack_share": 0.26281346426661634,
+            "background_share": 0.6829840681397056,
+            "woe": -0.9503231175260594,
+            "contribution": 0.39530485978382635
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 358,
+            "background_steps": 1127,
+            "attack_share": 0.4705228094094691,
+            "background_share": 0.23531819514943508,
+            "woe": 0.6886418133664822,
+            "contribution": 0.16035201475543187
+          },
+          {
+            "value": "zero",
+            "attack_steps": 325,
+            "background_steps": 48,
+            "attack_share": 0.17915903622271667,
+            "background_share": 0.011620922996320577,
+            "woe": 2.586397679579545,
+            "contribution": 0.42898698541698704
+          }
+        ]
+      },
+      {
+        "feature": "local_port_band",
+        "iv": 0.9674081475410863,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 16,
+            "background_steps": 84,
+            "attack_share": 0.19001806334594193,
+            "background_share": 0.014314269476824794,
+            "woe": 2.4365925221913094,
+            "contribution": 0.4238373647595127
+          },
+          {
+            "value": "system",
+            "attack_steps": 673,
+            "background_steps": 3766,
+            "attack_share": 0.6747103006344872,
+            "background_share": 0.9505439763088256,
+            "woe": -0.3416683949568436,
+            "contribution": 0.09330121275027076
+          },
+          {
+            "value": "user",
+            "attack_steps": 1,
+            "background_steps": 227,
+            "attack_share": 0.01932451943136885,
+            "background_share": 0.03514175421434708,
+            "woe": -0.5445940737691845,
+            "contribution": 0.008527832602963501
+          }
+        ]
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "iv": 0.9526120595510611,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 207,
+            "background_steps": 3,
+            "attack_share": 0.056340500313990675,
+            "background_share": 0.0007838384205508785,
+            "woe": 3.035581366504639,
+            "contribution": 0.16696029995263495
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 4,
+            "background_steps": 24,
+            "attack_share": 0.14520607206528566,
+            "background_share": 0.008506098415607682,
+            "woe": 2.6380937540130285,
+            "contribution": 0.3570210731923715
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 2,
+            "background_steps": 64,
+            "attack_share": 0.0772980777254754,
+            "background_share": 0.009805313425370693,
+            "woe": 1.9032090929878291,
+            "contribution": 0.12716831429957517
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 5,
+            "background_steps": 244,
+            "attack_share": 0.1430652210839822,
+            "background_share": 0.03988005558144384,
+            "woe": 1.2420307188912603,
+            "contribution": 0.12687755383515106
+          },
+          {
+            "value": "zero",
+            "attack_steps": 474,
+            "background_steps": 3742,
+            "attack_share": 0.5780901288112711,
+            "background_share": 0.9410246941570245,
+            "woe": -0.48589558042279624,
+            "contribution": 0.17458481827132843
+          }
+        ]
+      },
+      {
+        "feature": "repeat_scale",
+        "iv": 0.9106776074596429,
+        "categories": [
+          {
+            "value": "1_to_5",
+            "attack_steps": 581,
+            "background_steps": 3758,
+            "attack_share": 0.6497733795200796,
+            "background_share": 0.8972982720718903,
+            "woe": -0.3216961786416155,
+            "contribution": 0.07883153393206802
+          },
+          {
+            "value": "21_to_100",
+            "attack_steps": 37,
+            "background_steps": 86,
+            "attack_share": 0.09093366272358314,
+            "background_share": 0.031124832451709904,
+            "woe": 1.021506349216913,
+            "contribution": 0.06048414886333567
+          },
+          {
+            "value": "6_to_20",
+            "attack_steps": 11,
+            "background_steps": 233,
+            "attack_share": 0.0777445187684443,
+            "background_share": 0.07157689547639659,
+            "woe": 0.07994858316832275,
+            "contribution": 0.0004881618162780103
+          },
+          {
+            "value": "over_100",
+            "attack_steps": 63,
+            "background_steps": 0,
+            "attack_share": 0.1815484389879028,
+            "background_share": 0.0,
+            "woe": 4.288995107057775,
+            "contribution": 0.7708737628479612
+          }
+        ]
+      },
+      {
+        "feature": "largest_gap",
+        "iv": 0.794693045290208,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 75,
+            "background_steps": 22,
+            "attack_share": 0.06649420448562762,
+            "background_share": 0.004896709117166256,
+            "woe": 2.2930747345633673,
+            "contribution": 0.13983518373838477
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 5,
+            "background_steps": 414,
+            "attack_share": 0.14686634767840326,
+            "background_share": 0.07620481503905277,
+            "woe": 0.6435950968715604,
+            "contribution": 0.04502264178467454
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 205,
+            "background_steps": 1195,
+            "attack_share": 0.4599779977325807,
+            "background_share": 0.37030594035472225,
+            "woe": 0.21579079744815846,
+            "contribution": 0.01915690072268124
+          },
+          {
+            "value": "single",
+            "attack_steps": 97,
+            "background_steps": 2423,
+            "attack_share": 0.21037837989330144,
+            "background_share": 0.5418424329294736,
+            "woe": -0.940232092831022,
+            "contribution": 0.3085366088816086
+          },
+          {
+            "value": "zero",
+            "attack_steps": 310,
+            "background_steps": 23,
+            "attack_share": 0.11628307021008467,
+            "background_share": 0.006750102559588878,
+            "woe": 2.601879895526049,
+            "contribution": 0.2821417101628588
+          }
+        ]
+      },
+      {
+        "feature": "host_count_2s",
+        "iv": 0.7826988227025906,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 2,
+            "background_steps": 398,
+            "attack_share": 0.023189423317642618,
+            "background_share": 0.08717960860140557,
+            "woe": -1.2494630873706989,
+            "contribution": 0.0791538407214128
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 464,
+            "background_steps": 0,
+            "attack_share": 0.15301447861300316,
+            "background_share": 0.0,
+            "woe": 4.120560136967862,
+            "contribution": 0.6242003073421457
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 1,
+            "background_steps": 51,
+            "attack_share": 0.05797355829410655,
+            "background_share": 0.013573072771215871,
+            "woe": 1.3239084612380676,
+            "contribution": 0.05819435668216497
+          },
+          {
+            "value": "zero",
+            "attack_steps": 225,
+            "background_steps": 3628,
+            "attack_share": 0.7658225397752547,
+            "background_share": 0.8992473186273765,
+            "woe": -0.16011986466072547,
+            "contribution": 0.02115031795686708
+          }
+        ]
+      },
+      {
+        "feature": "same_second_share",
+        "iv": 0.7767304897599566,
+        "categories": [
+          {
+            "value": "majority",
+            "attack_steps": 587,
+            "background_steps": 250,
+            "attack_share": 0.3603451124002932,
+            "background_share": 0.08654964201021616,
+            "woe": 1.404568121570367,
+            "contribution": 0.38071874564486285
+          },
+          {
+            "value": "minority",
+            "attack_steps": 2,
+            "background_steps": 48,
+            "attack_share": 0.06183846218038032,
+            "background_share": 0.009340986245558555,
+            "woe": 1.6908527481722888,
+            "contribution": 0.08787784644193697
+          },
+          {
+            "value": "none",
+            "attack_steps": 6,
+            "background_steps": 1356,
+            "attack_share": 0.36743804552602743,
+            "background_share": 0.36226693881475547,
+            "woe": 0.01407595360905588,
+            "contribution": 7.206037559358839e-05
+          },
+          {
+            "value": "single",
+            "attack_steps": 97,
+            "background_steps": 2423,
+            "attack_share": 0.21037837989330144,
+            "background_share": 0.5418424329294736,
+            "woe": -0.9387852775512998,
+            "contribution": 0.3080618372975632
+          }
+        ]
+      },
+      {
+        "feature": "peer_service_diversity",
+        "iv": 0.7640251000427009,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 266,
+            "background_steps": 1279,
+            "attack_share": 0.4638684125355963,
+            "background_share": 0.36321647827604114,
+            "woe": 0.24260695709342217,
+            "contribution": 0.02417467090131507
+          },
+          {
+            "value": "one",
+            "attack_steps": 345,
+            "background_steps": 2790,
+            "attack_share": 0.3615476287468143,
+            "background_share": 0.6345141228682722,
+            "woe": -0.5584885018618109,
+            "contribution": 0.15092416187676022
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 81,
+            "background_steps": 8,
+            "attack_share": 0.17458395871758767,
+            "background_share": 0.002269398855690163,
+            "woe": 3.452262060244833,
+            "contribution": 0.5889262672646256
+          }
+        ]
+      },
+      {
+        "feature": "duration_band",
+        "iv": 0.7339193615497777,
+        "categories": [
+          {
+            "value": "1s_or_less",
+            "attack_steps": 665,
+            "background_steps": 1106,
+            "attack_share": 0.22438522059172758,
+            "background_share": 0.2777678302355566,
+            "woe": -0.21057608812986334,
+            "contribution": 0.011128690101831427
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 16,
+            "background_steps": 2171,
+            "attack_share": 0.2016765522966159,
+            "background_share": 0.5306712983850193,
+            "woe": -0.9572451392930154,
+            "contribution": 0.3117793353306032
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 11,
+            "background_steps": 800,
+            "attack_share": 0.5739382271116548,
+            "background_share": 0.19156087137942773,
+            "woe": 1.0857415052208956,
+            "contribution": 0.41101133611734303
+          }
+        ]
+      },
+      {
+        "feature": "port_pair_diversity",
+        "iv": 0.705389363421195,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 482,
+            "background_steps": 1335,
+            "attack_share": 0.3618247455712748,
+            "background_share": 0.3554558391424238,
+            "woe": 0.01763477045687457,
+            "contribution": 0.00011119106090475968
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "one",
+            "attack_steps": 99,
+            "background_steps": 2423,
+            "attack_share": 0.2879486339487961,
+            "background_share": 0.5418424329294736,
+            "woe": -0.6281112303276994,
+            "contribution": 0.15787881098582368
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 109,
+            "background_steps": 319,
+            "attack_share": 0.23427950389171837,
+            "background_share": 0.10270172792810649,
+            "woe": 0.8111162534193522,
+            "contribution": 0.10565762394612721
+          }
+        ]
+      },
+      {
+        "feature": "median_gap",
+        "iv": 0.6535091169015769,
+        "categories": [
+          {
+            "value": "1_to_5s",
+            "attack_steps": 5,
+            "background_steps": 356,
+            "attack_share": 0.13926409448956112,
+            "background_share": 0.06501522939002957,
+            "woe": 0.7416153342516567,
+            "contribution": 0.054513455939509306
+          },
+          {
+            "value": "over_5s",
+            "attack_steps": 203,
+            "background_steps": 1066,
+            "attack_share": 0.34403088114436764,
+            "background_share": 0.31111780731400385,
+            "woe": 0.09978922023034352,
+            "contribution": 0.00325152627318657
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 387,
+            "background_steps": 232,
+            "attack_share": 0.3063266444727722,
+            "background_share": 0.08202453036649623,
+            "woe": 1.2955213567245583,
+            "contribution": 0.28768229739131784
+          },
+          {
+            "value": "single",
+            "attack_steps": 97,
+            "background_steps": 2423,
+            "attack_share": 0.21037837989330144,
+            "background_share": 0.5418424329294736,
+            "woe": -0.9387852775512998,
+            "contribution": 0.3080618372975632
+          }
+        ]
+      },
+      {
+        "feature": "host_unique_sources_100",
+        "iv": 0.6401984774107778,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 672,
+            "background_steps": 279,
+            "attack_share": 0.3213734143370797,
+            "background_share": 0.08580417910296947,
+            "woe": 1.2993573441800097,
+            "contribution": 0.3030277297056664
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.05797355829410655,
+            "background_share": 0.0,
+            "woe": 3.1762826412375977,
+            "contribution": 0.18229900279174313
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 17,
+            "background_steps": 3775,
+            "attack_share": 0.5913940718917395,
+            "background_share": 0.9059510019549363,
+            "woe": -0.4250252577749605,
+            "contribution": 0.1323576938821603
+          },
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 23,
+            "attack_share": 0.02925895547707255,
+            "background_share": 0.008244818942090722,
+            "woe": 1.0821984358116077,
+            "contribution": 0.022514051031208005
+          }
+        ]
+      },
+      {
+        "feature": "repeat_band",
+        "iv": 0.6197966137383148,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 484,
+            "background_steps": 1335,
+            "attack_share": 0.4393949996267695,
+            "background_share": 0.3554558391424238,
+            "woe": 0.21020359460332594,
+            "contribution": 0.017467870129176975
+          },
+          {
+            "value": "one",
+            "attack_steps": 97,
+            "background_steps": 2423,
+            "attack_share": 0.21037837989330144,
+            "background_share": 0.5418424329294736,
+            "woe": -0.9363844988251036,
+            "contribution": 0.30727402316900554
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 111,
+            "background_steps": 319,
+            "attack_share": 0.35022662047993147,
+            "background_share": 0.10270172792810649,
+            "woe": 1.2040610060632522,
+            "contribution": 0.2950547204401323
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer_port",
+        "iv": 0.585250310666207,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 388,
+            "background_steps": 1374,
+            "attack_share": 0.4491834665185879,
+            "background_share": 0.41133900145832647,
+            "woe": 0.08749951407637865,
+            "contribution": 0.0032782585802208345
+          },
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 78,
+            "attack_share": 0.05797355829410655,
+            "background_share": 0.013661466671022573,
+            "woe": 1.318432605647986,
+            "contribution": 0.05783828135613155
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 301,
+            "background_steps": 2625,
+            "attack_share": 0.37689585859909513,
+            "background_share": 0.5749995318706553,
+            "woe": -0.4201046587765842,
+            "contribution": 0.08239203330151533
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_diversity",
+        "iv": 0.5556171985429683,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 284,
+            "background_steps": 1248,
+            "attack_share": 0.3656352141915465,
+            "background_share": 0.3417416902465542,
+            "woe": 0.06710154111373934,
+            "contribution": 0.0015872593565535462
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.8483386936204385,
+            "contribution": 0.4417417374283393
+          },
+          {
+            "value": "one",
+            "attack_steps": 301,
+            "background_steps": 2625,
+            "attack_share": 0.37689585859909513,
+            "background_share": 0.5749995318706553,
+            "woe": -0.4201046587765842,
+            "contribution": 0.08239203330151533
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 105,
+            "background_steps": 204,
+            "attack_share": 0.1415218106211479,
+            "background_share": 0.08325877788279436,
+            "woe": 0.5183072101950921,
+            "contribution": 0.02989616845656013
+          }
+        ]
+      },
+      {
+        "feature": "peer_fanout",
+        "iv": 0.4789664354666817,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 6,
+            "background_steps": 1168,
+            "attack_share": 0.40581490805874587,
+            "background_share": 0.3395914542911638,
+            "woe": 0.17655050324176452,
+            "contribution": 0.01157486624818361
+          },
+          {
+            "value": "one",
+            "attack_steps": 684,
+            "background_steps": 2909,
+            "attack_share": 0.4782379753530464,
+            "background_share": 0.6604085457088388,
+            "woe": -0.3208198320166512,
+            "contribution": 0.057859492462123616
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.5677365386284285,
+            "contribution": 0.4095320767563745
+          }
+        ]
+      },
+      {
+        "feature": "local_port_presence",
+        "iv": 0.3786686231349932,
+        "categories": [
+          {
+            "value": "complete",
+            "attack_steps": 690,
+            "background_steps": 4077,
+            "attack_share": 0.8840528834117775,
+            "background_share": 0.9999999999999959,
+            "woe": -0.12257954677733104,
+            "contribution": 0.014070617551506952
+          },
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0,
+            "woe": 3.1762826412375977,
+            "contribution": 0.36459800558348626
+          }
+        ]
+      },
+      {
+        "feature": "service_count_2s",
+        "iv": 0.3701856581470988,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 22,
+            "background_steps": 1363,
+            "attack_share": 0.12862604220853055,
+            "background_share": 0.32732982234412566,
+            "woe": -0.9223018125117919,
+            "contribution": 0.18143220800628393
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 1,
+            "background_steps": 22,
+            "attack_share": 0.05797355829410655,
+            "background_share": 0.008944467310063915,
+            "woe": 1.662913203988338,
+            "contribution": 0.08071581154914098
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 129,
+            "background_steps": 106,
+            "attack_share": 0.12404683265350613,
+            "background_share": 0.03641470496712074,
+            "woe": 1.178791080853977,
+            "contribution": 0.10226697080783827
+          },
+          {
+            "value": "zero",
+            "attack_steps": 540,
+            "background_steps": 2586,
+            "attack_share": 0.6893535668438662,
+            "background_share": 0.6273110053786931,
+            "woe": 0.09395094624972491,
+            "contribution": 0.005770667783835635
+          }
+        ]
+      },
+      {
+        "feature": "host_other_service_2s",
+        "iv": 0.2964263438943463,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 421,
+            "background_steps": 47,
+            "attack_share": 0.11542414279502045,
+            "background_share": 0.007538987336937621,
+            "woe": 2.508461632034588,
+            "contribution": 0.2679195154013608
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 225,
+            "background_steps": 3628,
+            "attack_share": 0.7658225397752547,
+            "background_share": 0.8992473186273765,
+            "woe": -0.16021717990221737,
+            "contribution": 0.021163172378796325
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 44,
+            "background_steps": 0,
+            "attack_share": 0.0028062008415189067,
+            "background_share": 0.0,
+            "woe": 0.870903924661533,
+            "contribution": 0.002419492013004639
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 2,
+            "attack_share": 0.0,
+            "background_share": 0.00019595960513771964,
+            "woe": -0.09257918543454369,
+            "contribution": 1.7960362815507663e-05
+          },
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 400,
+            "attack_share": 0.1159471165882131,
+            "background_share": 0.0930177344305461,
+            "woe": 0.21613148220964476,
+            "contribution": 0.004906203738369071
+          }
+        ]
+      },
+      {
+        "feature": "active_seconds",
+        "iv": 0.28851258622218656,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 226,
+            "background_steps": 1463,
+            "attack_share": 0.4920452200761251,
+            "background_share": 0.4001645084764163,
+            "woe": 0.2051356097100034,
+            "contribution": 0.018659525736649297
+          },
+          {
+            "value": "one",
+            "attack_steps": 407,
+            "background_steps": 2446,
+            "attack_share": 0.32666145010338593,
+            "background_share": 0.5485925354890631,
+            "woe": -0.5142958710356754,
+            "contribution": 0.11299685845963645
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 59,
+            "background_steps": 168,
+            "attack_share": 0.18129332982049268,
+            "background_share": 0.051242956034525625,
+            "woe": 1.2183018279342068,
+            "contribution": 0.15685620202590084
+          }
+        ]
+      },
+      {
+        "feature": "start_span",
+        "iv": 0.20120427071034777,
+        "categories": [
+          {
+            "value": "1_to_10s",
+            "attack_steps": 43,
+            "background_steps": 355,
+            "attack_share": 0.09138010376655212,
+            "background_share": 0.06863264935627171,
+            "woe": 0.27455001620788705,
+            "contribution": 0.006182860837260353
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 242,
+            "background_steps": 1276,
+            "attack_share": 0.5819584461300683,
+            "background_share": 0.38277481515466955,
+            "woe": 0.41596330898316797,
+            "contribution": 0.08202455141345097
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 407,
+            "background_steps": 2446,
+            "attack_share": 0.32666145010338593,
+            "background_share": 0.5485925354890631,
+            "woe": -0.5142958710356754,
+            "contribution": 0.11299685845963645
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer",
+        "iv": 0.18416991204208685,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 5,
+            "background_steps": 855,
+            "attack_share": 0.28986779147053277,
+            "background_share": 0.2449155174689925,
+            "woe": 0.1664063409860208,
+            "contribution": 0.007405540001241379
+          },
+          {
+            "value": "majority",
+            "attack_steps": 3,
+            "background_steps": 313,
+            "attack_share": 0.2318942331764262,
+            "background_share": 0.09467593682217092,
+            "woe": 0.8752909936902981,
+            "contribution": 0.11890487957872185
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 684,
+            "background_steps": 2909,
+            "attack_share": 0.4782379753530464,
+            "background_share": 0.6604085457088388,
+            "woe": -0.3208198320166512,
+            "contribution": 0.057859492462123616
+          }
+        ]
+      },
+      {
+        "feature": "service_other_host_2s",
+        "iv": 0.1426713390039158,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 3,
+            "background_steps": 1182,
+            "attack_share": 0.17392067488231966,
+            "background_share": 0.30852690115144465,
+            "woe": -0.5681875789920697,
+            "contribution": 0.07571676996290173
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 540,
+            "background_steps": 2586,
+            "attack_share": 0.6893535668438662,
+            "background_share": 0.6273110053786931,
+            "woe": 0.09402290764895124,
+            "contribution": 0.005775087806674907
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 2,
+            "attack_share": 0.0,
+            "background_share": 0.0005972102251816218,
+            "woe": -0.2589886206681428,
+            "contribution": 0.00015312394594401224
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 14,
+            "attack_share": 0.0,
+            "background_share": 0.0024989515359943484,
+            "woe": -0.8051271935659279,
+            "contribution": 0.001991854098662071
+          },
+          {
+            "value": "zero",
+            "attack_steps": 149,
+            "background_steps": 293,
+            "attack_share": 0.13672575827382338,
+            "background_share": 0.061065931708688875,
+            "woe": 0.7881436425369719,
+            "contribution": 0.059034503189733065
+          }
+        ]
+      },
+      {
+        "feature": "median_duration",
+        "iv": 0.13116796364186434,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 680,
+            "background_steps": 1436,
+            "attack_share": 0.3487636951628731,
+            "background_share": 0.3734006512883195,
+            "woe": -0.06762628748366548,
+            "contribution": 0.0016494448188852742
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 6,
+            "background_steps": 1998,
+            "attack_share": 0.3710307730822819,
+            "background_share": 0.4884770104029709,
+            "woe": -0.27284281542500444,
+            "contribution": 0.03172391843113353
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 6,
+            "background_steps": 643,
+            "attack_share": 0.28020553175484836,
+            "background_share": 0.1381223383087138,
+            "woe": 0.6952435558515048,
+            "contribution": 0.09779460039184554
+          }
+        ]
+      }
+    ],
+    "in_UDP": [
+      {
+        "feature": "service_group",
+        "iv": 6.848605677717096,
+        "categories": [
+          {
+            "value": "dns",
+            "attack_steps": 124,
+            "background_steps": 337,
+            "attack_share": 0.09599926514436784,
+            "background_share": 0.9659588842721093,
+            "woe": -2.2854266760107054,
+            "contribution": 1.9683466314005866
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.011347038575963662,
+            "woe": 0.8932919439832622,
+            "contribution": 0.017704800568693047
+          },
+          {
+            "value": "other",
+            "attack_steps": 229,
+            "background_steps": 0,
+            "attack_share": 0.8444242099937552,
+            "background_share": 0.0,
+            "woe": 5.815299958696832,
+            "contribution": 4.861474272764297
+          },
+          {
+            "value": "time",
+            "attack_steps": 109,
+            "background_steps": 2,
+            "attack_share": 0.028209562163100072,
+            "background_share": 0.022694077151927325,
+            "woe": 0.19778528983852645,
+            "contribution": 0.001079972983519502
+          }
+        ]
+      },
+      {
+        "feature": "host_count_2s",
+        "iv": 3.9698511906822045,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 0,
+            "background_steps": 17,
+            "attack_share": 0.0,
+            "background_share": 0.022477376298670075,
+            "woe": -2.2926399045692634,
+            "contribution": 0.05101720455382688
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 453,
+            "background_steps": 0,
+            "attack_share": 0.6180740950267453,
+            "background_share": 0.0,
+            "woe": 5.504344632967988,
+            "contribution": 3.3680718994596415
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 0.0008105027554259758,
+            "woe": -0.27835805696731836,
+            "contribution": 0.00022335387244536202
+          },
+          {
+            "value": "zero",
+            "attack_steps": 11,
+            "background_steps": 322,
+            "attack_share": 0.38192590497325213,
+            "background_share": 0.9767121209459043,
+            "woe": -0.9349573261173771,
+            "contribution": 0.550538732796291
+          }
+        ]
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "iv": 3.4566674729611298,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 9,
+            "background_steps": 18,
+            "attack_share": 0.5073937557683977,
+            "background_share": 0.0803748565797426,
+            "woe": 1.8217354959487613,
+            "contribution": 0.7701363312320094
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 0,
+            "background_steps": 4,
+            "attack_share": 0.0,
+            "background_share": 0.02080290405593338,
+            "woe": -2.4245759307710277,
+            "contribution": 0.0499338382595135
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 141,
+            "attack_share": 0.0,
+            "background_share": 0.30605949052439146,
+            "woe": -5.027160975120083,
+            "contribution": 1.523224223561062
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 81,
+            "attack_share": 0.0,
+            "background_share": 0.22906854592467948,
+            "woe": -4.739604310563757,
+            "contribution": 1.074837325002391
+          },
+          {
+            "value": "zero",
+            "attack_steps": 455,
+            "background_steps": 96,
+            "attack_share": 0.49260624423160393,
+            "background_share": 0.36369420291525306,
+            "woe": 0.3019501092236101,
+            "contribution": 0.03853575490615358
+          }
+        ]
+      },
+      {
+        "feature": "service_count_2s",
+        "iv": 3.009355520129428,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 36,
+            "background_steps": 42,
+            "attack_share": 0.009316919613500927,
+            "background_share": 0.07854247169837106,
+            "woe": -1.9236178365659349,
+            "contribution": 0.13183187166921453
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 3,
+            "background_steps": 0,
+            "attack_share": 0.48618792183119014,
+            "background_share": 0.0,
+            "woe": 5.265434694147939,
+            "contribution": 2.5343908439707787
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 63,
+            "background_steps": 3,
+            "attack_share": 0.031729287350422665,
+            "background_share": 0.003079910470618709,
+            "woe": 1.8101309704965223,
+            "contribution": 0.05134053313180457
+          },
+          {
+            "value": "zero",
+            "attack_steps": 362,
+            "background_steps": 295,
+            "attack_share": 0.4727658712048841,
+            "background_share": 0.9183776178310104,
+            "woe": -0.6614270612693265,
+            "contribution": 0.29179227135763025
+          }
+        ]
+      },
+      {
+        "feature": "repeat_scale",
+        "iv": 2.9820672233235523,
+        "categories": [
+          {
+            "value": "1_to_5",
+            "attack_steps": 455,
+            "background_steps": 326,
+            "attack_share": 0.4968345802064318,
+            "background_share": 0.982098280166053,
+            "woe": -0.678932424244512,
+            "contribution": 0.3261666476093326
+          },
+          {
+            "value": "21_to_100",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 0.0018911730959939438,
+            "woe": -0.5589896182255693,
+            "contribution": 0.0010465746656588412
+          },
+          {
+            "value": "6_to_20",
+            "attack_steps": 5,
+            "background_steps": 13,
+            "attack_share": 0.0012940166129862402,
+            "background_share": 0.01601054673795312,
+            "woe": -1.5796448782625259,
+            "contribution": 0.023014422523323096
+          },
+          {
+            "value": "over_100",
+            "attack_steps": 4,
+            "background_steps": 0,
+            "attack_share": 0.5018714031805834,
+            "background_share": 0.0,
+            "woe": 5.297021906098931,
+            "contribution": 2.6318395785252378
+          }
+        ]
+      },
+      {
+        "feature": "largest_gap",
+        "iv": 2.730466519640669,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 5,
+            "background_steps": 7,
+            "attack_share": 0.5021302065031806,
+            "background_share": 0.009955392119910577,
+            "woe": 3.740003896053085,
+            "contribution": 1.8223283660993073
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 0,
+            "background_steps": 36,
+            "attack_share": 0.0,
+            "background_share": 0.0670236814798483,
+            "woe": -3.5315447787804826,
+            "contribution": 0.23433016106095636
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 1,
+            "background_steps": 56,
+            "attack_share": 0.0011044705175629038,
+            "background_share": 0.13969731343212144,
+            "woe": -3.8145062586775427,
+            "contribution": 0.523376634038442
+          },
+          {
+            "value": "single",
+            "attack_steps": 178,
+            "background_steps": 216,
+            "attack_share": 0.42430039265202596,
+            "background_share": 0.7155481854594047,
+            "woe": -0.5206766237682133,
+            "contribution": 0.1501294582645012
+          },
+          {
+            "value": "zero",
+            "attack_steps": 280,
+            "background_steps": 25,
+            "attack_share": 0.07246493032722931,
+            "background_share": 0.06777542750871542,
+            "woe": 0.06502814605423232,
+            "contribution": 0.000301900177462015
+          }
+        ]
+      },
+      {
+        "feature": "host_other_service_2s",
+        "iv": 2.3706930272849083,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 354,
+            "background_steps": 0,
+            "attack_share": 0.12246573225301652,
+            "background_share": 0.0,
+            "woe": 3.9019005451998967,
+            "contribution": 0.47307061637188624
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 11,
+            "background_steps": 322,
+            "attack_share": 0.38192590497325213,
+            "background_share": 0.9767121209459043,
+            "woe": -0.9349573261173771,
+            "contribution": 0.550538732796291
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 97,
+            "background_steps": 0,
+            "attack_share": 0.025103922291933083,
+            "background_share": 0.0,
+            "woe": 2.3925312052960916,
+            "contribution": 0.0594612982841903
+          },
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 18,
+            "attack_share": 0.47050444048179696,
+            "background_share": 0.02328787905409605,
+            "woe": 2.9082748240480383,
+            "contribution": 1.2876223798325406
+          }
+        ]
+      },
+      {
+        "feature": "service_other_host_2s",
+        "iv": 2.207217449150845,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 0,
+            "background_steps": 27,
+            "attack_share": 0.0,
+            "background_share": 0.058334503114893715,
+            "woe": -3.3970413922185676,
+            "contribution": 0.19618307445903896
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 362,
+            "background_steps": 295,
+            "attack_share": 0.4727658712048841,
+            "background_share": 0.9183776178310104,
+            "woe": -0.6619416590324039,
+            "contribution": 0.2920192890575649
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 0.0008105027554259758,
+            "woe": -0.3373282015614327,
+            "contribution": 0.00027067138247994577
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 5,
+            "attack_share": 0.0,
+            "background_share": 0.006443213513064682,
+            "woe": -1.4325553030652223,
+            "contribution": 0.009137957090053087
+          },
+          {
+            "value": "zero",
+            "attack_steps": 102,
+            "background_steps": 12,
+            "attack_share": 0.5272341287951132,
+            "background_share": 0.016034162785605394,
+            "woe": 3.3780816198687553,
+            "contribution": 1.709606457161708
+          }
+        ]
+      },
+      {
+        "feature": "repeat_band",
+        "iv": 1.9165153802433321,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 277,
+            "background_steps": 110,
+            "attack_share": 0.07253418755440325,
+            "background_share": 0.26655009470664864,
+            "woe": -1.268682492736397,
+            "contribution": 0.24368313886925985
+          },
+          {
+            "value": "one",
+            "attack_steps": 178,
+            "background_steps": 216,
+            "attack_share": 0.42430039265202596,
+            "background_share": 0.7155481854594047,
+            "woe": -0.5193976122689722,
+            "contribution": 0.14976067408113322
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 9,
+            "background_steps": 14,
+            "attack_share": 0.5031654197935695,
+            "background_share": 0.017901719833947068,
+            "woe": 3.1703507365309576,
+            "contribution": 1.5230715672929391
+          }
+        ]
+      },
+      {
+        "feature": "host_same_service_100",
+        "iv": 1.9056047545984451,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 2,
+            "background_steps": 333,
+            "attack_share": 0.47050444048179696,
+            "background_share": 0.9451559802161763,
+            "woe": -0.6953952193533385,
+            "contribution": 0.32676970747408873
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 0,
+            "background_steps": 4,
+            "attack_share": 0.0,
+            "background_share": 0.02080290405593338,
+            "woe": -2.4245759307710277,
+            "contribution": 0.0499338382595135
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 0.011347038575963662,
+            "woe": -1.889609465678188,
+            "contribution": 0.02122705678555092
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 103,
+            "background_steps": 0,
+            "attack_share": 0.06004309986600558,
+            "background_share": 0.0,
+            "woe": 3.4249573459321616,
+            "contribution": 0.20358860539902807
+          },
+          {
+            "value": "zero",
+            "attack_steps": 359,
+            "background_steps": 2,
+            "attack_share": 0.4694524596521955,
+            "background_share": 0.022694077151927325,
+            "woe": 2.9484799380548203,
+            "contribution": 1.3040855466802639
+          }
+        ]
+      },
+      {
+        "feature": "median_gap",
+        "iv": 1.7655784567384663,
+        "categories": [
+          {
+            "value": "1_to_5s",
+            "attack_steps": 1,
+            "background_steps": 34,
+            "attack_share": 0.00025880332259724806,
+            "background_share": 0.05581889023091016,
+            "woe": -3.0424501699181916,
+            "contribution": 0.16734840789631747
+          },
+          {
+            "value": "over_5s",
+            "attack_steps": 1,
+            "background_steps": 52,
+            "attack_share": 0.0011044705175629038,
+            "background_share": 0.144732994761079,
+            "woe": -3.7030314810780096,
+            "contribution": 0.5265423373859711
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 284,
+            "background_steps": 38,
+            "attack_share": 0.5743363335078113,
+            "background_share": 0.0838999295486066,
+            "woe": 1.8983232596407924,
+            "contribution": 0.9216967646802425
+          },
+          {
+            "value": "single",
+            "attack_steps": 178,
+            "background_steps": 216,
+            "attack_share": 0.42430039265202596,
+            "background_share": 0.7155481854594047,
+            "woe": -0.5201962404040597,
+            "contribution": 0.14999094677593514
+          }
+        ]
+      },
+      {
+        "feature": "same_second_share",
+        "iv": 1.753206531266287,
+        "categories": [
+          {
+            "value": "majority",
+            "attack_steps": 285,
+            "background_steps": 43,
+            "attack_share": 0.5745951368304085,
+            "background_share": 0.08978213597767568,
+            "woe": 1.8329267047170044,
+            "contribution": 0.879740429096392
+          },
+          {
+            "value": "minority",
+            "attack_steps": 0,
+            "background_steps": 9,
+            "attack_share": 0.0,
+            "background_share": 0.01384539600112929,
+            "woe": -1.8691489396319232,
+            "contribution": 0.02562031618175193
+          },
+          {
+            "value": "none",
+            "attack_steps": 1,
+            "background_steps": 72,
+            "attack_share": 0.0011044705175629038,
+            "background_share": 0.18082428256179076,
+            "woe": -3.922238010234826,
+            "contribution": 0.6978548392122078
+          },
+          {
+            "value": "single",
+            "attack_steps": 178,
+            "background_steps": 216,
+            "attack_share": 0.42430039265202596,
+            "background_share": 0.7155481854594047,
+            "woe": -0.5201962404040597,
+            "contribution": 0.14999094677593514
+          }
+        ]
+      },
+      {
+        "feature": "local_port_band",
+        "iv": 1.3072156815460747,
+        "categories": [
+          {
+            "value": "mixed",
+            "attack_steps": 1,
+            "background_steps": 33,
+            "attack_share": 0.015683481349393232,
+            "background_share": 0.06070793164797881,
+            "woe": -1.2129607123679618,
+            "contribution": 0.054066760415066764
+          },
+          {
+            "value": "system",
+            "attack_steps": 463,
+            "background_steps": 172,
+            "attack_share": 0.9843165186506275,
+            "background_share": 0.6761074021321076,
+            "woe": 0.3740427583755478,
+            "contribution": 0.11413055421808702
+          },
+          {
+            "value": "user",
+            "attack_steps": 0,
+            "background_steps": 135,
+            "attack_share": 0.0,
+            "background_share": 0.26318466621991404,
+            "woe": -4.371544966761021,
+            "contribution": 1.139018366912921
+          }
+        ]
+      },
+      {
+        "feature": "start_span",
+        "iv": 1.0593794294735677,
+        "categories": [
+          {
+            "value": "1_to_10s",
+            "attack_steps": 3,
+            "background_steps": 37,
+            "attack_share": 0.47076324380439427,
+            "background_share": 0.06701508523850289,
+            "woe": 1.9075432594354673,
+            "contribution": 0.7624654075980299
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 3,
+            "background_steps": 62,
+            "attack_share": 0.03247143321634937,
+            "background_share": 0.14966130179337744,
+            "woe": -1.451601940291109,
+            "contribution": 0.16841191020278526
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 458,
+            "background_steps": 241,
+            "attack_share": 0.4967653229792581,
+            "background_share": 0.7833236129681199,
+            "woe": -0.45296233728155405,
+            "contribution": 0.12850211167275258
+          }
+        ]
+      },
+      {
+        "feature": "local_port_diversity",
+        "iv": 0.6823092979178138,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 0,
+            "background_steps": 77,
+            "attack_share": 0.0,
+            "background_share": 0.15955533942148745,
+            "woe": -3.879250522490575,
+            "contribution": 0.6127655824787965
+          },
+          {
+            "value": "one",
+            "attack_steps": 462,
+            "background_steps": 261,
+            "attack_share": 0.9686330373012343,
+            "background_share": 0.8379508059464326,
+            "woe": 0.14438636316510448,
+            "contribution": 0.018680044794464393
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 2,
+            "background_steps": 2,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.002493854632079926,
+            "woe": 1.7794220482536522,
+            "contribution": 0.05086367064455291
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_reuse",
+        "iv": 0.5552730146938325,
+        "categories": [
+          {
+            "value": "all_distinct",
+            "attack_steps": 281,
+            "background_steps": 39,
+            "attack_share": 0.07272373364982655,
+            "background_share": 0.12319245132874274,
+            "woe": -0.5087856590871473,
+            "contribution": 0.02542098218967504
+          },
+          {
+            "value": "reused",
+            "attack_steps": 5,
+            "background_steps": 85,
+            "attack_share": 0.5029758736981463,
+            "background_share": 0.16125936321185294,
+            "woe": 1.1235356012719255,
+            "contribution": 0.3800913584230243
+          },
+          {
+            "value": "single",
+            "attack_steps": 178,
+            "background_steps": 216,
+            "attack_share": 0.42430039265202596,
+            "background_share": 0.7155481854594047,
+            "woe": -0.5193976122689722,
+            "contribution": 0.14976067408113322
+          }
+        ]
+      },
+      {
+        "feature": "host_unique_sources_100",
+        "iv": 0.4490198164548082,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 458,
+            "background_steps": 276,
+            "attack_share": 0.40402770872305493,
+            "background_share": 0.704436661854661,
+            "woe": -0.5523842221703541,
+            "contribution": 0.16428175424952646
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 6,
+            "background_steps": 60,
+            "attack_share": 0.595972291276943,
+            "background_share": 0.2747604340894058,
+            "woe": 0.7677484561131062,
+            "contribution": 0.24414380836654556
+          },
+          {
+            "value": "zero",
+            "attack_steps": 0,
+            "background_steps": 4,
+            "attack_share": 0.0,
+            "background_share": 0.02080290405593338,
+            "woe": -1.9710852242818973,
+            "contribution": 0.04059425383873619
+          }
+        ]
+      },
+      {
+        "feature": "active_seconds",
+        "iv": 0.369432475011248,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 4,
+            "background_steps": 95,
+            "attack_share": 0.4718677143219571,
+            "background_share": 0.2114808565483804,
+            "woe": 0.7938786751494724,
+            "contribution": 0.20464841793886498
+          },
+          {
+            "value": "one",
+            "attack_steps": 458,
+            "background_steps": 241,
+            "attack_share": 0.4967653229792581,
+            "background_share": 0.7833236129681199,
+            "woe": -0.45296233728155405,
+            "contribution": 0.12850211167275258
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 2,
+            "background_steps": 4,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.005195530483499846,
+            "woe": 1.4003219004266116,
+            "contribution": 0.036281945399630436
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_band",
+        "iv": 0.31503877012100856,
+        "categories": [
+          {
+            "value": "dynamic",
+            "attack_steps": 109,
+            "background_steps": 0,
+            "attack_share": 0.03243789813792835,
+            "background_share": 0.0,
+            "woe": 2.627953600943473,
+            "contribution": 0.08439283830642032
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 3,
+            "background_steps": 31,
+            "attack_share": 0.0007764099677917441,
+            "background_share": 0.0600388575299264,
+            "woe": -2.941765664506033,
+            "contribution": 0.17259287109854823
+          },
+          {
+            "value": "system",
+            "attack_steps": 17,
+            "background_steps": 211,
+            "attack_share": 0.7093799072390575,
+            "background_share": 0.5813731069140043,
+            "woe": 0.19821777433642435,
+            "contribution": 0.02511949082975553
+          },
+          {
+            "value": "user",
+            "attack_steps": 335,
+            "background_steps": 98,
+            "attack_share": 0.2574057846552211,
+            "background_share": 0.3585880355560694,
+            "woe": -0.3287753722830972,
+            "contribution": 0.032933569886284465
+          }
+        ]
+      },
+      {
+        "feature": "port_pair_diversity",
+        "iv": 0.29100078280459013,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 276,
+            "background_steps": 109,
+            "attack_share": 0.07142971703684034,
+            "background_share": 0.2623107150164622,
+            "woe": -1.267509950043797,
+            "contribution": 0.23952412857132604
+          },
+          {
+            "value": "one",
+            "attack_steps": 181,
+            "background_steps": 221,
+            "attack_share": 0.8959093036513945,
+            "background_share": 0.7248937325087746,
+            "woe": 0.21093119879645245,
+            "contribution": 0.03571179423963309
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 7,
+            "background_steps": 10,
+            "attack_share": 0.03266097931177271,
+            "background_share": 0.012795552474763418,
+            "woe": 0.8015987340378243,
+            "contribution": 0.015764859993630993
+          }
+        ]
+      },
+      {
+        "feature": "peer_service_diversity",
+        "iv": 0.19667087878076434,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 0,
+            "background_steps": 11,
+            "attack_share": 0.0,
+            "background_share": 0.04646882464442262,
+            "woe": -2.694711023160165,
+            "contribution": 0.12396785346259616
+          },
+          {
+            "value": "one",
+            "attack_steps": 462,
+            "background_steps": 329,
+            "attack_share": 0.9686330373012343,
+            "background_share": 0.9535311753555777,
+            "woe": 0.01565885682686656,
+            "contribution": 0.00023411311508587926
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.0,
+            "woe": 2.3336949171711443,
+            "contribution": 0.0724689122030823
+          }
+        ]
+      },
+      {
+        "feature": "peer_fanout",
+        "iv": 0.10902092998968056,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 0,
+            "background_steps": 11,
+            "attack_share": 0.0,
+            "background_share": 0.04646882464442262,
+            "woe": -2.322468822844038,
+            "contribution": 0.10684317250616944
+          },
+          {
+            "value": "one",
+            "attack_steps": 464,
+            "background_steps": 329,
+            "attack_share": 1.0000000000000209,
+            "background_share": 0.9535311753555777,
+            "woe": 0.047338297249415545,
+            "contribution": 0.0021777574835111202
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer_port",
+        "iv": 0.10748412293218446,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 281,
+            "background_steps": 55,
+            "attack_share": 0.07272373364982655,
+            "background_share": 0.14606116128104268,
+            "woe": -0.6748892370642561,
+            "contribution": 0.04899969417646367
+          },
+          {
+            "value": "majority",
+            "attack_steps": 0,
+            "background_steps": 10,
+            "attack_share": 0.0,
+            "background_share": 0.02338300449403941,
+            "woe": -2.072511627033293,
+            "contribution": 0.047976933201979724
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 183,
+            "background_steps": 275,
+            "attack_share": 0.9272762663501811,
+            "background_share": 0.8305558342249177,
+            "woe": 0.10973515770400939,
+            "contribution": 0.010507495553741055
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer",
+        "iv": 0.1074223752577011,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 0,
+            "background_steps": 8,
+            "attack_share": 0.0,
+            "background_share": 0.03822871329759186,
+            "woe": -2.513974056993158,
+            "contribution": 0.09514493352775154
+          },
+          {
+            "value": "majority",
+            "attack_steps": 0,
+            "background_steps": 3,
+            "attack_share": 0.0,
+            "background_share": 0.008240111346830755,
+            "woe": -1.2375951073178657,
+            "contribution": 0.01009594227172625
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 464,
+            "background_steps": 329,
+            "attack_share": 1.0000000000000209,
+            "background_share": 0.9535311753555777,
+            "woe": 0.04741963721154033,
+            "contribution": 0.002181499458223317
+          }
+        ]
+      },
+      {
+        "feature": "service_diversity",
+        "iv": 0.08944001653954968,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 0,
+            "background_steps": 1,
+            "attack_share": 0.0,
+            "background_share": 0.011347038575963662,
+            "woe": -1.4747791318748278,
+            "contribution": 0.016567031943405773
+          },
+          {
+            "value": "one",
+            "attack_steps": 462,
+            "background_steps": 339,
+            "attack_share": 0.9686330373012343,
+            "background_share": 0.9886529614240365,
+            "woe": -0.020387386579581886,
+            "contribution": 0.00040407239306160963
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 2,
+            "background_steps": 0,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.0,
+            "woe": 2.3336949171711443,
+            "contribution": 0.0724689122030823
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_diversity",
+        "iv": 0.08677087410994365,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 276,
+            "background_steps": 58,
+            "attack_share": 0.07142971703684034,
+            "background_share": 0.16197922757638952,
+            "woe": -0.7932676056016622,
+            "contribution": 0.07111169347996955
+          },
+          {
+            "value": "one",
+            "attack_steps": 183,
+            "background_steps": 275,
+            "attack_share": 0.9272762663501811,
+            "background_share": 0.8305558342249177,
+            "woe": 0.10973515770400939,
+            "contribution": 0.010507495553741055
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 5,
+            "background_steps": 7,
+            "attack_share": 0.0012940166129862402,
+            "background_share": 0.007464938198692578,
+            "woe": -0.8432650175427023,
+            "contribution": 0.005151685076233042
+          }
+        ]
+      },
+      {
+        "feature": "dominant_service",
+        "iv": 0.01621787619133891,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 2,
+            "background_steps": 1,
+            "attack_share": 0.031366962698786464,
+            "background_share": 0.011347038575963662,
+            "woe": 0.7979169980195416,
+            "contribution": 0.01581449537909516
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 462,
+            "background_steps": 339,
+            "attack_share": 0.9686330373012343,
+            "background_share": 0.9886529614240365,
+            "woe": -0.02035249301662927,
+            "contribution": 0.0004033808122437509
+          }
+        ]
+      },
+      {
+        "feature": "duration_band",
+        "iv": 4.17307418861911e-28,
+        "categories": [
+          {
+            "value": "1s_or_less",
+            "attack_steps": 464,
+            "background_steps": 340,
+            "attack_share": 1.0000000000000209,
+            "background_share": 1.0000000000000002,
+            "woe": 2.0428103653102672e-14,
+            "contribution": 4.17307418861911e-28
+          }
+        ]
+      },
+      {
+        "feature": "duration_spread",
+        "iv": 4.17307418861911e-28,
+        "categories": [
+          {
+            "value": "zero",
+            "attack_steps": 464,
+            "background_steps": 340,
+            "attack_share": 1.0000000000000209,
+            "background_share": 1.0000000000000002,
+            "woe": 2.0428103653102672e-14,
+            "contribution": 4.17307418861911e-28
+          }
+        ]
+      },
+      {
+        "feature": "local_port_presence",
+        "iv": 4.17307418861911e-28,
+        "categories": [
+          {
+            "value": "complete",
+            "attack_steps": 464,
+            "background_steps": 340,
+            "attack_share": 1.0000000000000209,
+            "background_share": 1.0000000000000002,
+            "woe": 2.0428103653102672e-14,
+            "contribution": 4.17307418861911e-28
+          }
+        ]
+      },
+      {
+        "feature": "median_duration",
+        "iv": 4.17307418861911e-28,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 464,
+            "background_steps": 340,
+            "attack_share": 1.0000000000000209,
+            "background_share": 1.0000000000000002,
+            "woe": 2.0428103653102672e-14,
+            "contribution": 4.17307418861911e-28
+          }
+        ]
+      }
+    ],
+    "out_ICMP": [
+      {
+        "feature": "host_unique_sources_100",
+        "iv": 5.39720009488733,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 1,
+            "background_steps": 0,
+            "attack_share": 0.5,
+            "background_share": 0.0,
+            "woe": 5.0072963928307415,
+            "contribution": 2.478611714451217
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 0,
+            "background_steps": 2,
+            "attack_share": 0.0,
+            "background_share": 0.5714285714285714,
+            "woe": -5.139991315310298,
+            "contribution": 2.9077665155183974
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.5,
+            "background_share": 0.42857142857142855,
+            "woe": 0.15303647358385478,
+            "contribution": 0.010821864917715448
+          }
+        ]
+      },
+      {
+        "feature": "host_same_service_100",
+        "iv": 0.020137025079911185,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 1,
+            "background_steps": 1,
+            "attack_share": 0.5,
+            "background_share": 0.42857142857142855,
+            "woe": 0.15248540050819717,
+            "contribution": 0.010782896178793945
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 2,
+            "attack_share": 0.5,
+            "background_share": 0.5714285714285714,
+            "woe": -0.13228061072287003,
+            "contribution": 0.00935412890111724
+          }
+        ]
+      },
+      {
+        "feature": "active_seconds",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "uniform",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer_port",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "dominant_service",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "uniform",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "duration_band",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "1s_or_less",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "duration_spread",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "host_count_2s",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "host_other_service_2s",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "largest_gap",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "single",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "local_port_band",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "local_port_diversity",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "local_port_presence",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "median_duration",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "median_gap",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "single",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "peer_fanout",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_band",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_diversity",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_reuse",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "peer_service_diversity",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "port_pair_diversity",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "missing",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "repeat_band",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "repeat_scale",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "1_to_5",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "same_second_share",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "single",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "service_count_2s",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "service_diversity",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "one",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "service_group",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "ICMP",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "service_other_host_2s",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      },
+      {
+        "feature": "start_span",
+        "iv": 4.930380657631323e-32,
+        "categories": [
+          {
+            "value": "same_second",
+            "attack_steps": 2,
+            "background_steps": 3,
+            "attack_share": 1.0,
+            "background_share": 0.9999999999999998,
+            "woe": 2.2204460492503128e-16,
+            "contribution": 4.930380657631323e-32
+          }
+        ]
+      }
+    ],
+    "out_TCP": [
+      {
+        "feature": "service_group",
+        "iv": 6.234103941350298,
+        "categories": [
+          {
+            "value": "file",
+            "attack_steps": 1,
+            "background_steps": 318,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.031211596007038708,
+            "woe": 2.4632877463704825,
+            "contribution": 0.8618298697798442
+          },
+          {
+            "value": "mail",
+            "attack_steps": 0,
+            "background_steps": 1685,
+            "attack_share": 0.0,
+            "background_share": 0.27358217315610417,
+            "woe": -5.096860762008003,
+            "contribution": 1.3804661411087842
+          },
+          {
+            "value": "mixed",
+            "attack_steps": 1,
+            "background_steps": 978,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.13603648336088292,
+            "woe": 0.6281003924947938,
+            "contribution": 0.07485074595740678
+          },
+          {
+            "value": "other",
+            "attack_steps": 3,
+            "background_steps": 196,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.02307741436299567,
+            "woe": 2.6786633103559225,
+            "contribution": 0.8907572733752033
+          },
+          {
+            "value": "remote",
+            "attack_steps": 0,
+            "background_steps": 22,
+            "attack_share": 0.0,
+            "background_share": 0.006729301568528533,
+            "woe": -1.6088787824912725,
+            "contribution": 0.010718364209444888
+          },
+          {
+            "value": "web",
+            "attack_steps": 0,
+            "background_steps": 2399,
+            "attack_share": 0.0,
+            "background_share": 0.5293630315444495,
+            "woe": -5.753973690980531,
+            "contribution": 3.015481546919615
+          }
+        ]
+      },
+      {
+        "feature": "host_same_service_100",
+        "iv": 6.034706222812954,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 0,
+            "background_steps": 3086,
+            "attack_share": 0.0,
+            "background_share": 0.6245870699552438,
+            "woe": -5.737122467488061,
+            "contribution": 3.547499186823339
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 1,
+            "background_steps": 66,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.008583640726469523,
+            "woe": 3.1934101794516,
+            "contribution": 0.7834979168910081
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 1,
+            "background_steps": 1469,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.22959958628137386,
+            "woe": 0.10952945437928403,
+            "contribution": 0.0029071924900518774
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 1,
+            "background_steps": 931,
+            "attack_share": 0.05128205128205128,
+            "background_share": 0.12986438633727793,
+            "woe": -0.9059486033934067,
+            "contribution": 0.07047964112772857
+          },
+          {
+            "value": "zero",
+            "attack_steps": 2,
+            "background_steps": 46,
+            "attack_share": 0.43589743589743585,
+            "background_share": 0.007365316699634029,
+            "woe": 3.842862911739516,
+            "contribution": 1.6303222854808264
+          }
+        ]
+      },
+      {
+        "feature": "median_gap",
+        "iv": 4.167011624348666,
+        "categories": [
+          {
+            "value": "1_to_5s",
+            "attack_steps": 0,
+            "background_steps": 364,
+            "attack_share": 0.0,
+            "background_share": 0.04940240131543337,
+            "woe": -3.0235104098413657,
+            "contribution": 0.14787498790188983
+          },
+          {
+            "value": "over_5s",
+            "attack_steps": 2,
+            "background_steps": 647,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.11357798502524728,
+            "woe": 1.7125213383724223,
+            "contribution": 0.8942327121174392
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 0,
+            "background_steps": 2810,
+            "attack_share": 0.0,
+            "background_share": 0.5753598541183869,
+            "woe": -5.433034003752718,
+            "contribution": 3.0946901553012056
+          },
+          {
+            "value": "single",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.31361130592899994,
+            "contribution": 0.03021376902813143
+          }
+        ]
+      },
+      {
+        "feature": "port_pair_diversity",
+        "iv": 3.517896311771468,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 1099,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.17134286094097295,
+            "woe": 1.3051815567609648,
+            "contribution": 0.6068910890737776
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.312755944391098,
+            "contribution": 0.03013136225435406
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 2722,
+            "attack_share": 0.0,
+            "background_share": 0.5669973795180939,
+            "woe": -5.132252284623739,
+            "contribution": 2.8808738604433364
+          }
+        ]
+      },
+      {
+        "feature": "repeat_band",
+        "iv": 3.517896311771468,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 1099,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.17134286094097295,
+            "woe": 1.3051815567609648,
+            "contribution": 0.6068910890737776
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.312755944391098,
+            "contribution": 0.03013136225435406
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 2722,
+            "attack_share": 0.0,
+            "background_share": 0.5669973795180939,
+            "woe": -5.132252284623739,
+            "contribution": 2.8808738604433364
+          }
+        ]
+      },
+      {
+        "feature": "local_port_diversity",
+        "iv": 3.493109907070953,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 1043,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.16594467931128573,
+            "woe": 1.336566944040235,
+            "contribution": 0.6286277340785491
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 1909,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.27351860669003947,
+            "woe": 0.2689822965704184,
+            "contribution": 0.02275622365954315
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 2646,
+            "attack_share": 0.0,
+            "background_share": 0.5605367139986751,
+            "woe": -5.120860382854706,
+            "contribution": 2.8417259493328606
+          }
+        ]
+      },
+      {
+        "feature": "repeat_scale",
+        "iv": 3.0299496335898515,
+        "categories": [
+          {
+            "value": "1_to_5",
+            "attack_steps": 5,
+            "background_steps": 2876,
+            "attack_share": 0.9999999999999998,
+            "background_share": 0.43300262048190735,
+            "woe": 0.8337185518576979,
+            "contribution": 0.46798907181734417
+          },
+          {
+            "value": "21_to_100",
+            "attack_steps": 0,
+            "background_steps": 1644,
+            "attack_share": 0.0,
+            "background_share": 0.3705078137301981,
+            "woe": -4.9953259974654465,
+            "contribution": 1.8322992410486383
+          },
+          {
+            "value": "6_to_20",
+            "attack_steps": 0,
+            "background_steps": 847,
+            "attack_share": 0.0,
+            "background_share": 0.1331570965629155,
+            "woe": -3.983975417610695,
+            "contribution": 0.5251896533931981
+          },
+          {
+            "value": "over_100",
+            "attack_steps": 0,
+            "background_steps": 231,
+            "attack_share": 0.0,
+            "background_share": 0.06333246922498127,
+            "woe": -3.2611556163087476,
+            "contribution": 0.2044716673306711
+          }
+        ]
+      },
+      {
+        "feature": "duration_band",
+        "iv": 2.841272203968171,
+        "categories": [
+          {
+            "value": "1s_or_less",
+            "attack_steps": 3,
+            "background_steps": 2457,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.39199998525693813,
+            "woe": -0.08722766130920104,
+            "contribution": 0.0028519406624620473
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 0,
+            "background_steps": 2256,
+            "attack_share": 0.0,
+            "background_share": 0.4492276603337801,
+            "woe": -4.900973802629643,
+            "contribution": 2.1796364647653395
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 2,
+            "background_steps": 885,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.15877235440928333,
+            "woe": 1.3798520379461452,
+            "contribution": 0.6587837985403695
+          }
+        ]
+      },
+      {
+        "feature": "host_other_service_2s",
+        "iv": 2.8335465817528744,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 0,
+            "background_steps": 63,
+            "attack_share": 0.0,
+            "background_share": 0.009670326796907332,
+            "woe": -1.5747324677040626,
+            "contribution": 0.015075895804594619
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 5,
+            "background_steps": 3225,
+            "attack_share": 0.9999999999999998,
+            "background_share": 0.5103027601379277,
+            "woe": 0.6703368174221034,
+            "contribution": 0.32497946837683445
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 4,
+            "attack_share": 0.0,
+            "background_share": 0.00045759250665994023,
+            "woe": -0.16653648604062307,
+            "contribution": 7.544378961669019e-05
+          },
+          {
+            "value": "zero",
+            "attack_steps": 0,
+            "background_steps": 2306,
+            "attack_share": 0.0,
+            "background_share": 0.47956932055850493,
+            "woe": -5.251799236793674,
+            "contribution": 2.4934157737818285
+          }
+        ]
+      },
+      {
+        "feature": "duration_spread",
+        "iv": 2.743074320725215,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 0,
+            "background_steps": 1620,
+            "attack_share": 0.0,
+            "background_share": 0.332157665265312,
+            "woe": -4.8868425018121044,
+            "contribution": 1.6069701739619926
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 0,
+            "background_steps": 388,
+            "attack_share": 0.0,
+            "background_share": 0.08263812238354477,
+            "woe": -3.5182304017237014,
+            "contribution": 0.2878325549660396
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 2,
+            "background_steps": 638,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.12556170721628734,
+            "woe": 1.6142917063349738,
+            "contribution": 0.823788061730607
+          },
+          {
+            "value": "zero",
+            "attack_steps": 3,
+            "background_steps": 2952,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.4596425051348571,
+            "woe": -0.24566697008264554,
+            "contribution": 0.024483530066575616
+          }
+        ]
+      },
+      {
+        "feature": "host_count_2s",
+        "iv": 2.3813722777582766,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 0,
+            "background_steps": 833,
+            "attack_share": 0.0,
+            "background_share": 0.14780723917942595,
+            "woe": -4.086508384674468,
+            "contribution": 0.5979753670000856
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 0,
+            "background_steps": 448,
+            "attack_share": 0.0,
+            "background_share": 0.10382677036525013,
+            "woe": -3.7404134948049474,
+            "contribution": 0.384471502466234
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 0,
+            "background_steps": 1092,
+            "attack_share": 0.0,
+            "background_share": 0.23806323031739657,
+            "woe": -4.556746866182772,
+            "contribution": 1.0739459399151228
+          },
+          {
+            "value": "zero",
+            "attack_steps": 5,
+            "background_steps": 3225,
+            "attack_share": 0.9999999999999998,
+            "background_share": 0.5103027601379277,
+            "woe": 0.6703368174221034,
+            "contribution": 0.32497946837683445
+          }
+        ]
+      },
+      {
+        "feature": "service_count_2s",
+        "iv": 2.165248510223175,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 1,
+            "background_steps": 1041,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.16697446323229645,
+            "woe": 0.8259367806064294,
+            "contribution": 0.17796006551601118
+          },
+          {
+            "value": "20_or_more",
+            "attack_steps": 0,
+            "background_steps": 857,
+            "attack_share": 0.0,
+            "background_share": 0.19297237699732825,
+            "woe": -4.349207186420062,
+            "contribution": 0.8308840803291682
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 0,
+            "background_steps": 1144,
+            "attack_share": 0.0,
+            "background_share": 0.23696736658212217,
+            "woe": -4.552181530725153,
+            "contribution": 1.067931284844316
+          },
+          {
+            "value": "zero",
+            "attack_steps": 4,
+            "background_steps": 2556,
+            "attack_share": 0.6153846153846154,
+            "background_share": 0.40308579318825427,
+            "woe": 0.420947917087636,
+            "contribution": 0.08847307953367943
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer",
+        "iv": 1.9747970086209399,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 1,
+            "background_steps": 1160,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.2318065852105275,
+            "woe": 0.09950065442362635,
+            "contribution": 0.00242360057174079
+          },
+          {
+            "value": "majority",
+            "attack_steps": 0,
+            "background_steps": 1822,
+            "attack_share": 0.0,
+            "background_share": 0.3749643489311467,
+            "woe": -4.721747264837903,
+            "contribution": 1.7527820200875937
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 4,
+            "background_steps": 2616,
+            "attack_share": 0.7435897435897435,
+            "background_share": 0.3932290658583286,
+            "woe": 0.6330889762678753,
+            "contribution": 0.21959138796160538
+          }
+        ]
+      },
+      {
+        "feature": "active_seconds",
+        "iv": 1.8368780723168994,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 2090,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.35006292589392346,
+            "woe": 0.600622990801019,
+            "contribution": 0.17301130721225708
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 2036,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.29308655112766274,
+            "woe": 0.20069619710230513,
+            "contribution": 0.013091198145536966
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 1472,
+            "attack_share": 0.0,
+            "background_share": 0.3568505229784171,
+            "woe": -4.672684948639715,
+            "contribution": 1.6507755669591053
+          }
+        ]
+      },
+      {
+        "feature": "median_duration",
+        "iv": 1.4946407932444195,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 3,
+            "background_steps": 4819,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.8892474476982659,
+            "woe": -0.9015679845365132,
+            "contribution": 0.47329646745621673
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 1,
+            "background_steps": 503,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.07673188946564602,
+            "woe": 1.176562539015042,
+            "contribution": 0.20928880726224294
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 1,
+            "background_steps": 276,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.03402066283608797,
+            "woe": 2.3396190774301884,
+            "contribution": 0.8120555185259598
+          }
+        ]
+      },
+      {
+        "feature": "dominant_service",
+        "iv": 1.3903389903665726,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 1,
+            "background_steps": 232,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.0334828255930615,
+            "woe": 2.3541089696884057,
+            "contribution": 0.8183382636766534
+          },
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 748,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.10282282983056279,
+            "woe": 0.8945961990576111,
+            "contribution": 0.1360247407608215
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 3,
+            "background_steps": 4618,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.8636943445763746,
+            "woe": -0.8725229757674305,
+            "contribution": 0.4359759859290977
+          }
+        ]
+      },
+      {
+        "feature": "host_unique_sources_100",
+        "iv": 1.2819147181351256,
+        "categories": [
+          {
+            "value": "1_to_4",
+            "attack_steps": 3,
+            "background_steps": 1500,
+            "attack_share": 0.4871794871794871,
+            "background_share": 0.2949195281704338,
+            "woe": 0.49746551669188843,
+            "contribution": 0.09468627284912398
+          },
+          {
+            "value": "5_to_19",
+            "attack_steps": 1,
+            "background_steps": 4032,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.6964968311030941,
+            "woe": -0.9910612232560991,
+            "contribution": 0.4317912116631336
+          },
+          {
+            "value": "zero",
+            "attack_steps": 1,
+            "background_steps": 66,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.008583640726469523,
+            "woe": 3.079039394719429,
+            "contribution": 0.7554372336228681
+          }
+        ]
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "iv": 1.254376023404883,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 0,
+            "background_steps": 3,
+            "attack_share": 0.0,
+            "background_share": 0.00020995420893809023,
+            "woe": -0.09887412451500334,
+            "contribution": 2.0551448211023835e-05
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 2,
+            "background_steps": 68,
+            "attack_share": 0.30769230769230765,
+            "background_share": 0.009068150439403578,
+            "woe": 3.3297492497399013,
+            "contribution": 0.9844001279313969
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 22,
+            "attack_share": 0.0,
+            "background_share": 0.0026086618194798607,
+            "woe": -0.8291139305739647,
+            "contribution": 0.0021412490761403054
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 358,
+            "attack_share": 0.0,
+            "background_share": 0.058988059022655234,
+            "woe": -3.4078117655225517,
+            "contribution": 0.19900999954711576
+          },
+          {
+            "value": "zero",
+            "attack_steps": 3,
+            "background_steps": 5147,
+            "attack_share": 0.6923076923076922,
+            "background_share": 0.9291251745095238,
+            "woe": -0.2934710968907018,
+            "contribution": 0.06880409540201911
+          }
+        ]
+      },
+      {
+        "feature": "dominant_peer_port",
+        "iv": 1.2359760409305045,
+        "categories": [
+          {
+            "value": "dispersed",
+            "attack_steps": 1,
+            "background_steps": 396,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.047962791052343086,
+            "woe": 2.0226885753088704,
+            "contribution": 0.6741339212995839
+          },
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 715,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.10004020828274257,
+            "woe": 0.9211498658756353,
+            "contribution": 0.14259984637102976
+          },
+          {
+            "value": "uniform",
+            "attack_steps": 3,
+            "background_steps": 4487,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.851997000664913,
+            "woe": -0.858940356663488,
+            "contribution": 0.41924227325989083
+          }
+        ]
+      },
+      {
+        "feature": "service_diversity",
+        "iv": 1.1939491334836099,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 980,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.13630565542362405,
+            "woe": 1.5196347037082816,
+            "contribution": 0.7593201057182095
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 4618,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.8636943445763746,
+            "woe": -0.8698272953098961,
+            "contribution": 0.43462902776540047
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_diversity",
+        "iv": 1.1687749506834817,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 1030,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.14082095268752026,
+            "woe": 1.4971905377210917,
+            "contribution": 0.7414127090405264
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 4487,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.851997000664913,
+            "woe": -0.858940356663488,
+            "contribution": 0.41924227325989083
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 81,
+            "attack_share": 0.0,
+            "background_share": 0.007182046647565082,
+            "woe": -1.142012669675783,
+            "contribution": 0.008119968383064589
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_reuse",
+        "iv": 1.1587080756946555,
+        "categories": [
+          {
+            "value": "all_distinct",
+            "attack_steps": 1,
+            "background_steps": 368,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.044832319962663625,
+            "woe": 2.085614964640645,
+            "contribution": 0.7015700779274631
+          },
+          {
+            "value": "reused",
+            "attack_steps": 1,
+            "background_steps": 3453,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.6935079204964023,
+            "woe": -0.9867813747143355,
+            "contribution": 0.4270066355128383
+          },
+          {
+            "value": "single",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.312755944391098,
+            "contribution": 0.03013136225435406
+          }
+        ]
+      },
+      {
+        "feature": "peer_fanout",
+        "iv": 0.8690060471628561,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 1,
+            "background_steps": 2425,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.465148978100454,
+            "woe": -0.5897456424071439,
+            "contribution": 0.1218717240032473
+          },
+          {
+            "value": "one",
+            "attack_steps": 4,
+            "background_steps": 2616,
+            "attack_share": 0.7435897435897435,
+            "background_share": 0.3932290658583286,
+            "woe": 0.6330889762678753,
+            "contribution": 0.21959138796160538
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 557,
+            "attack_share": 0.0,
+            "background_share": 0.14162195604121902,
+            "woe": -3.762634457329927,
+            "contribution": 0.5275429351980034
+          }
+        ]
+      },
+      {
+        "feature": "service_other_host_2s",
+        "iv": 0.6522354511411599,
+        "categories": [
+          {
+            "value": "all",
+            "attack_steps": 1,
+            "background_steps": 2201,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.4437762690432182,
+            "woe": -0.14237989214584168,
+            "contribution": 0.00833908714064668
+          },
+          {
+            "value": "no_history",
+            "attack_steps": 4,
+            "background_steps": 2556,
+            "attack_share": 0.6153846153846154,
+            "background_share": 0.40308579318825427,
+            "woe": 0.4213761653376859,
+            "contribution": 0.08856308696678176
+          },
+          {
+            "value": "over_half",
+            "attack_steps": 0,
+            "background_steps": 69,
+            "attack_share": 0.0,
+            "background_share": 0.013688801272192325,
+            "woe": -2.051036489690835,
+            "contribution": 0.02779546860029885
+          },
+          {
+            "value": "up_to_half",
+            "attack_steps": 0,
+            "background_steps": 116,
+            "attack_share": 0.0,
+            "background_share": 0.022467282953687592,
+            "woe": -2.4949646532333225,
+            "contribution": 0.055494526055405675
+          },
+          {
+            "value": "zero",
+            "attack_steps": 0,
+            "background_steps": 656,
+            "attack_share": 0.0,
+            "background_share": 0.11698185354264878,
+            "woe": -4.075943250186297,
+            "contribution": 0.4720432823780269
+          }
+        ]
+      },
+      {
+        "feature": "same_second_share",
+        "iv": 0.6163742912960045,
+        "categories": [
+          {
+            "value": "majority",
+            "attack_steps": 1,
+            "background_steps": 2906,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.5898313365793274,
+            "woe": -0.8275297695618022,
+            "contribution": 0.2731567109429649
+          },
+          {
+            "value": "minority",
+            "attack_steps": 0,
+            "background_steps": 120,
+            "attack_share": 0.0,
+            "background_share": 0.019169793422560415,
+            "woe": -2.1507428694191444,
+            "contribution": 0.04081700354669173
+          },
+          {
+            "value": "none",
+            "attack_steps": 1,
+            "background_steps": 795,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.12933911045717955,
+            "woe": 1.0770141893506204,
+            "contribution": 0.27218680777821647
+          },
+          {
+            "value": "single",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.31361130592899994,
+            "contribution": 0.03021376902813143
+          }
+        ]
+      },
+      {
+        "feature": "peer_service_diversity",
+        "iv": 0.5794180633998117,
+        "categories": [
+          {
+            "value": "2_to_5",
+            "attack_steps": 2,
+            "background_steps": 2524,
+            "attack_share": 0.641025641025641,
+            "background_share": 0.48254537624965516,
+            "woe": 0.28227991778507805,
+            "contribution": 0.044288438150407436
+          },
+          {
+            "value": "one",
+            "attack_steps": 3,
+            "background_steps": 2510,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.3743522213640513,
+            "woe": -0.041564370512966485,
+            "contribution": 0.0006327794583619569
+          },
+          {
+            "value": "over_5",
+            "attack_steps": 0,
+            "background_steps": 564,
+            "attack_share": 0.0,
+            "background_share": 0.14310240238629532,
+            "woe": -3.7727934320202614,
+            "contribution": 0.5344968457910423
+          }
+        ]
+      },
+      {
+        "feature": "largest_gap",
+        "iv": 0.5595477742431118,
+        "categories": [
+          {
+            "value": "1s",
+            "attack_steps": 0,
+            "background_steps": 208,
+            "attack_share": 0.0,
+            "background_share": 0.02366812872332226,
+            "woe": -2.542839315700575,
+            "contribution": 0.05958240576425863
+          },
+          {
+            "value": "2_to_10s",
+            "attack_steps": 1,
+            "background_steps": 494,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.06162957722286044,
+            "woe": 1.4012307814418206,
+            "contribution": 0.27020335647444815
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 1,
+            "background_steps": 2860,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.6216157429261557,
+            "woe": -0.478084163741541,
+            "contribution": 0.11217305692835611
+          },
+          {
+            "value": "single",
+            "attack_steps": 3,
+            "background_steps": 1777,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.26165975954093323,
+            "woe": 0.31412679077968453,
+            "contribution": 0.030263431587872217
+          },
+          {
+            "value": "zero",
+            "attack_steps": 0,
+            "background_steps": 259,
+            "attack_share": 0.0,
+            "background_share": 0.031426791586729,
+            "woe": -2.806764388899798,
+            "contribution": 0.08732552348817667
+          }
+        ]
+      },
+      {
+        "feature": "start_span",
+        "iv": 0.35209740301194464,
+        "categories": [
+          {
+            "value": "1_to_10s",
+            "attack_steps": 1,
+            "background_steps": 592,
+            "attack_share": 0.2564102564102564,
+            "background_share": 0.07430246415084134,
+            "woe": 1.2073623439709606,
+            "contribution": 0.2176713900085271
+          },
+          {
+            "value": "over_10s",
+            "attack_steps": 1,
+            "background_steps": 2970,
+            "attack_share": 0.3846153846153846,
+            "background_share": 0.6326109847214968,
+            "woe": -0.49420400602237763,
+            "contribution": 0.12133481485788057
+          },
+          {
+            "value": "same_second",
+            "attack_steps": 3,
+            "background_steps": 2036,
+            "attack_share": 0.358974358974359,
+            "background_share": 0.29308655112766274,
+            "woe": 0.20069619710230513,
+            "contribution": 0.013091198145536966
+          }
+        ]
+      },
+      {
+        "feature": "peer_port_band",
+        "iv": 0.03479007086870378,
+        "categories": [
+          {
+            "value": "mixed",
+            "attack_steps": 0,
+            "background_steps": 64,
+            "attack_share": 0.0,
+            "background_share": 0.00585284936631478,
+            "woe": -1.0073359247363562,
+            "contribution": 0.005836827574471702
+          },
+          {
+            "value": "system",
+            "attack_steps": 5,
+            "background_steps": 5362,
+            "attack_share": 0.9999999999999998,
+            "background_share": 0.9778536180098644,
+            "woe": 0.022319298034530748,
+            "contribution": 0.0004893487830241514
+          },
+          {
+            "value": "user",
+            "attack_steps": 0,
+            "background_steps": 172,
+            "attack_share": 0.0,
+            "background_share": 0.016293532623822972,
+            "woe": -1.7645902371804838,
+            "contribution": 0.02846389451120793
+          }
+        ]
+      },
+      {
+        "feature": "local_port_band",
+        "iv": 0.023091544957864345,
+        "categories": [
+          {
+            "value": "mixed",
+            "attack_steps": 0,
+            "background_steps": 50,
+            "attack_share": 0.0,
+            "background_share": 0.004436619784778176,
+            "woe": -0.840564992304956,
+            "contribution": 0.0036919746024995617
+          },
+          {
+            "value": "system",
+            "attack_steps": 0,
+            "background_steps": 139,
+            "attack_share": 0.0,
+            "background_share": 0.012470252263046638,
+            "woe": -1.548341975517682,
+            "contribution": 0.019115132873927777
+          },
+          {
+            "value": "user",
+            "attack_steps": 5,
+            "background_steps": 5409,
+            "attack_share": 0.9999999999999998,
+            "background_share": 0.983093127952177,
+            "woe": 0.01699371631236232,
+            "contribution": 0.00028443748143700714
+          }
+        ]
+      },
+      {
+        "feature": "local_port_presence",
+        "iv": 4.9303806576313294e-30,
+        "categories": [
+          {
+            "value": "complete",
+            "attack_steps": 5,
+            "background_steps": 5598,
+            "attack_share": 0.9999999999999998,
+            "background_share": 1.000000000000002,
+            "woe": -2.2204460492503154e-15,
+            "contribution": 4.9303806576313294e-30
+          }
+        ]
+      }
+    ]
+  },
+  "models": {
+    "gini": {
+      "trees": {
+        "external_ICMP": {
+          "attack_weight": 0,
+          "background_weight": 988.6666666666666
+        },
+        "external_TCP": {
+          "attack_weight": 0,
+          "background_weight": 60.0
+        },
+        "external_UDP": {
+          "attack_weight": 0,
+          "background_weight": 671.3333333333334
+        },
+        "in_ICMP": {
+          "attack_weight": 1.0666666666666667,
+          "background_weight": 0.3333333333333333
+        },
+        "in_TCP": {
+          "index": 0,
+          "feature": "service_group",
+          "value": "mail",
+          "same": {
+            "index": 29,
+            "feature": "host_same_src_port_100",
+            "value": "zero",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 1288.1117049617048
+            },
+            "other": {
+              "attack_weight": 1.3333333333333333,
+              "background_weight": 12.944444444444445
+            }
+          },
+          "other": {
+            "index": 15,
+            "feature": "dominant_service",
+            "value": "dispersed",
+            "same": {
+              "index": 21,
+              "feature": "largest_gap",
+              "value": "2_to_10s",
+              "same": {
+                "index": 28,
+                "feature": "host_same_service_100",
+                "value": "over_half",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 27.463467088467088
+                },
+                "other": {
+                  "attack_weight": 0.2,
+                  "background_weight": 6.548412698412698
+                }
+              },
+              "other": {
+                "index": 17,
+                "feature": "median_duration",
+                "value": "2_to_10s",
+                "same": {
+                  "attack_weight": 4.0,
+                  "background_weight": 7.03452380952381
+                },
+                "other": {
+                  "attack_weight": 2.8700413703342167,
+                  "background_weight": 28.637301587301586
+                }
+              }
+            },
+            "other": {
+              "index": 10,
+              "feature": "repeat_scale",
+              "value": "6_to_20",
+              "same": {
+                "index": 7,
+                "feature": "start_span",
+                "value": "over_10s",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 113.24411976911976
+                },
+                "other": {
+                  "attack_weight": 0.0044004400440044,
+                  "background_weight": 18.82136752136752
+                }
+              },
+              "other": {
+                "index": 28,
+                "feature": "host_same_service_100",
+                "value": "over_half",
+                "same": {
+                  "attack_weight": 1.3333333333333333,
+                  "background_weight": 175.39411976911975
+                },
+                "other": {
+                  "attack_weight": 7.50813461627853,
+                  "background_weight": 235.46024253524254
+                }
+              }
+            }
+          }
+        },
+        "in_UDP": {
+          "index": 24,
+          "feature": "host_count_2s",
+          "value": "zero",
+          "same": {
+            "index": 30,
+            "feature": "host_unique_sources_100",
+            "value": "5_to_19",
+            "same": {
+              "index": 29,
+              "feature": "host_same_src_port_100",
+              "value": "zero",
+              "same": {
+                "attack_weight": 1.5333333333333334,
+                "background_weight": 12.3125
+              },
+              "other": {
+                "attack_weight": 0,
+                "background_weight": 11.901785714285714
+              }
+            },
+            "other": {
+              "index": 4,
+              "feature": "peer_port_band",
+              "value": "system",
+              "same": {
+                "attack_weight": 0,
+                "background_weight": 40.22511655011655
+              },
+              "other": {
+                "index": 11,
+                "feature": "peer_port_diversity",
+                "value": "one",
+                "same": {
+                  "attack_weight": 0.09014084507042254,
+                  "background_weight": 12.280988455988457
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 9.355999555999556
+                }
+              }
+            }
+          },
+          "other": {
+            "attack_weight": 2.627282728272827,
+            "background_weight": 2.052331002331002
+          }
+        },
+        "out_ICMP": {
+          "attack_weight": 0.13333333333333333,
+          "background_weight": 2.3333333333333335
+        },
+        "out_TCP": {
+          "index": 28,
+          "feature": "host_same_service_100",
+          "value": "all",
+          "same": {
+            "attack_weight": 0,
+            "background_weight": 1933.667334054834
+          },
+          "other": {
+            "index": 0,
+            "feature": "service_group",
+            "value": "mail",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 832.6533189033189
+            },
+            "other": {
+              "index": 30,
+              "feature": "host_unique_sources_100",
+              "value": "5_to_19",
+              "same": {
+                "index": 20,
+                "feature": "same_second_share",
+                "value": "majority",
+                "same": {
+                  "attack_weight": 0.3333333333333333,
+                  "background_weight": 15.490512265512265
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 279.64128787878786
+                }
+              },
+              "other": {
+                "index": 0,
+                "feature": "service_group",
+                "value": "web",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 19.181349206349207
+                },
+                "other": {
+                  "attack_weight": 0.9666666666666667,
+                  "background_weight": 15.279365079365078
+                }
+              }
+            }
+          }
+        },
+        "out_UDP": {
+          "attack_weight": 0,
+          "background_weight": 371.6317404817405
+        }
+      },
+      "validation": {
+        "TP": 52,
+        "FP": 229,
+        "FN": 936,
+        "TN": 4366,
+        "recall": 0.05263157894736842,
+        "FPR": 0.04983677910772579,
+        "precision": 0.18505338078291814,
+        "episodes": 13,
+        "total_episodes": 19,
+        "normal_fitness": 0.9963331675364444,
+        "marked_fitness": 0.9923967990243421,
+        "cutoff": 0.976744186047
+      },
+      "patterns": 12,
+      "training_bad": 29,
+      "validation_bad": {
+        "pair": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 974,
+          "TN": 4565,
+          "recall": 0.01417004048582996,
+          "FPR": 0.006528835690968444,
+          "precision": 0.3181818181818182,
+          "episodes": 6,
+          "total_episodes": 19
+        },
+        "matched": 6,
+        "localized": 5,
+        "localized_multi": 1,
+        "localized_ids": [
+          "1/27a",
+          "1/27b",
+          "1/27e",
+          "1/34",
+          "1/39"
+        ]
+      },
+      "test": {
+        "TP": 5268,
+        "FP": 537,
+        "FN": 3991,
+        "TN": 10145,
+        "recall": 0.5689599308780646,
+        "FPR": 0.05027148474068527,
+        "precision": 0.9074935400516796,
+        "episodes": 81,
+        "total_episodes": 140,
+        "normal_fitness": 0.9961074339068786,
+        "marked_fitness": 0.9182722373991381
+      },
+      "test_bad": {
+        "pair": {
+          "TP": 123,
+          "FP": 91,
+          "FN": 9136,
+          "TN": 10591,
+          "recall": 0.013284371962414948,
+          "FPR": 0.00851900393184797,
+          "precision": 0.5747663551401869,
+          "episodes": 39,
+          "total_episodes": 140
+        },
+        "matched": 39,
+        "localized": 21,
+        "localized_multi": 7,
+        "localized_ids": [
+          "2/109",
+          "2/113e",
+          "2/114",
+          "2/122",
+          "2/129s",
+          "2/132",
+          "2/45a",
+          "2/45s",
+          "2/48b",
+          "2/50a",
+          "2/50e",
+          "2/53",
+          "2/55",
+          "2/66",
+          "2/68",
+          "2/73",
+          "2/76e",
+          "2/78",
+          "2/80",
+          "2/87s",
+          "2/91a"
+        ]
+      }
+    },
+    "woe_gini": {
+      "trees": {
+        "external_ICMP": {
+          "attack_weight": 0,
+          "background_weight": 988.6666666666666
+        },
+        "external_TCP": {
+          "attack_weight": 0,
+          "background_weight": 60.0
+        },
+        "external_UDP": {
+          "attack_weight": 0,
+          "background_weight": 671.3333333333334
+        },
+        "in_ICMP": {
+          "attack_weight": 1.0666666666666667,
+          "background_weight": 0.3333333333333333
+        },
+        "in_TCP": {
+          "index": 0,
+          "feature": "service_group",
+          "value": "mail",
+          "same": {
+            "index": 29,
+            "feature": "host_same_src_port_100",
+            "value": "zero",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 1288.1117049617048
+            },
+            "other": {
+              "attack_weight": 1.3333333333333333,
+              "background_weight": 12.944444444444445
+            }
+          },
+          "other": {
+            "index": 0,
+            "feature": "service_group",
+            "value": "web",
+            "same": {
+              "index": 28,
+              "feature": "host_same_service_100",
+              "value": "all",
+              "same": {
+                "index": 18,
+                "feature": "duration_spread",
+                "value": "over_10s",
+                "same": {
+                  "attack_weight": 1.0,
+                  "background_weight": 26.333333333333332
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 25.333333333333332
+                }
+              },
+              "other": {
+                "attack_weight": 0,
+                "background_weight": 147.3761904761905
+              }
+            },
+            "other": {
+              "index": 0,
+              "feature": "service_group",
+              "value": "file",
+              "same": {
+                "index": 29,
+                "feature": "host_same_src_port_100",
+                "value": "over_half",
+                "same": {
+                  "attack_weight": 0.3333333333333333,
+                  "background_weight": 12.28968253968254
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 93.70026085026085
+                }
+              },
+              "other": {
+                "index": 0,
+                "feature": "service_group",
+                "value": "other",
+                "same": {
+                  "attack_weight": 4.015742419312354,
+                  "background_weight": 20.898015873015872
+                },
+                "other": {
+                  "attack_weight": 10.566834007344397,
+                  "background_weight": 286.67273837273837
+                }
+              }
+            }
+          }
+        },
+        "in_UDP": {
+          "index": 26,
+          "feature": "host_other_service_2s",
+          "value": "no_history",
+          "same": {
+            "index": 8,
+            "feature": "median_gap",
+            "value": "single",
+            "same": {
+              "attack_weight": 1.6187793427230046,
+              "background_weight": 63.060346597846596
+            },
+            "other": {
+              "index": 7,
+              "feature": "start_span",
+              "value": "over_10s",
+              "same": {
+                "index": 4,
+                "feature": "peer_port_band",
+                "value": "system",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 5.856486568986569
+                },
+                "other": {
+                  "attack_weight": 0.004694835680751174,
+                  "background_weight": 6.699206349206349
+                }
+              },
+              "other": {
+                "attack_weight": 0,
+                "background_weight": 10.46035076035076
+              }
+            }
+          },
+          "other": {
+            "attack_weight": 2.627282728272827,
+            "background_weight": 2.052331002331002
+          }
+        },
+        "out_ICMP": {
+          "attack_weight": 0.13333333333333333,
+          "background_weight": 2.3333333333333335
+        },
+        "out_TCP": {
+          "index": 28,
+          "feature": "host_same_service_100",
+          "value": "all",
+          "same": {
+            "attack_weight": 0,
+            "background_weight": 1933.667334054834
+          },
+          "other": {
+            "index": 0,
+            "feature": "service_group",
+            "value": "mail",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 832.6533189033189
+            },
+            "other": {
+              "index": 18,
+              "feature": "duration_spread",
+              "value": "over_10s",
+              "same": {
+                "index": 8,
+                "feature": "median_gap",
+                "value": "over_5s",
+                "same": {
+                  "attack_weight": 0.8333333333333333,
+                  "background_weight": 17.324404761904763
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 4.770634920634921
+                }
+              },
+              "other": {
+                "index": 0,
+                "feature": "service_group",
+                "value": "other",
+                "same": {
+                  "attack_weight": 0.4666666666666667,
+                  "background_weight": 52.705988455988454
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 254.79148629148628
+                }
+              }
+            }
+          }
+        },
+        "out_UDP": {
+          "attack_weight": 0,
+          "background_weight": 371.6317404817405
+        }
+      },
+      "validation": {
+        "TP": 34,
+        "FP": 23,
+        "FN": 954,
+        "TN": 4572,
+        "recall": 0.03441295546558704,
+        "FPR": 0.00500544069640914,
+        "precision": 0.5964912280701754,
+        "episodes": 6,
+        "total_episodes": 19,
+        "normal_fitness": 0.999381681662161,
+        "marked_fitness": 0.9939451790942014,
+        "cutoff": 1.0
+      },
+      "patterns": 4,
+      "training_bad": 15,
+      "validation_bad": {
+        "pair": {
+          "TP": 12,
+          "FP": 14,
+          "FN": 976,
+          "TN": 4581,
+          "recall": 0.012145748987854251,
+          "FPR": 0.003046789989118607,
+          "precision": 0.46153846153846156,
+          "episodes": 3,
+          "total_episodes": 19
+        },
+        "matched": 3,
+        "localized": 3,
+        "localized_multi": 0,
+        "localized_ids": [
+          "1/31",
+          "1/34",
+          "1/39"
+        ]
+      },
+      "test": {
+        "TP": 3143,
+        "FP": 78,
+        "FN": 6116,
+        "TN": 10604,
+        "recall": 0.33945350469813157,
+        "FPR": 0.007302003370155402,
+        "precision": 0.9757839180378765,
+        "episodes": 29,
+        "total_episodes": 140,
+        "normal_fitness": 0.9989764990427363,
+        "marked_fitness": 0.9676134187939901
+      },
+      "test_bad": {
+        "pair": {
+          "TP": 43,
+          "FP": 42,
+          "FN": 9216,
+          "TN": 10640,
+          "recall": 0.004644130035640998,
+          "FPR": 0.003931847968545216,
+          "precision": 0.5058823529411764,
+          "episodes": 20,
+          "total_episodes": 140
+        },
+        "matched": 20,
+        "localized": 13,
+        "localized_multi": 0,
+        "localized_ids": [
+          "2/109",
+          "2/114",
+          "2/118",
+          "2/132",
+          "2/143",
+          "2/49",
+          "2/53",
+          "2/55",
+          "2/66",
+          "2/73",
+          "2/78",
+          "2/80",
+          "2/88"
+        ]
+      }
+    },
+    "iv": {
+      "trees": {
+        "external_ICMP": {
+          "attack_weight": 0,
+          "background_weight": 988.6666666666666
+        },
+        "external_TCP": {
+          "attack_weight": 0,
+          "background_weight": 60.0
+        },
+        "external_UDP": {
+          "attack_weight": 0,
+          "background_weight": 671.3333333333334
+        },
+        "in_ICMP": {
+          "attack_weight": 1.0666666666666667,
+          "background_weight": 0.3333333333333333
+        },
+        "in_TCP": {
+          "index": 0,
+          "feature": "service_group",
+          "value": "mail",
+          "same": {
+            "index": 29,
+            "feature": "host_same_src_port_100",
+            "value": "zero",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 1288.1117049617048
+            },
+            "other": {
+              "attack_weight": 1.3333333333333333,
+              "background_weight": 12.944444444444445
+            }
+          },
+          "other": {
+            "index": 15,
+            "feature": "dominant_service",
+            "value": "dispersed",
+            "same": {
+              "index": 21,
+              "feature": "largest_gap",
+              "value": "2_to_10s",
+              "same": {
+                "index": 28,
+                "feature": "host_same_service_100",
+                "value": "over_half",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 27.463467088467088
+                },
+                "other": {
+                  "attack_weight": 0.2,
+                  "background_weight": 6.548412698412698
+                }
+              },
+              "other": {
+                "index": 27,
+                "feature": "service_other_host_2s",
+                "value": "all",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 8.658333333333333
+                },
+                "other": {
+                  "attack_weight": 6.870041370334216,
+                  "background_weight": 27.013492063492063
+                }
+              }
+            },
+            "other": {
+              "index": 10,
+              "feature": "repeat_scale",
+              "value": "6_to_20",
+              "same": {
+                "index": 7,
+                "feature": "start_span",
+                "value": "over_10s",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 113.24411976911976
+                },
+                "other": {
+                  "attack_weight": 0.0044004400440044,
+                  "background_weight": 18.82136752136752
+                }
+              },
+              "other": {
+                "index": 8,
+                "feature": "median_gap",
+                "value": "1_to_5s",
+                "same": {
+                  "attack_weight": 0.0011001100110011,
+                  "background_weight": 57.61419968919969
+                },
+                "other": {
+                  "attack_weight": 8.840367839600862,
+                  "background_weight": 353.2401626151626
+                }
+              }
+            }
+          }
+        },
+        "in_UDP": {
+          "index": 24,
+          "feature": "host_count_2s",
+          "value": "zero",
+          "same": {
+            "index": 29,
+            "feature": "host_same_src_port_100",
+            "value": "zero",
+            "same": {
+              "index": 30,
+              "feature": "host_unique_sources_100",
+              "value": "1_to_4",
+              "same": {
+                "index": 2,
+                "feature": "repeat_band",
+                "value": "one",
+                "same": {
+                  "attack_weight": 0.06666666666666667,
+                  "background_weight": 13.803210678210679
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 5.30050505050505
+                }
+              },
+              "other": {
+                "attack_weight": 1.5333333333333334,
+                "background_weight": 12.3125
+              }
+            },
+            "other": {
+              "index": 4,
+              "feature": "peer_port_band",
+              "value": "system",
+              "same": {
+                "attack_weight": 0,
+                "background_weight": 48.2102355977356
+              },
+              "other": {
+                "attack_weight": 0.023474178403755867,
+                "background_weight": 6.44993894993895
+              }
+            }
+          },
+          "other": {
+            "attack_weight": 2.627282728272827,
+            "background_weight": 2.052331002331002
+          }
+        },
+        "out_ICMP": {
+          "attack_weight": 0.13333333333333333,
+          "background_weight": 2.3333333333333335
+        },
+        "out_TCP": {
+          "index": 28,
+          "feature": "host_same_service_100",
+          "value": "all",
+          "same": {
+            "attack_weight": 0,
+            "background_weight": 1933.667334054834
+          },
+          "other": {
+            "index": 0,
+            "feature": "service_group",
+            "value": "mail",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 832.6533189033189
+            },
+            "other": {
+              "index": 30,
+              "feature": "host_unique_sources_100",
+              "value": "5_to_19",
+              "same": {
+                "index": 20,
+                "feature": "same_second_share",
+                "value": "majority",
+                "same": {
+                  "attack_weight": 0.3333333333333333,
+                  "background_weight": 15.490512265512265
+                },
+                "other": {
+                  "attack_weight": 0,
+                  "background_weight": 279.64128787878786
+                }
+              },
+              "other": {
+                "index": 0,
+                "feature": "service_group",
+                "value": "web",
+                "same": {
+                  "attack_weight": 0,
+                  "background_weight": 19.181349206349207
+                },
+                "other": {
+                  "attack_weight": 0.9666666666666667,
+                  "background_weight": 15.279365079365078
+                }
+              }
+            }
+          }
+        },
+        "out_UDP": {
+          "attack_weight": 0,
+          "background_weight": 371.6317404817405
+        }
+      },
+      "validation": {
+        "TP": 34,
+        "FP": 19,
+        "FN": 954,
+        "TN": 4576,
+        "recall": 0.03441295546558704,
+        "FPR": 0.004134929270946681,
+        "precision": 0.6415094339622641,
+        "episodes": 6,
+        "total_episodes": 19,
+        "normal_fitness": 0.9996718521373149,
+        "marked_fitness": 0.9939451790942014,
+        "cutoff": 1.0
+      },
+      "patterns": 3,
+      "training_bad": 14,
+      "validation_bad": {
+        "pair": {
+          "TP": 12,
+          "FP": 14,
+          "FN": 976,
+          "TN": 4581,
+          "recall": 0.012145748987854251,
+          "FPR": 0.003046789989118607,
+          "precision": 0.46153846153846156,
+          "episodes": 3,
+          "total_episodes": 19
+        },
+        "matched": 3,
+        "localized": 2,
+        "localized_multi": 0,
+        "localized_ids": [
+          "1/34",
+          "1/39"
+        ]
+      },
+      "test": {
+        "TP": 3140,
+        "FP": 62,
+        "FN": 6119,
+        "TN": 10620,
+        "recall": 0.3391294956258775,
+        "FPR": 0.005804156524995319,
+        "precision": 0.9806371018113679,
+        "episodes": 26,
+        "total_episodes": 140,
+        "normal_fitness": 0.9994757813244558,
+        "marked_fitness": 0.9677162788169278
+      },
+      "test_bad": {
+        "pair": {
+          "TP": 33,
+          "FP": 39,
+          "FN": 9226,
+          "TN": 10643,
+          "recall": 0.003564099794794254,
+          "FPR": 0.003651001685077701,
+          "precision": 0.4583333333333333,
+          "episodes": 15,
+          "total_episodes": 140
+        },
+        "matched": 15,
+        "localized": 8,
+        "localized_multi": 0,
+        "localized_ids": [
+          "2/109",
+          "2/114",
+          "2/132",
+          "2/49",
+          "2/53",
+          "2/55",
+          "2/73",
+          "2/78"
+        ]
+      }
+    }
+  },
+  "woe_selection": {
+    "in_ICMP": [],
+    "in_TCP": [
+      {
+        "feature": "duration_spread",
+        "value": "1s",
+        "woe": -3.507269002698699,
+        "score": 3.507269002698699,
+        "attack_steps": 11,
+        "background_steps": 402
+      },
+      {
+        "feature": "service_group",
+        "value": "other",
+        "woe": 2.923404551775404,
+        "score": 2.923404551775404,
+        "attack_steps": 618,
+        "background_steps": 59
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "value": "no_history",
+        "woe": 2.6380937540130285,
+        "score": 2.6380937540130285,
+        "attack_steps": 4,
+        "background_steps": 24
+      },
+      {
+        "feature": "largest_gap",
+        "value": "zero",
+        "woe": 2.601879895526049,
+        "score": 2.601879895526049,
+        "attack_steps": 310,
+        "background_steps": 23
+      },
+      {
+        "feature": "host_same_service_100",
+        "value": "zero",
+        "woe": 2.586397679579545,
+        "score": 2.586397679579545,
+        "attack_steps": 325,
+        "background_steps": 48
+      }
+    ],
+    "in_UDP": [
+      {
+        "feature": "peer_port_band",
+        "value": "mixed",
+        "woe": -2.941765664506033,
+        "score": 2.941765664506033,
+        "attack_steps": 3,
+        "background_steps": 31
+      },
+      {
+        "feature": "host_other_service_2s",
+        "value": "zero",
+        "woe": 2.9082748240480383,
+        "score": 2.9082748240480383,
+        "attack_steps": 2,
+        "background_steps": 18
+      },
+      {
+        "feature": "service_count_2s",
+        "value": "1_to_4",
+        "woe": -1.9236178365659349,
+        "score": 1.9236178365659349,
+        "attack_steps": 36,
+        "background_steps": 42
+      },
+      {
+        "feature": "start_span",
+        "value": "1_to_10s",
+        "woe": 1.9075432594354673,
+        "score": 1.9075432594354673,
+        "attack_steps": 3,
+        "background_steps": 37
+      },
+      {
+        "feature": "median_gap",
+        "value": "same_second",
+        "woe": 1.8983232596407924,
+        "score": 1.8983232596407924,
+        "attack_steps": 284,
+        "background_steps": 38
+      }
+    ],
+    "out_ICMP": [],
+    "out_TCP": [
+      {
+        "feature": "host_same_service_100",
+        "value": "zero",
+        "woe": 3.842862911739516,
+        "score": 3.842862911739516,
+        "attack_steps": 2,
+        "background_steps": 46
+      },
+      {
+        "feature": "host_same_src_port_100",
+        "value": "no_history",
+        "woe": 3.3297492497399013,
+        "score": 3.3297492497399013,
+        "attack_steps": 2,
+        "background_steps": 68
+      },
+      {
+        "feature": "service_group",
+        "value": "other",
+        "woe": 2.6786633103559225,
+        "score": 2.6786633103559225,
+        "attack_steps": 3,
+        "background_steps": 196
+      },
+      {
+        "feature": "median_gap",
+        "value": "over_5s",
+        "woe": 1.7125213383724223,
+        "score": 1.7125213383724223,
+        "attack_steps": 2,
+        "background_steps": 647
+      },
+      {
+        "feature": "duration_spread",
+        "value": "over_10s",
+        "woe": 1.6142917063349738,
+        "score": 1.6142917063349738,
+        "attack_steps": 2,
+        "background_steps": 638
+      }
+    ]
+  }
+}

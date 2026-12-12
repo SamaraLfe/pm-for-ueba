@@ -1,0 +1,1360 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1797062439.2505896" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1797062439.2505896</text>
+    </name>
+    <page id="n0">
+      <place id="p_46">
+        <name>
+          <text>p_46</text>
+        </name>
+      </place>
+      <place id="p_38">
+        <name>
+          <text>p_38</text>
+        </name>
+      </place>
+      <place id="p_15">
+        <name>
+          <text>p_15</text>
+        </name>
+      </place>
+      <place id="p_41">
+        <name>
+          <text>p_41</text>
+        </name>
+      </place>
+      <place id="p_35">
+        <name>
+          <text>p_35</text>
+        </name>
+      </place>
+      <place id="p_28">
+        <name>
+          <text>p_28</text>
+        </name>
+      </place>
+      <place id="p_42">
+        <name>
+          <text>p_42</text>
+        </name>
+      </place>
+      <place id="p_59">
+        <name>
+          <text>p_59</text>
+        </name>
+      </place>
+      <place id="p_44">
+        <name>
+          <text>p_44</text>
+        </name>
+      </place>
+      <place id="p_79">
+        <name>
+          <text>p_79</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_60">
+        <name>
+          <text>p_60</text>
+        </name>
+      </place>
+      <place id="p_0">
+        <name>
+          <text>p_0</text>
+        </name>
+      </place>
+      <place id="p_14">
+        <name>
+          <text>p_14</text>
+        </name>
+      </place>
+      <place id="p_12">
+        <name>
+          <text>p_12</text>
+        </name>
+      </place>
+      <place id="p_10">
+        <name>
+          <text>p_10</text>
+        </name>
+      </place>
+      <place id="p_43">
+        <name>
+          <text>p_43</text>
+        </name>
+      </place>
+      <place id="p_37">
+        <name>
+          <text>p_37</text>
+        </name>
+      </place>
+      <place id="p_70">
+        <name>
+          <text>p_70</text>
+        </name>
+      </place>
+      <place id="p_68">
+        <name>
+          <text>p_68</text>
+        </name>
+      </place>
+      <place id="p_49">
+        <name>
+          <text>p_49</text>
+        </name>
+      </place>
+      <place id="p_1">
+        <name>
+          <text>p_1</text>
+        </name>
+      </place>
+      <place id="p_11">
+        <name>
+          <text>p_11</text>
+        </name>
+      </place>
+      <place id="p_63">
+        <name>
+          <text>p_63</text>
+        </name>
+      </place>
+      <place id="p_2">
+        <name>
+          <text>p_2</text>
+        </name>
+      </place>
+      <place id="p_21">
+        <name>
+          <text>p_21</text>
+        </name>
+      </place>
+      <place id="p_76">
+        <name>
+          <text>p_76</text>
+        </name>
+      </place>
+      <place id="p_20">
+        <name>
+          <text>p_20</text>
+        </name>
+      </place>
+      <place id="p_77">
+        <name>
+          <text>p_77</text>
+        </name>
+      </place>
+      <place id="p_73">
+        <name>
+          <text>p_73</text>
+        </name>
+      </place>
+      <place id="p_33">
+        <name>
+          <text>p_33</text>
+        </name>
+      </place>
+      <place id="p_18">
+        <name>
+          <text>p_18</text>
+        </name>
+      </place>
+      <place id="p_32">
+        <name>
+          <text>p_32</text>
+        </name>
+      </place>
+      <place id="p_19">
+        <name>
+          <text>p_19</text>
+        </name>
+      </place>
+      <place id="p_45">
+        <name>
+          <text>p_45</text>
+        </name>
+      </place>
+      <place id="p_23">
+        <name>
+          <text>p_23</text>
+        </name>
+      </place>
+      <place id="p_67">
+        <name>
+          <text>p_67</text>
+        </name>
+      </place>
+      <place id="p_29">
+        <name>
+          <text>p_29</text>
+        </name>
+      </place>
+      <place id="p_55">
+        <name>
+          <text>p_55</text>
+        </name>
+      </place>
+      <place id="p_26">
+        <name>
+          <text>p_26</text>
+        </name>
+      </place>
+      <place id="p_62">
+        <name>
+          <text>p_62</text>
+        </name>
+      </place>
+      <place id="p_72">
+        <name>
+          <text>p_72</text>
+        </name>
+      </place>
+      <place id="p_52">
+        <name>
+          <text>p_52</text>
+        </name>
+      </place>
+      <place id="p_69">
+        <name>
+          <text>p_69</text>
+        </name>
+      </place>
+      <place id="p_7">
+        <name>
+          <text>p_7</text>
+        </name>
+      </place>
+      <place id="p_50">
+        <name>
+          <text>p_50</text>
+        </name>
+      </place>
+      <place id="p_31">
+        <name>
+          <text>p_31</text>
+        </name>
+      </place>
+      <place id="p_25">
+        <name>
+          <text>p_25</text>
+        </name>
+      </place>
+      <place id="p_54">
+        <name>
+          <text>p_54</text>
+        </name>
+      </place>
+      <place id="p_74">
+        <name>
+          <text>p_74</text>
+        </name>
+      </place>
+      <place id="p_39">
+        <name>
+          <text>p_39</text>
+        </name>
+      </place>
+      <place id="p_36">
+        <name>
+          <text>p_36</text>
+        </name>
+      </place>
+      <place id="p_24">
+        <name>
+          <text>p_24</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <place id="p_78">
+        <name>
+          <text>p_78</text>
+        </name>
+      </place>
+      <place id="p_61">
+        <name>
+          <text>p_61</text>
+        </name>
+      </place>
+      <place id="p_27">
+        <name>
+          <text>p_27</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_30">
+        <name>
+          <text>p_30</text>
+        </name>
+      </place>
+      <place id="p_53">
+        <name>
+          <text>p_53</text>
+        </name>
+      </place>
+      <place id="p_9">
+        <name>
+          <text>p_9</text>
+        </name>
+      </place>
+      <place id="p_17">
+        <name>
+          <text>p_17</text>
+        </name>
+      </place>
+      <place id="p_66">
+        <name>
+          <text>p_66</text>
+        </name>
+      </place>
+      <place id="p_40">
+        <name>
+          <text>p_40</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_47">
+        <name>
+          <text>p_47</text>
+        </name>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+      </place>
+      <place id="p_71">
+        <name>
+          <text>p_71</text>
+        </name>
+      </place>
+      <place id="p_65">
+        <name>
+          <text>p_65</text>
+        </name>
+      </place>
+      <place id="p_75">
+        <name>
+          <text>p_75</text>
+        </name>
+      </place>
+      <place id="p_64">
+        <name>
+          <text>p_64</text>
+        </name>
+      </place>
+      <place id="p_13">
+        <name>
+          <text>p_13</text>
+        </name>
+      </place>
+      <place id="p_22">
+        <name>
+          <text>p_22</text>
+        </name>
+      </place>
+      <place id="p_51">
+        <name>
+          <text>p_51</text>
+        </name>
+      </place>
+      <place id="p_58">
+        <name>
+          <text>p_58</text>
+        </name>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_34">
+        <name>
+          <text>p_34</text>
+        </name>
+      </place>
+      <place id="p_48">
+        <name>
+          <text>p_48</text>
+        </name>
+      </place>
+      <place id="p_56">
+        <name>
+          <text>p_56</text>
+        </name>
+      </place>
+      <place id="p_57">
+        <name>
+          <text>p_57</text>
+        </name>
+      </place>
+      <transition id="t_100">
+        <name>
+          <text>t_100</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3dcb2ead-8647-45bc-848b-476c3d094784"/>
+      </transition>
+      <transition id="t_93">
+        <name>
+          <text>t_93</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2ec87760-fade-4b8a-bed2-463035e7161a"/>
+      </transition>
+      <transition id="t_106">
+        <name>
+          <text>t_106</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6cab03c2-3fe8-44fc-bfd6-2b45e5cb8191"/>
+      </transition>
+      <transition id="t_109">
+        <name>
+          <text>t_109</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="863aed30-af70-40eb-b3c9-d8345a62ac79"/>
+      </transition>
+      <transition id="t_68">
+        <name>
+          <text>t_68</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4b1ca47a-c892-4b06-a87b-6887d78a29c4"/>
+      </transition>
+      <transition id="t_72">
+        <name>
+          <text>t_72</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="624caeca-826f-40fb-969a-cfb13d8a7ca8"/>
+      </transition>
+      <transition id="t_47">
+        <name>
+          <text>t_47</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2c95f4f4-1296-468a-b918-8e811dfe3964"/>
+      </transition>
+      <transition id="t_18">
+        <name>
+          <text>in_TCP [ветвь 0001]</text>
+        </name>
+      </transition>
+      <transition id="t_111">
+        <name>
+          <text>t_111</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f057f1cb-1f6c-4af0-887b-c5b8dab1d2de"/>
+      </transition>
+      <transition id="t_86">
+        <name>
+          <text>t_86</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9e3d4252-bf79-4faf-871e-d58de4c71ec9"/>
+      </transition>
+      <transition id="t_34">
+        <name>
+          <text>t_34</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="73bdfe55-eb23-484a-99f6-c90fdb0f13fa"/>
+      </transition>
+      <transition id="t_91">
+        <name>
+          <text>t_91</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f8ed468c-69f3-4bf5-99bc-10c6c69fa794"/>
+      </transition>
+      <transition id="t_44">
+        <name>
+          <text>t_44</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a9f64839-1ae0-41e7-acc4-3a7ea35919eb"/>
+      </transition>
+      <transition id="t_95">
+        <name>
+          <text>t_95</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2ea8b6ab-5fc1-4887-a9b7-ba0b25703724"/>
+      </transition>
+      <transition id="t_27">
+        <name>
+          <text>in_UDP [ветвь 1000]</text>
+        </name>
+      </transition>
+      <transition id="t_30">
+        <name>
+          <text>t_30</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8622f226-c6ce-43ac-a9d1-0b0ec3c53c0a"/>
+      </transition>
+      <transition id="t_33">
+        <name>
+          <text>t_33</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7f9878f4-b736-4a2c-aa50-d68bf78aea47"/>
+      </transition>
+      <transition id="t_79">
+        <name>
+          <text>t_79</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0fcec264-e889-4995-af93-3dc239fb3be1"/>
+      </transition>
+      <transition id="t_11">
+        <name>
+          <text>out_TCP [ветвь 0011]</text>
+        </name>
+      </transition>
+      <transition id="t_7">
+        <name>
+          <text>out_TCP [ветвь 01]</text>
+        </name>
+      </transition>
+      <transition id="t_60">
+        <name>
+          <text>t_60</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="131e5eac-034d-4082-addf-4ed7a1e8c422"/>
+      </transition>
+      <transition id="t_36">
+        <name>
+          <text>t_36</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="fa4ff2b5-4ee3-4c7c-a433-2462372269a0"/>
+      </transition>
+      <transition id="t_40">
+        <name>
+          <text>t_40</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1f19afae-7195-43fd-b82a-d0c4ddb3e415"/>
+      </transition>
+      <transition id="t_17">
+        <name>
+          <text>out_ICMP</text>
+        </name>
+      </transition>
+      <transition id="t_77">
+        <name>
+          <text>t_77</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="96f49ccf-2baa-4fb4-b616-029df8fdc289"/>
+      </transition>
+      <transition id="t_46">
+        <name>
+          <text>t_46</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="52156988-9f65-481e-adee-dc3469b4f0e0"/>
+      </transition>
+      <transition id="t_81">
+        <name>
+          <text>t_81</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6070d471-bc38-4397-8ba7-a572a26f5642"/>
+      </transition>
+      <transition id="t_78">
+        <name>
+          <text>t_78</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ff3b1f02-c5c2-4d5a-a00d-032919bf1a08"/>
+      </transition>
+      <transition id="t_69">
+        <name>
+          <text>t_69</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="fcd3f217-cd4e-48ba-af4d-1071f1290a13"/>
+      </transition>
+      <transition id="t_2">
+        <name>
+          <text>in_TCP [ветвь 0101]</text>
+        </name>
+      </transition>
+      <transition id="t_90">
+        <name>
+          <text>t_90</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="293d53e6-6cc2-4b26-8353-693ad1fd67cc"/>
+      </transition>
+      <transition id="t_82">
+        <name>
+          <text>t_82</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="fe055e61-ecd1-4d53-a5ab-57ca02a3aa52"/>
+      </transition>
+      <transition id="t_53">
+        <name>
+          <text>t_53</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9f14bc20-9018-4208-b137-8ffe8ac2c629"/>
+      </transition>
+      <transition id="t_70">
+        <name>
+          <text>t_70</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7e4d737c-e2c7-4d86-b307-4bbe6e71bace"/>
+      </transition>
+      <transition id="t_101">
+        <name>
+          <text>t_101</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="80a5c3b6-78e7-40a9-8594-b57ae0b2a318"/>
+      </transition>
+      <transition id="t_99">
+        <name>
+          <text>t_99</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9a31ae82-2dca-41d0-bfa9-050359550090"/>
+      </transition>
+      <transition id="t_24">
+        <name>
+          <text>in_TCP [ветвь 0010]</text>
+        </name>
+      </transition>
+      <transition id="t_25">
+        <name>
+          <text>external_ICMP</text>
+        </name>
+      </transition>
+      <transition id="t_29">
+        <name>
+          <text>t_29</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ee8c2a69-c20e-4632-a850-ffa1f444d8d7"/>
+      </transition>
+      <transition id="t_74">
+        <name>
+          <text>t_74</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4d0cb0f5-9762-4833-8c7e-a2ca13760c21"/>
+      </transition>
+      <transition id="t_108">
+        <name>
+          <text>t_108</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c618aa2b-7fbb-4dbc-8d09-0033767fa93c"/>
+      </transition>
+      <transition id="t_21">
+        <name>
+          <text>external_TCP</text>
+        </name>
+      </transition>
+      <transition id="t_94">
+        <name>
+          <text>t_94</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="12870be8-69ce-4ef9-8924-fc6328f2ead6"/>
+      </transition>
+      <transition id="t_38">
+        <name>
+          <text>t_38</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="362649dd-46d9-4787-8083-254b8d83d1bd"/>
+      </transition>
+      <transition id="t_113">
+        <name>
+          <text>t_113</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a97f5bf3-a944-4ed6-a1f1-d00f89a49f9d"/>
+      </transition>
+      <transition id="t_3">
+        <name>
+          <text>in_UDP [ветвь 1001]</text>
+        </name>
+      </transition>
+      <transition id="t_84">
+        <name>
+          <text>t_84</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="28b60566-0d77-42c0-b2a2-7c911f436998"/>
+      </transition>
+      <transition id="t_115">
+        <name>
+          <text>t_115</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cf5966bd-b88f-46fb-afb1-46dbf678d642"/>
+      </transition>
+      <transition id="t_54">
+        <name>
+          <text>t_54</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="56d88612-ae76-497d-a209-925243442dc8"/>
+      </transition>
+      <transition id="t_59">
+        <name>
+          <text>t_59</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6065fd55-7343-40d8-bf86-2d0dfa7c56a3"/>
+      </transition>
+      <transition id="t_31">
+        <name>
+          <text>t_31</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="921d80a3-9b1f-4b44-bab9-fd9f34c72741"/>
+      </transition>
+      <transition id="t_13">
+        <name>
+          <text>in_TCP [ветвь 0110]</text>
+        </name>
+      </transition>
+      <transition id="t_48">
+        <name>
+          <text>t_48</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="22f3ddf1-9227-40aa-88a6-b7fd051ff33b"/>
+      </transition>
+      <transition id="t_42">
+        <name>
+          <text>t_42</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1ab70ae6-b0d5-405a-8702-39ec4a5116cc"/>
+      </transition>
+      <transition id="t_80">
+        <name>
+          <text>t_80</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="51b90aa4-c96b-48d3-bbc4-45d4faf20638"/>
+      </transition>
+      <transition id="t_66">
+        <name>
+          <text>t_66</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9e4c2f2c-4c51-41c9-af18-d989ec55bd5b"/>
+      </transition>
+      <transition id="t_15">
+        <name>
+          <text>in_ICMP</text>
+        </name>
+      </transition>
+      <transition id="t_73">
+        <name>
+          <text>t_73</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="74603322-1617-43bb-bd5b-588b818498a4"/>
+      </transition>
+      <transition id="t_19">
+        <name>
+          <text>in_UDP [ветвь 0]</text>
+        </name>
+      </transition>
+      <transition id="t_112">
+        <name>
+          <text>t_112</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="65ba7411-ea2e-413a-a788-349bd73e9235"/>
+      </transition>
+      <transition id="t_26">
+        <name>
+          <text>in_TCP [ветвь 0100]</text>
+        </name>
+      </transition>
+      <transition id="t_16">
+        <name>
+          <text>in_UDP [ветвь 110]</text>
+        </name>
+      </transition>
+      <transition id="t_83">
+        <name>
+          <text>t_83</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0790aad9-a155-4b7a-9a68-919628a6011c"/>
+      </transition>
+      <transition id="t_65">
+        <name>
+          <text>t_65</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2a7b724b-cb91-496c-b3aa-9ab163c676ea"/>
+      </transition>
+      <transition id="t_39">
+        <name>
+          <text>t_39</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ddeaa6a6-43f1-474b-949a-922f6b03a6b3"/>
+      </transition>
+      <transition id="t_1">
+        <name>
+          <text>in_TCP [ветвь 10]</text>
+        </name>
+      </transition>
+      <transition id="t_92">
+        <name>
+          <text>t_92</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c6097f48-63bd-4fe9-a048-a8c2a4fa4f5e"/>
+      </transition>
+      <transition id="t_8">
+        <name>
+          <text>in_UDP [ветвь 101]</text>
+        </name>
+      </transition>
+      <transition id="t_20">
+        <name>
+          <text>in_TCP [ветвь 0011]</text>
+        </name>
+      </transition>
+      <transition id="t_110">
+        <name>
+          <text>t_110</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ab8d8b6e-a178-43f2-8df1-d5a3d9b7db7d"/>
+      </transition>
+      <transition id="t_88">
+        <name>
+          <text>t_88</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="70972041-9227-406b-9a83-75bcbfd1e420"/>
+      </transition>
+      <transition id="t_23">
+        <name>
+          <text>out_TCP [ветвь 0010]</text>
+        </name>
+      </transition>
+      <transition id="t_75">
+        <name>
+          <text>t_75</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="440a1730-45b9-4f2c-b1a0-1f21f43b80f8"/>
+      </transition>
+      <transition id="t_6">
+        <name>
+          <text>external_UDP</text>
+        </name>
+      </transition>
+      <transition id="t_32">
+        <name>
+          <text>t_32</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="307e0cd3-3915-467d-a8cb-33b388839319"/>
+      </transition>
+      <transition id="t_9">
+        <name>
+          <text>in_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_98">
+        <name>
+          <text>t_98</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e9fc566d-6395-4cf1-aa4a-9f262d66c638"/>
+      </transition>
+      <transition id="t_104">
+        <name>
+          <text>t_104</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e6359077-2ce5-42c3-84a1-ec6d0e6e843e"/>
+      </transition>
+      <transition id="t_58">
+        <name>
+          <text>t_58</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e3220b47-cc43-4800-bbba-3737555a626c"/>
+      </transition>
+      <transition id="t_67">
+        <name>
+          <text>t_67</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="09f414b2-6b3f-48a1-b356-d0fb2106b6f6"/>
+      </transition>
+      <transition id="t_41">
+        <name>
+          <text>t_41</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="70755fec-292e-45af-b928-82202a6188f3"/>
+      </transition>
+      <transition id="t_57">
+        <name>
+          <text>t_57</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="53c88a99-8cc8-49e4-b0a1-79d03f79405c"/>
+      </transition>
+      <transition id="t_5">
+        <name>
+          <text>in_TCP [ветвь 11]</text>
+        </name>
+      </transition>
+      <transition id="t_85">
+        <name>
+          <text>t_85</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="557ef99b-2cd6-441c-832a-9bc46945c6f4"/>
+      </transition>
+      <transition id="t_51">
+        <name>
+          <text>t_51</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1bd5ac2c-26f3-42c5-8d87-bfc33a7cea7e"/>
+      </transition>
+      <transition id="t_116">
+        <name>
+          <text>t_116</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d620b3fb-825f-45c5-9e8f-20eb01f4b31c"/>
+      </transition>
+      <transition id="t_10">
+        <name>
+          <text>out_TCP [ветвь 0001]</text>
+        </name>
+      </transition>
+      <transition id="t_55">
+        <name>
+          <text>t_55</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b7ea7afb-2539-4136-8425-06a2b5457ae8"/>
+      </transition>
+      <transition id="t_35">
+        <name>
+          <text>t_35</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4c1618da-2308-4e81-8343-f4828866b0b9"/>
+      </transition>
+      <transition id="t_50">
+        <name>
+          <text>t_50</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="41d80de6-3a4c-463e-b5da-65a842441fc2"/>
+      </transition>
+      <transition id="t_49">
+        <name>
+          <text>t_49</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="eef7f304-4bc7-471f-8ebf-54c2ddc5440b"/>
+      </transition>
+      <transition id="t_28">
+        <name>
+          <text>t_28</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c8fe34e0-b65c-4758-b8dd-ea0fa2e89216"/>
+      </transition>
+      <transition id="t_117">
+        <name>
+          <text>t_117</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="20bdb486-c0e0-47f7-8958-a44af9e125ca"/>
+      </transition>
+      <transition id="t_97">
+        <name>
+          <text>t_97</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cb4c043f-c370-4296-94b9-dc2e4e8340ca"/>
+      </transition>
+      <transition id="t_62">
+        <name>
+          <text>t_62</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="15864543-511e-43a8-84c8-8f1e3e3fd863"/>
+      </transition>
+      <transition id="t_87">
+        <name>
+          <text>t_87</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ffaa2d06-b99a-451d-af37-7e593515c7ed"/>
+      </transition>
+      <transition id="t_0">
+        <name>
+          <text>out_UDP</text>
+        </name>
+      </transition>
+      <transition id="t_89">
+        <name>
+          <text>t_89</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7772e12a-7e78-4e8c-86d7-ddfe17650741"/>
+      </transition>
+      <transition id="t_37">
+        <name>
+          <text>t_37</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a13cdc16-8ca4-4ab8-8326-77929bcb46bc"/>
+      </transition>
+      <transition id="t_107">
+        <name>
+          <text>t_107</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0973f3bc-18dc-4b2b-8391-c1df384d4237"/>
+      </transition>
+      <transition id="t_56">
+        <name>
+          <text>t_56</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9389327a-82fb-41b8-8955-d333bced7e15"/>
+      </transition>
+      <transition id="t_71">
+        <name>
+          <text>t_71</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a4987dd7-d2cf-453f-8fa4-9f6882254929"/>
+      </transition>
+      <transition id="t_52">
+        <name>
+          <text>t_52</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="47fdc4c1-f91a-4270-9548-95915cbe9d11"/>
+      </transition>
+      <transition id="t_61">
+        <name>
+          <text>t_61</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d79dc673-7bce-4374-919d-b5c1f42ddb86"/>
+      </transition>
+      <transition id="t_76">
+        <name>
+          <text>t_76</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="fe1488bd-f1ed-492a-94cd-7bce76c38194"/>
+      </transition>
+      <transition id="t_96">
+        <name>
+          <text>t_96</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="867d028d-ba81-498a-81b0-975d3d27a3df"/>
+      </transition>
+      <transition id="t_14">
+        <name>
+          <text>out_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_4">
+        <name>
+          <text>in_UDP [ветвь 111]</text>
+        </name>
+      </transition>
+      <transition id="t_22">
+        <name>
+          <text>out_TCP [ветвь 1]</text>
+        </name>
+      </transition>
+      <transition id="t_63">
+        <name>
+          <text>t_63</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e48933da-ebb4-420d-81c2-0c125a29d6f0"/>
+      </transition>
+      <transition id="t_43">
+        <name>
+          <text>t_43</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d2042c5d-679f-44ac-b661-9489c9fb4050"/>
+      </transition>
+      <transition id="t_105">
+        <name>
+          <text>t_105</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2ff4b982-5c07-48f0-ac2b-80cfe33e5290"/>
+      </transition>
+      <transition id="t_12">
+        <name>
+          <text>in_TCP [ветвь 0111]</text>
+        </name>
+      </transition>
+      <transition id="t_45">
+        <name>
+          <text>t_45</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ec900abd-0dae-4ff3-8f2d-fe59cce4e397"/>
+      </transition>
+      <transition id="t_103">
+        <name>
+          <text>t_103</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="38b8ec42-22f7-4bd8-a8b0-4cc4145170a4"/>
+      </transition>
+      <transition id="t_64">
+        <name>
+          <text>t_64</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e1cab2b8-67ff-4936-9f22-e74312618024"/>
+      </transition>
+      <transition id="t_102">
+        <name>
+          <text>t_102</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="af927ee4-311d-43b1-afad-ef46719379d3"/>
+      </transition>
+      <transition id="t_114">
+        <name>
+          <text>t_114</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9ea31878-1aad-4ab9-9995-474c79e030b2"/>
+      </transition>
+      <arc id="1268187440640" source="p_72" target="t_20"/>
+      <arc id="1268187436032" source="t_105" target="p_12"/>
+      <arc id="1268187445248" source="t_66" target="p_26"/>
+      <arc id="1268459763712" source="p_27" target="t_8"/>
+      <arc id="1268161373696" source="p_38" target="t_35"/>
+      <arc id="1268161364480" source="p_50" target="t_83"/>
+      <arc id="1268161378304" source="p_12" target="t_103"/>
+      <arc id="1268161369088" source="p_28" target="t_67"/>
+      <arc id="1268375238656" source="p_20" target="t_17"/>
+      <arc id="1268375234048" source="t_31" target="p_27"/>
+      <arc id="1268375234192" source="t_77" target="p_41"/>
+      <arc id="1268187439632" source="t_6" target="p_65"/>
+      <arc id="1268459758096" source="p_76" target="t_26"/>
+      <arc id="1268161377296" source="t_14" target="p_71"/>
+      <arc id="1268161368080" source="t_30" target="p_23"/>
+      <arc id="1268161372688" source="p_68" target="t_10"/>
+      <arc id="1268375237648" source="p_53" target="t_85"/>
+      <arc id="1268375224832" source="p_40" target="t_107"/>
+      <arc id="1268375238368" source="t_33" target="p_36"/>
+      <arc id="1268187443232" source="t_60" target="p_17"/>
+      <arc id="1268187438624" source="t_104" target="p_13"/>
+      <arc id="1268459752480" source="t_78" target="p_40"/>
+      <arc id="1268161371680" source="p_20" target="t_53"/>
+      <arc id="1268161376288" source="t_13" target="p_77"/>
+      <arc id="1268375227424" source="p_21" target="t_63"/>
+      <arc id="1268375232032" source="t_49" target="p_77"/>
+      <arc id="1268187433008" source="t_27" target="p_24"/>
+      <arc id="1268459751472" source="p_59" target="t_89"/>
+      <arc id="1268161366064" source="t_41" target="p_66"/>
+      <arc id="1268161379888" source="t_73" target="p_47"/>
+      <arc id="1268161370672" source="t_81" target="p_44"/>
+      <arc id="1268161375280" source="t_112" target="p_3"/>
+      <arc id="1268375235632" source="p_2" target="t_106"/>
+      <arc id="1268375226416" source="t_65" target="p_22"/>
+      <arc id="1268375231024" source="p_33" target="t_70"/>
+      <arc id="1268375240240" source="p_28" target="t_68"/>
+      <arc id="1268187432000" source="t_116" target="p_20"/>
+      <arc id="1268187436608" source="p_54" target="t_86"/>
+      <arc id="1268187441216" source="p_48" target="t_24"/>
+      <arc id="1268459755072" source="t_94" target="p_60"/>
+      <arc id="1268161378880" source="t_24" target="p_49"/>
+      <arc id="1268161369664" source="p_71" target="t_100"/>
+      <arc id="1268161374272" source="p_59" target="t_109"/>
+      <arc id="1268161365056" source="p_7" target="t_55"/>
+      <arc id="1268375225408" source="p_65" target="t_90"/>
+      <arc id="1268375234624" source="p_61" target="t_18"/>
+      <arc id="1268187440208" source="p_69" target="t_98"/>
+      <arc id="1268459763280" source="t_28" target="p_9"/>
+      <arc id="1268324033616" source="p_76" target="t_49"/>
+      <arc id="1268161364048" source="t_40" target="p_63"/>
+      <arc id="1268161368656" source="t_113" target="p_25"/>
+      <arc id="1268161373264" source="t_83" target="p_51"/>
+      <arc id="1268375238224" source="p_52" target="t_7"/>
+      <arc id="1268375229008" source="p_24" target="t_65"/>
+      <arc id="1268375233616" source="t_56" target="p_9"/>
+      <arc id="1268375226272" source="p_75" target="t_48"/>
+      <arc id="1268459753056" source="t_22" target="p_46"/>
+      <arc id="1268187443808" source="t_20" target="p_73"/>
+      <arc id="1268161372256" source="p_7" target="t_28"/>
+      <arc id="1268161376864" source="p_8" target="t_103"/>
+      <arc id="1268161367648" source="p_45" target="t_22"/>
+      <arc id="1268375228000" source="t_113" target="p_30"/>
+      <arc id="1268375224544" source="p_74" target="t_23"/>
+      <arc id="1268187438192" source="p_34" target="t_72"/>
+      <arc id="1268187442800" source="t_0" target="p_10"/>
+      <arc id="1268161371248" source="p_79" target="t_116"/>
+      <arc id="1268161375856" source="t_95" target="p_66"/>
+      <arc id="1268161366640" source="t_103" target="p_29"/>
+      <arc id="1268375231600" source="t_114" target="p_39"/>
+      <arc id="1268187432576" source="t_92" target="p_60"/>
+      <arc id="1268187437184" source="p_10" target="t_56"/>
+      <arc id="1268187441792" source="t_76" target="p_40"/>
+      <arc id="1268459751040" source="p_62" target="t_92"/>
+      <arc id="1268161379456" source="t_102" target="p_60"/>
+      <arc id="1268161374848" source="t_67" target="p_27"/>
+      <arc id="1268161370240" source="t_47" target="p_60"/>
+      <arc id="1268161365632" source="t_112" target="p_0"/>
+      <arc id="1268375235200" source="t_21" target="p_4"/>
+      <arc id="1268375230592" source="p_36" target="t_19"/>
+      <arc id="1268187440784" source="p_31" target="t_105"/>
+      <arc id="1268187431568" source="p_1" target="t_52"/>
+      <arc id="1268187445392" source="t_86" target="p_55"/>
+      <arc id="1268459759248" source="t_34" target="p_41"/>
+      <arc id="1268324029584" source="t_117" target="p_78"/>
+      <arc id="1268161364624" source="t_17" target="p_6"/>
+      <arc id="1268161369232" source="p_14" target="t_59"/>
+      <arc id="1268161373840" source="p_21" target="t_30"/>
+      <arc id="1268161378448" source="p_34" target="t_33"/>
+      <arc id="1268375238800" source="t_12" target="p_64"/>
+      <arc id="1268161372832" source="p_67" target="t_95"/>
+      <arc id="1268161368224" source="p_59" target="t_43"/>
+      <arc id="1268161377440" source="p_67" target="t_96"/>
+      <arc id="1268375229440" source="t_48" target="p_74"/>
+      <arc id="1268375228576" source="p_56" target="t_6"/>
+      <arc id="1268187434160" source="t_115" target="p_50"/>
+      <arc id="1268187443376" source="p_30" target="t_69"/>
+      <arc id="1268161376432" source="p_30" target="t_32"/>
+      <arc id="1268161367216" source="t_93" target="p_63"/>
+      <arc id="1268161371824" source="p_4" target="t_106"/>
+      <arc id="1268375236784" source="t_109" target="p_76"/>
+      <arc id="1268375239520" source="t_50" target="p_1"/>
+      <arc id="1268187433152" source="t_43" target="p_70"/>
+      <arc id="1268187446976" source="t_53" target="p_5"/>
+      <arc id="1268161366208" source="t_25" target="p_2"/>
+      <arc id="1268161375424" source="t_91" target="p_61"/>
+      <arc id="1268161380032" source="t_11" target="p_67"/>
+      <arc id="1268161370816" source="t_110" target="p_7"/>
+      <arc id="1268375235776" source="t_74" target="p_36"/>
+      <arc id="1268375226560" source="t_111" target="p_14"/>
+      <arc id="1268375240384" source="t_113" target="p_21"/>
+      <arc id="1268187436752" source="p_71" target="t_101"/>
+      <arc id="1268187432144" source="t_10" target="p_69"/>
+      <arc id="1268161369808" source="p_76" target="t_13"/>
+      <arc id="1268161379024" source="t_45" target="p_2"/>
+      <arc id="1268161365200" source="p_48" target="t_115"/>
+      <arc id="1268161374416" source="t_109" target="p_74"/>
+      <arc id="1268375234768" source="p_13" target="t_114"/>
+      <arc id="1268187440352" source="t_19" target="p_37"/>
+      <arc id="1268187435744" source="t_42" target="p_68"/>
+      <arc id="1268187431136" source="t_54" target="p_5"/>
+      <arc id="1268187444960" source="p_37" target="t_74"/>
+      <arc id="1268161373408" source="p_11" target="t_58"/>
+      <arc id="1268161378016" source="p_48" target="t_82"/>
+      <arc id="1268161364192" source="t_16" target="p_19"/>
+      <arc id="1268161368800" source="p_22" target="t_105"/>
+      <arc id="1268375233760" source="p_48" target="t_1"/>
+      <arc id="1268375224976" source="p_64" target="t_93"/>
+      <arc id="1268375230880" source="t_115" target="p_59"/>
+      <arc id="1268187434736" source="p_39" target="t_76"/>
+      <arc id="1268161372400" source="p_17" target="t_104"/>
+      <arc id="1268161367792" source="t_32" target="p_32"/>
+      <arc id="1268161377008" source="p_73" target="t_47"/>
+      <arc id="1268375229152" source="p_58" target="t_87"/>
+      <arc id="1268187433728" source="p_55" target="t_108"/>
+      <arc id="1268187438336" source="t_7" target="p_53"/>
+      <arc id="1268187442944" source="t_85" target="p_51"/>
+      <arc id="1268161371392" source="p_43" target="t_36"/>
+      <arc id="1268161366784" source="t_9" target="p_42"/>
+      <arc id="1268161376000" source="t_59" target="p_15"/>
+      <arc id="1268375231744" source="t_64" target="p_23"/>
+      <arc id="1268187446544" source="t_51" target="p_4"/>
+      <arc id="1268187432720" source="p_57" target="t_5"/>
+      <arc id="1268459755792" source="p_39" target="t_34"/>
+      <arc id="1268161379600" source="p_20" target="t_112"/>
+      <arc id="1268161370384" source="p_3" target="t_21"/>
+      <arc id="1268161374992" source="t_115" target="p_54"/>
+      <arc id="1268161365776" source="p_60" target="t_108"/>
+      <arc id="1268375226128" source="p_75" target="t_102"/>
+      <arc id="1268375235344" source="p_6" target="t_15"/>
+      <arc id="1268187445536" source="t_68" target="p_26"/>
+      <arc id="1268161364768" source="p_59" target="t_44"/>
+      <arc id="1268161373984" source="t_71" target="p_31"/>
+      <arc id="1268161369376" source="t_110" target="p_11"/>
+      <arc id="1268375225120" source="t_88" target="p_55"/>
+      <arc id="1268375229728" source="t_1" target="p_49"/>
+      <arc id="1268375234336" source="p_10" target="t_57"/>
+      <arc id="1268187439920" source="p_59" target="t_40"/>
+      <arc id="1268187444528" source="t_52" target="p_77"/>
+      <arc id="1268459758384" source="p_44" target="t_107"/>
+      <arc id="1268161372976" source="p_77" target="t_102"/>
+      <arc id="1268161368368" source="p_18" target="t_16"/>
+      <arc id="1268375237936" source="t_57" target="p_8"/>
+      <arc id="1268375233328" source="t_114" target="p_48"/>
+      <arc id="1268187443520" source="p_24" target="t_64"/>
+      <arc id="1268161371968" source="t_38" target="p_57"/>
+      <arc id="1268161367360" source="t_97" target="p_47"/>
+      <arc id="1268161376576" source="p_19" target="t_62"/>
+      <arc id="1268375227712" source="t_79" target="p_44"/>
+      <arc id="1268187437904" source="p_50" target="t_37"/>
+      <arc id="1268187433296" source="p_35" target="t_105"/>
+      <arc id="1268459751760" source="p_23" target="t_27"/>
+      <arc id="1268161380176" source="t_37" target="p_52"/>
+      <arc id="1268161375568" source="p_76" target="t_50"/>
+      <arc id="1268161366352" source="t_108" target="p_49"/>
+      <arc id="1268161370960" source="p_25" target="t_31"/>
+      <arc id="1268375226704" source="p_70" target="t_14"/>
+      <arc id="1268375240528" source="t_15" target="p_5"/>
+      <arc id="1268375235920" source="t_29" target="p_18"/>
+      <arc id="1268187441504" source="t_100" target="p_70"/>
+      <arc id="1268187446112" source="p_29" target="t_117"/>
+      <arc id="1268187432288" source="t_96" target="p_60"/>
+      <arc id="1268459750752" source="p_9" target="t_0"/>
+      <arc id="1268161374560" source="p_3" target="t_51"/>
+      <arc id="1268161379168" source="p_73" target="t_46"/>
+      <arc id="1268161365344" source="t_107" target="p_12"/>
+      <arc id="1268161369952" source="t_101" target="p_60"/>
+      <arc id="1268375225696" source="p_46" target="t_80"/>
+      <arc id="1268375230304" source="t_18" target="p_62"/>
+      <arc id="1268187440496" source="t_84" target="p_52"/>
+      <arc id="1268324029296" source="t_8" target="p_28"/>
+      <arc id="1268161378160" source="t_111" target="p_16"/>
+      <arc id="1268161368944" source="p_32" target="t_3"/>
+      <arc id="1268161364336" source="p_43" target="t_79"/>
+      <arc id="1268161373552" source="t_89" target="p_60"/>
+      <arc id="1268375224688" source="p_59" target="t_42"/>
+      <arc id="1268375229296" source="p_6" target="t_54"/>
+      <arc id="1268375238512" source="p_14" target="t_4"/>
+      <arc id="1268375233904" source="t_72" target="p_35"/>
+      <arc id="1268375229584" source="p_0" target="t_45"/>
+      <arc id="1268187439488" source="p_33" target="t_71"/>
+      <arc id="1268459757952" source="p_54" target="t_38"/>
+      <arc id="1268161372544" source="t_113" target="p_34"/>
+      <arc id="1268161367936" source="p_16" target="t_60"/>
+      <arc id="1268161377152" source="t_80" target="p_45"/>
+      <arc id="1268375228288" source="t_23" target="p_75"/>
+      <arc id="1268375232896" source="t_44" target="p_72"/>
+      <arc id="1268187438480" source="t_99" target="p_60"/>
+      <arc id="1268161376144" source="p_62" target="t_91"/>
+      <arc id="1268161366928" source="p_66" target="t_11"/>
+      <arc id="1268161371536" source="p_63" target="t_12"/>
+      <arc id="1268375236496" source="t_39" target="p_61"/>
+      <arc id="1268187437472" source="p_15" target="t_104"/>
+      <arc id="1268187432864" source="t_2" target="p_77"/>
+      <arc id="1268187446688" source="p_46" target="t_81"/>
+      <arc id="1268187442080" source="t_69" target="p_31"/>
+      <arc id="1268459751328" source="p_11" target="t_111"/>
+      <arc id="1268161379744" source="p_37" target="t_75"/>
+      <arc id="1268161375136" source="t_75" target="p_35"/>
+      <arc id="1268161365920" source="p_0" target="t_25"/>
+      <arc id="1268161370528" source="t_114" target="p_43"/>
+      <arc id="1268375235488" source="t_4" target="p_15"/>
+      <arc id="1268187436464" source="p_13" target="t_113"/>
+      <arc id="1268459754928" source="t_98" target="p_68"/>
+      <arc id="1268324029872" source="t_112" target="p_38"/>
+      <arc id="1268161364912" source="t_90" target="p_56"/>
+      <arc id="1268161369520" source="t_106" target="p_29"/>
+      <arc id="1268161374128" source="p_59" target="t_41"/>
+      <arc id="1268161378736" source="t_61" target="p_18"/>
+      <arc id="1268375225264" source="p_38" target="t_73"/>
+      <arc id="1268187444672" source="p_51" target="t_108"/>
+      <arc id="1268187440064" source="p_1" target="t_2"/>
+      <arc id="1268187435456" source="p_47" target="t_106"/>
+      <arc id="1268459753920" source="t_70" target="p_32"/>
+      <arc id="1268459763136" source="p_42" target="t_77"/>
+      <arc id="1268161377728" source="t_62" target="p_17"/>
+      <arc id="1268161373120" source="t_82" target="p_49"/>
+      <arc id="1268161368512" source="t_46" target="p_72"/>
+      <arc id="1268375233472" source="p_5" target="t_110"/>
+      <arc id="1268375238080" source="t_63" target="p_22"/>
+      <arc id="1268187434448" source="p_16" target="t_29"/>
+      <arc id="1268161376720" source="p_25" target="t_66"/>
+      <arc id="1268161367504" source="t_55" target="p_8"/>
+      <arc id="1268161372112" source="p_42" target="t_78"/>
+      <arc id="1268375237072" source="t_3" target="p_33"/>
+      <arc id="1268187438048" source="t_26" target="p_1"/>
+      <arc id="1268161371104" source="p_64" target="t_94"/>
+      <arc id="1268161375712" source="t_87" target="p_57"/>
+      <arc id="1268161366496" source="p_41" target="t_9"/>
+      <arc id="1268375226848" source="p_69" target="t_99"/>
+      <arc id="1268375236064" source="p_49" target="t_107"/>
+      <arc id="1268187432432" source="p_59" target="t_39"/>
+      <arc id="1268187437040" source="p_53" target="t_84"/>
+      <arc id="1268459755504" source="t_58" target="p_13"/>
+      <arc id="1268161370096" source="p_26" target="t_105"/>
+      <arc id="1268161374704" source="t_35" target="p_56"/>
+      <arc id="1268161365488" source="t_36" target="p_45"/>
+      <arc id="1268375225840" source="p_19" target="t_61"/>
+      <arc id="1268375230448" source="p_65" target="t_97"/>
+      <arc id="1268375235056" source="p_58" target="t_88"/>
+      <arc id="1268375239664" source="t_5" target="p_58"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="p_78">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

@@ -1,0 +1,3110 @@
+{
+  "archives": {
+    "truth-week1.tar.gz": "09af541a0030ca651622b420cc5ec508f5f9f30d864f64105041d30085902ba3",
+    "truth-week2.tar.gz": "b03a15658e752de619a1e9fe2226a223485a13e4bd3bddd9c5fef0224a6688f3"
+  },
+  "partitions": {
+    "validation": {
+      "cases": 5583,
+      "marked": 988,
+      "incidents": 19,
+      "steps": 11011,
+      "median_steps": 1,
+      "max_steps": 81
+    },
+    "train": {
+      "cases": 7431,
+      "marked": 239,
+      "incidents": 24,
+      "steps": 14388,
+      "median_steps": 1,
+      "max_steps": 159
+    },
+    "test": {
+      "cases": 19941,
+      "marked": 9259,
+      "incidents": 140,
+      "steps": 34365,
+      "median_steps": 1,
+      "max_steps": 229
+    }
+  },
+  "source_key": "34_0.05",
+  "taxonomy": {
+    "r2l": {
+      "xlock": 1,
+      "snmpgetattack": 4,
+      "sendmail-a": 5,
+      "sendmail-b": 5,
+      "sendmail-e": 5,
+      "dict": 7,
+      "httptunnel-a": 1,
+      "httptunnel-e": 1,
+      "worm": 1,
+      "ftp-write-a": 1,
+      "ftp-write-b": 1,
+      "phf": 2,
+      "named-a": 2,
+      "named-b": 2,
+      "xlock-a": 3,
+      "xlock-b": 3,
+      "xsnoop-a": 2,
+      "xsnoop-b": 2,
+      "named-e": 1,
+      "guest": 1,
+      "imap": 1
+    },
+    "dos": {
+      "back": 1,
+      "neptune": 2,
+      "processtable": 2,
+      "mailbomb": 1,
+      "teardrop": 1,
+      "neptunettl": 2,
+      "land": 1,
+      "pod": 4,
+      "apache2": 2,
+      "smurf": 3,
+      "udpstorm": 2,
+      "smurfttl": 2,
+      "warez": 1,
+      "syslog": 1
+    },
+    "u2r": {
+      "ps-b": 4,
+      "ps-s": 4,
+      "ffb": 2,
+      "loadmodule": 2,
+      "eject": 4,
+      "format": 3,
+      "xterm": 7,
+      "xterm-b": 2,
+      "xterm-e": 1,
+      "xterm-s": 2,
+      "rootkit-a": 2,
+      "rootkit-b": 2,
+      "rootkit-s": 1,
+      "sqlattack": 1,
+      "eject-s": 1,
+      "u2r1": 1,
+      "u2r2": 1,
+      "u2r3": 1,
+      "multihop-a": 1,
+      "multihop-b": 1,
+      "multihop-e": 1,
+      "multihop-s": 1,
+      "perlmagic": 1,
+      "format-b": 1,
+      "format-s": 1,
+      "ps-e": 1
+    },
+    "probe": {
+      "ipsweep": 3,
+      "portsweep": 4,
+      "nmap": 2,
+      "satan": 3,
+      "saint": 2,
+      "mscan": 1
+    }
+  },
+  "split_audit": [
+    {
+      "feature": "host_count_2s",
+      "value": "zero",
+      "gain": 0.2029947574846899,
+      "attack_share": 0.3819259049732522,
+      "background_share": 0.976712120945904,
+      "background_yes": 322,
+      "background_no": 18
+    },
+    {
+      "feature": "host_other_service_2s",
+      "value": "no_history",
+      "gain": 0.2029947574846899,
+      "attack_share": 0.3819259049732522,
+      "background_share": 0.976712120945904,
+      "background_yes": 322,
+      "background_no": 18
+    },
+    {
+      "feature": "median_gap",
+      "value": "same_second",
+      "gain": 0.13616878061032772,
+      "attack_share": 0.5743363335078129,
+      "background_share": 0.08389992954860663,
+      "background_yes": 38,
+      "background_no": 302
+    },
+    {
+      "feature": "same_second_share",
+      "value": "majority",
+      "gain": 0.13244023759259252,
+      "attack_share": 0.5745951368304102,
+      "background_share": 0.08978213597767572,
+      "background_yes": 43,
+      "background_no": 297
+    },
+    {
+      "feature": "service_count_2s",
+      "value": "zero",
+      "gain": 0.11721856042561819,
+      "attack_share": 0.47276587120488606,
+      "background_share": 0.9183776178310102,
+      "background_yes": 295,
+      "background_no": 45
+    },
+    {
+      "feature": "service_other_host_2s",
+      "value": "no_history",
+      "gain": 0.11721856042561819,
+      "attack_share": 0.47276587120488606,
+      "background_share": 0.9183776178310102,
+      "background_yes": 295,
+      "background_no": 45
+    },
+    {
+      "feature": "host_same_src_port_100",
+      "value": "all",
+      "gain": 0.10983783082558174,
+      "attack_share": 0.5073937557683978,
+      "background_share": 0.0803748565797426,
+      "background_yes": 18,
+      "background_no": 322
+    },
+    {
+      "feature": "start_span",
+      "value": "1_to_10s",
+      "gain": 0.10365126339201589,
+      "attack_share": 0.47076324380439427,
+      "background_share": 0.06701508523850289,
+      "background_yes": 37,
+      "background_no": 303
+    },
+    {
+      "feature": "local_port_band",
+      "value": "system",
+      "gain": 0.08423738849028015,
+      "attack_share": 0.9843165186506067,
+      "background_share": 0.6761074021321072,
+      "background_yes": 172,
+      "background_no": 168
+    },
+    {
+      "feature": "peer_port_reuse",
+      "value": "reused",
+      "gain": 0.06580365799382934,
+      "attack_share": 0.5029758736981463,
+      "background_share": 0.161259363211853,
+      "background_yes": 85,
+      "background_no": 255
+    },
+    {
+      "feature": "host_unique_sources_100",
+      "value": "5_to_19",
+      "gain": 0.05246522397587501,
+      "attack_share": 0.595972291276943,
+      "background_share": 0.2747604340894058,
+      "background_yes": 60,
+      "background_no": 280
+    },
+    {
+      "feature": "active_seconds",
+      "value": "one",
+      "gain": 0.04455300136345783,
+      "attack_share": 0.4967653229792563,
+      "background_share": 0.7833236129681197,
+      "background_yes": 241,
+      "background_no": 99
+    },
+    {
+      "feature": "local_port_diversity",
+      "value": "2_to_5",
+      "gain": 0.04334695382020721,
+      "attack_share": 0.0,
+      "background_share": 0.15955533942148742,
+      "background_yes": 77,
+      "background_no": 263
+    },
+    {
+      "feature": "repeat_band",
+      "value": "one",
+      "gain": 0.04325867534940407,
+      "attack_share": 0.42430039265202685,
+      "background_share": 0.7155481854594044,
+      "background_yes": 216,
+      "background_no": 124
+    },
+    {
+      "feature": "largest_gap",
+      "value": "single",
+      "gain": 0.04325867534940407,
+      "attack_share": 0.42430039265202685,
+      "background_share": 0.7155481854594044,
+      "background_yes": 216,
+      "background_no": 124
+    },
+    {
+      "feature": "port_pair_diversity",
+      "value": "2_to_5",
+      "gain": 0.0327600018918494,
+      "attack_share": 0.07142971703684046,
+      "background_share": 0.2623107150164623,
+      "background_yes": 109,
+      "background_no": 231
+    },
+    {
+      "feature": "peer_port_band",
+      "value": "mixed",
+      "gain": 0.014890091546064075,
+      "attack_share": 0.0007764099677917441,
+      "background_share": 0.0600388575299264,
+      "background_yes": 31,
+      "background_no": 309
+    },
+    {
+      "feature": "peer_port_diversity",
+      "value": "one",
+      "gain": 0.010987844254499111,
+      "attack_share": 0.9272762663501732,
+      "background_share": 0.8305558342249181,
+      "background_yes": 275,
+      "background_no": 65
+    },
+    {
+      "feature": "dominant_peer_port",
+      "value": "uniform",
+      "gain": 0.010987844254499111,
+      "attack_share": 0.9272762663501732,
+      "background_share": 0.8305558342249181,
+      "background_yes": 275,
+      "background_no": 65
+    }
+  ],
+  "controls": [
+    {
+      "key": "0_0",
+      "budget": 0.0,
+      "name": "Исходные метки",
+      "validation": {
+        "TP": 20,
+        "FP": 0,
+        "FN": 968,
+        "TN": 4595,
+        "recall": 0.020242914979757085,
+        "FPR": 0.0,
+        "precision": 1.0,
+        "episodes": 2,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.9959136121671366,
+        "cutoff": 0.9
+      },
+      "test": {
+        "TP": 3093,
+        "FP": 7,
+        "FN": 6166,
+        "TN": 10675,
+        "recall": 0.3340533534938978,
+        "FPR": 0.000655307994757536,
+        "precision": 0.997741935483871,
+        "episodes": 12,
+        "total_episodes": 140,
+        "normal_fitness": 0.9997146990599665,
+        "marked_fitness": 0.9530406222623858
+      },
+      "families": {
+        "dos": [
+          8,
+          25
+        ],
+        "probe": [
+          4,
+          15
+        ],
+        "r2l": [
+          0,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      }
+    },
+    {
+      "key": "1_0",
+      "budget": 0.0,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 240,
+        "FP": 0,
+        "FN": 748,
+        "TN": 4595,
+        "recall": 0.242914979757085,
+        "FPR": 0.0,
+        "precision": 1.0,
+        "episodes": 7,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 0.9
+      },
+      "test": {
+        "TP": 3510,
+        "FP": 10,
+        "FN": 5749,
+        "TN": 10672,
+        "recall": 0.37909061453720705,
+        "FPR": 0.0009361542782250515,
+        "precision": 0.9971590909090909,
+        "episodes": 29,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          18,
+          25
+        ],
+        "probe": [
+          9,
+          15
+        ],
+        "r2l": [
+          2,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      }
+    }
+  ],
+  "selected": {
+    "key": "34_0.05",
+    "budget": 0.05,
+    "name": "Глубина 4, минимум 16, шум 0.2",
+    "validation": {
+      "TP": 52,
+      "FP": 229,
+      "FN": 936,
+      "TN": 4366,
+      "recall": 0.05263157894736842,
+      "FPR": 0.04983677910772579,
+      "precision": 0.18505338078291814,
+      "episodes": 13,
+      "total_episodes": 19,
+      "normal_fitness": 0.9963331675364444,
+      "marked_fitness": 0.9923967990243421,
+      "cutoff": 0.976744186047
+    },
+    "test": {
+      "TP": 5268,
+      "FP": 537,
+      "FN": 3991,
+      "TN": 10145,
+      "recall": 0.5689599308780646,
+      "FPR": 0.05027148474068527,
+      "precision": 0.9074935400516796,
+      "episodes": 81,
+      "total_episodes": 140,
+      "normal_fitness": 0.9961074339068786,
+      "marked_fitness": 0.9182722373991381
+    },
+    "families": {
+      "dos": [
+        19,
+        25
+      ],
+      "probe": [
+        15,
+        15
+      ],
+      "r2l": [
+        27,
+        51
+      ],
+      "u2r": [
+        20,
+        49
+      ]
+    }
+  },
+  "good_choices": [
+    {
+      "key": "1_0",
+      "budget": 0.0,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 240,
+        "FP": 0,
+        "FN": 748,
+        "TN": 4595,
+        "recall": 0.242914979757085,
+        "FPR": 0.0,
+        "precision": 1.0,
+        "episodes": 7,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 0.9
+      },
+      "test": {
+        "TP": 3510,
+        "FP": 10,
+        "FN": 5749,
+        "TN": 10672,
+        "recall": 0.37909061453720705,
+        "FPR": 0.0009361542782250515,
+        "precision": 0.9971590909090909,
+        "episodes": 29,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          18,
+          25
+        ],
+        "probe": [
+          9,
+          15
+        ],
+        "r2l": [
+          2,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      }
+    },
+    {
+      "key": "1_0.005",
+      "budget": 0.005,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 244,
+        "FP": 6,
+        "FN": 744,
+        "TN": 4589,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.976,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3546,
+        "FP": 34,
+        "FN": 5713,
+        "TN": 10648,
+        "recall": 0.3829787234042553,
+        "FPR": 0.003182924545965175,
+        "precision": 0.9905027932960894,
+        "episodes": 42,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          6,
+          51
+        ],
+        "u2r": [
+          1,
+          49
+        ]
+      }
+    },
+    {
+      "key": "1_0.01",
+      "budget": 0.01,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 244,
+        "FP": 6,
+        "FN": 744,
+        "TN": 4589,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.976,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3546,
+        "FP": 34,
+        "FN": 5713,
+        "TN": 10648,
+        "recall": 0.3829787234042553,
+        "FPR": 0.003182924545965175,
+        "precision": 0.9905027932960894,
+        "episodes": 42,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          6,
+          51
+        ],
+        "u2r": [
+          1,
+          49
+        ]
+      }
+    },
+    {
+      "key": "1_0.02",
+      "budget": 0.02,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 244,
+        "FP": 6,
+        "FN": 744,
+        "TN": 4589,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.976,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3546,
+        "FP": 34,
+        "FN": 5713,
+        "TN": 10648,
+        "recall": 0.3829787234042553,
+        "FPR": 0.003182924545965175,
+        "precision": 0.9905027932960894,
+        "episodes": 42,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          6,
+          51
+        ],
+        "u2r": [
+          1,
+          49
+        ]
+      }
+    },
+    {
+      "key": "1_0.03",
+      "budget": 0.03,
+      "name": "Три прежних расщепления",
+      "validation": {
+        "TP": 244,
+        "FP": 6,
+        "FN": 744,
+        "TN": 4589,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.976,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3546,
+        "FP": 34,
+        "FN": 5713,
+        "TN": 10648,
+        "recall": 0.3829787234042553,
+        "FPR": 0.003182924545965175,
+        "precision": 0.9905027932960894,
+        "episodes": 42,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          6,
+          51
+        ],
+        "u2r": [
+          1,
+          49
+        ]
+      }
+    },
+    {
+      "key": "34_0.05",
+      "budget": 0.05,
+      "name": "Глубина 4, минимум 16, шум 0.2",
+      "validation": {
+        "TP": 52,
+        "FP": 229,
+        "FN": 936,
+        "TN": 4366,
+        "recall": 0.05263157894736842,
+        "FPR": 0.04983677910772579,
+        "precision": 0.18505338078291814,
+        "episodes": 13,
+        "total_episodes": 19,
+        "normal_fitness": 0.9963331675364444,
+        "marked_fitness": 0.9923967990243421,
+        "cutoff": 0.976744186047
+      },
+      "test": {
+        "TP": 5268,
+        "FP": 537,
+        "FN": 3991,
+        "TN": 10145,
+        "recall": 0.5689599308780646,
+        "FPR": 0.05027148474068527,
+        "precision": 0.9074935400516796,
+        "episodes": 81,
+        "total_episodes": 140,
+        "normal_fitness": 0.9961074339068786,
+        "marked_fitness": 0.9182722373991381
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          27,
+          51
+        ],
+        "u2r": [
+          20,
+          49
+        ]
+      }
+    },
+    {
+      "key": "25_0.075",
+      "budget": 0.075,
+      "name": "Глубина 3, минимум 16, шум 0.2",
+      "validation": {
+        "TP": 50,
+        "FP": 343,
+        "FN": 938,
+        "TN": 4252,
+        "recall": 0.05060728744939271,
+        "FPR": 0.07464635473340588,
+        "precision": 0.1272264631043257,
+        "episodes": 14,
+        "total_episodes": 19,
+        "normal_fitness": 0.9877675339142936,
+        "marked_fitness": 0.9929543255781711,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 5841,
+        "FP": 858,
+        "FN": 3418,
+        "TN": 9824,
+        "recall": 0.630845663678583,
+        "FPR": 0.08032203707170942,
+        "precision": 0.8719211822660099,
+        "episodes": 92,
+        "total_episodes": 140,
+        "normal_fitness": 0.987106185830426,
+        "marked_fitness": 0.9053147096956307
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          33,
+          51
+        ],
+        "u2r": [
+          24,
+          49
+        ]
+      }
+    },
+    {
+      "key": "25_0.1",
+      "budget": 0.1,
+      "name": "Глубина 3, минимум 16, шум 0.2",
+      "validation": {
+        "TP": 50,
+        "FP": 343,
+        "FN": 938,
+        "TN": 4252,
+        "recall": 0.05060728744939271,
+        "FPR": 0.07464635473340588,
+        "precision": 0.1272264631043257,
+        "episodes": 14,
+        "total_episodes": 19,
+        "normal_fitness": 0.9877675339142936,
+        "marked_fitness": 0.9929543255781711,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 5841,
+        "FP": 858,
+        "FN": 3418,
+        "TN": 9824,
+        "recall": 0.630845663678583,
+        "FPR": 0.08032203707170942,
+        "precision": 0.8719211822660099,
+        "episodes": 92,
+        "total_episodes": 140,
+        "normal_fitness": 0.987106185830426,
+        "marked_fitness": 0.9053147096956307
+      },
+      "families": {
+        "dos": [
+          20,
+          25
+        ],
+        "probe": [
+          15,
+          15
+        ],
+        "r2l": [
+          33,
+          51
+        ],
+        "u2r": [
+          24,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "service_group",
+      "budget": 0.0,
+      "validation": {
+        "TP": 244,
+        "FP": 0,
+        "FN": 744,
+        "TN": 4595,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0,
+        "precision": 1.0,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0",
+      "test": {
+        "TP": 3525,
+        "FP": 15,
+        "FN": 5734,
+        "TN": 10667,
+        "recall": 0.38071065989847713,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957627118644068,
+        "episodes": 31,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          18,
+          25
+        ],
+        "probe": [
+          10,
+          15
+        ],
+        "r2l": [
+          3,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / dns": 0.954545454545,
+        "in_TCP / mail": 1.0,
+        "in_TCP / mixed": 1.0,
+        "out_TCP / mail": 1.0,
+        "external_ICMP / ICMP": 1.0,
+        "external_UDP / dns": 1.0,
+        "external_UDP / management": 1.0,
+        "out_TCP / web": 1.0,
+        "out_UDP / time": 1.0,
+        "out_TCP / mixed": 1.0,
+        "in_TCP / file": 1.0,
+        "out_TCP / file": 1.0,
+        "out_TCP / other": 1.0,
+        "in_TCP / remote": 1.0,
+        "out_UDP / mixed": 1.0,
+        "external_TCP / other": 1.0,
+        "in_TCP / web": 0.9,
+        "in_UDP / dns": 0.9375
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "service_group",
+      "budget": 0.005,
+      "validation": {
+        "TP": 244,
+        "FP": 0,
+        "FN": 744,
+        "TN": 4595,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0,
+        "precision": 1.0,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.005",
+      "test": {
+        "TP": 3525,
+        "FP": 15,
+        "FN": 5734,
+        "TN": 10667,
+        "recall": 0.38071065989847713,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957627118644068,
+        "episodes": 31,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          18,
+          25
+        ],
+        "probe": [
+          10,
+          15
+        ],
+        "r2l": [
+          3,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / dns": 0.954545454545,
+        "in_TCP / mail": 1.0,
+        "in_TCP / mixed": 1.0,
+        "out_TCP / mail": 1.0,
+        "external_ICMP / ICMP": 1.0,
+        "external_UDP / dns": 1.0,
+        "external_UDP / management": 1.0,
+        "out_TCP / web": 1.0,
+        "out_UDP / time": 1.0,
+        "out_TCP / mixed": 1.0,
+        "in_TCP / file": 1.0,
+        "out_TCP / file": 1.0,
+        "out_TCP / other": 1.0,
+        "in_TCP / remote": 1.0,
+        "out_UDP / mixed": 1.0,
+        "external_TCP / other": 1.0,
+        "in_TCP / web": 0.9,
+        "in_UDP / dns": 0.9375
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "service_group",
+      "budget": 0.01,
+      "validation": {
+        "TP": 244,
+        "FP": 2,
+        "FN": 744,
+        "TN": 4593,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0004352557127312296,
+        "precision": 0.991869918699187,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.01",
+      "test": {
+        "TP": 3526,
+        "FP": 15,
+        "FN": 5733,
+        "TN": 10667,
+        "recall": 0.38081866292256183,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957639085004236,
+        "episodes": 32,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          10,
+          15
+        ],
+        "r2l": [
+          3,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / dns": 0.964285714286,
+        "in_TCP / mail": 1.0,
+        "in_TCP / mixed": 1.0,
+        "out_TCP / mail": 1.0,
+        "external_ICMP / ICMP": 1.0,
+        "external_UDP / dns": 1.0,
+        "external_UDP / management": 1.0,
+        "out_TCP / web": 1.0,
+        "out_UDP / time": 1.0,
+        "out_TCP / mixed": 1.0,
+        "in_TCP / file": 1.0,
+        "out_TCP / file": 1.0,
+        "out_TCP / other": 1.0,
+        "in_TCP / remote": 1.0,
+        "out_UDP / mixed": 1.0,
+        "external_TCP / other": 1.0,
+        "in_TCP / web": 0.941176470588,
+        "in_UDP / dns": 0.9375
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "Начальная метка и длина",
+      "budget": 0.02,
+      "validation": {
+        "TP": 244,
+        "FP": 4,
+        "FN": 744,
+        "TN": 4591,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0008705114254624592,
+        "precision": 0.9838709677419355,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.02",
+      "test": {
+        "TP": 3532,
+        "FP": 16,
+        "FN": 5727,
+        "TN": 10666,
+        "recall": 0.3814666810670699,
+        "FPR": 0.0014978468451600825,
+        "precision": 0.9954904171364148,
+        "episodes": 35,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          12,
+          15
+        ],
+        "r2l": [
+          4,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / 3+": 1.0,
+        "in_TCP / 2": 1.0,
+        "in_TCP / 3+": 1.0,
+        "in_TCP / 1": 1.0,
+        "out_TCP / 1": 1.0,
+        "out_TCP / 3+": 1.0,
+        "external_ICMP / 1": 1.0,
+        "external_UDP / 1": 1.0,
+        "out_UDP / 1": 1.0,
+        "out_TCP / 2": 1.0,
+        "external_UDP / 3+": 1.0,
+        "in_UDP / 3+": 0.9375
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "repeat_band",
+      "budget": 0.03,
+      "validation": {
+        "TP": 244,
+        "FP": 4,
+        "FN": 744,
+        "TN": 4591,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0008705114254624592,
+        "precision": 0.9838709677419355,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.03",
+      "test": {
+        "TP": 3533,
+        "FP": 16,
+        "FN": 5726,
+        "TN": 10666,
+        "recall": 0.3815746840911545,
+        "FPR": 0.0014978468451600825,
+        "precision": 0.9954916877993801,
+        "episodes": 35,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          12,
+          15
+        ],
+        "r2l": [
+          4,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / over_5": 1.0,
+        "in_TCP / one": 1.0,
+        "in_TCP / 2_to_5": 1.0,
+        "out_TCP / one": 1.0,
+        "external_ICMP / one": 1.0,
+        "external_UDP / over_5": 1.0,
+        "out_TCP / 2_to_5": 1.0,
+        "in_TCP / over_5": 1.0,
+        "out_UDP / 2_to_5": 1.0,
+        "out_UDP / one": 1.0,
+        "out_TCP / over_5": 1.0,
+        "external_UDP / one": 1.0,
+        "external_TCP / one": 1.0,
+        "in_UDP / one": 0.9375
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "peer_port_band",
+      "budget": 0.05,
+      "validation": {
+        "TP": 244,
+        "FP": 4,
+        "FN": 744,
+        "TN": 4591,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0008705114254624592,
+        "precision": 0.9838709677419355,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.05",
+      "test": {
+        "TP": 3531,
+        "FP": 15,
+        "FN": 5728,
+        "TN": 10667,
+        "recall": 0.3813586780429852,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957698815566836,
+        "episodes": 35,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          12,
+          15
+        ],
+        "r2l": [
+          4,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / system": 1.0,
+        "in_TCP / user": 1.0,
+        "out_TCP / system": 1.0,
+        "external_ICMP / missing": 1.0,
+        "external_UDP / system": 1.0,
+        "external_UDP / user": 1.0,
+        "external_TCP / user": 1.0
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "peer_port_band",
+      "budget": 0.075,
+      "validation": {
+        "TP": 244,
+        "FP": 4,
+        "FN": 744,
+        "TN": 4591,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0008705114254624592,
+        "precision": 0.9838709677419355,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.075",
+      "test": {
+        "TP": 3531,
+        "FP": 15,
+        "FN": 5728,
+        "TN": 10667,
+        "recall": 0.3813586780429852,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957698815566836,
+        "episodes": 35,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          12,
+          15
+        ],
+        "r2l": [
+          4,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / system": 1.0,
+        "in_TCP / user": 1.0,
+        "out_TCP / system": 1.0,
+        "external_ICMP / missing": 1.0,
+        "external_UDP / system": 1.0,
+        "external_UDP / user": 1.0,
+        "external_TCP / user": 1.0
+      },
+      "fallback": 0.9
+    },
+    {
+      "name": "Три прежних расщепления, шум 0.05",
+      "rule": "peer_port_band",
+      "budget": 0.1,
+      "validation": {
+        "TP": 244,
+        "FP": 4,
+        "FN": 744,
+        "TN": 4591,
+        "recall": 0.24696356275303644,
+        "FPR": 0.0008705114254624592,
+        "precision": 0.9838709677419355,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.7776203934793856
+      },
+      "key": "context_0.1",
+      "test": {
+        "TP": 3531,
+        "FP": 15,
+        "FN": 5728,
+        "TN": 10667,
+        "recall": 0.3813586780429852,
+        "FPR": 0.0014042314173375772,
+        "precision": 0.9957698815566836,
+        "episodes": 35,
+        "total_episodes": 140,
+        "normal_fitness": 0.9995118656330177,
+        "marked_fitness": 0.9089165571964547
+      },
+      "families": {
+        "dos": [
+          19,
+          25
+        ],
+        "probe": [
+          12,
+          15
+        ],
+        "r2l": [
+          4,
+          51
+        ],
+        "u2r": [
+          0,
+          49
+        ]
+      },
+      "cutoffs": {
+        "out_UDP / system": 1.0,
+        "in_TCP / user": 1.0,
+        "out_TCP / system": 1.0,
+        "external_ICMP / missing": 1.0,
+        "external_UDP / system": 1.0,
+        "external_UDP / user": 1.0,
+        "external_TCP / user": 1.0
+      },
+      "fallback": 0.9
+    }
+  ],
+  "trees": {
+    "external_ICMP": {
+      "attack_weight": 0,
+      "background_weight": 988.6666666666666
+    },
+    "external_TCP": {
+      "attack_weight": 0,
+      "background_weight": 60.0
+    },
+    "external_UDP": {
+      "attack_weight": 0,
+      "background_weight": 671.3333333333334
+    },
+    "in_ICMP": {
+      "attack_weight": 1.0666666666666667,
+      "background_weight": 0.3333333333333333
+    },
+    "in_TCP": {
+      "index": 0,
+      "feature": "service_group",
+      "value": "mail",
+      "same": {
+        "index": 29,
+        "feature": "host_same_src_port_100",
+        "value": "zero",
+        "same": {
+          "attack_weight": 0,
+          "background_weight": 1288.1117049617048
+        },
+        "other": {
+          "attack_weight": 1.3333333333333333,
+          "background_weight": 12.944444444444445
+        }
+      },
+      "other": {
+        "index": 15,
+        "feature": "dominant_service",
+        "value": "dispersed",
+        "same": {
+          "index": 21,
+          "feature": "largest_gap",
+          "value": "2_to_10s",
+          "same": {
+            "index": 28,
+            "feature": "host_same_service_100",
+            "value": "over_half",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 27.463467088467088
+            },
+            "other": {
+              "attack_weight": 0.2,
+              "background_weight": 6.548412698412698
+            }
+          },
+          "other": {
+            "index": 17,
+            "feature": "median_duration",
+            "value": "2_to_10s",
+            "same": {
+              "attack_weight": 4.0,
+              "background_weight": 7.03452380952381
+            },
+            "other": {
+              "attack_weight": 2.8700413703342167,
+              "background_weight": 28.637301587301586
+            }
+          }
+        },
+        "other": {
+          "index": 10,
+          "feature": "repeat_scale",
+          "value": "6_to_20",
+          "same": {
+            "index": 7,
+            "feature": "start_span",
+            "value": "over_10s",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 113.24411976911976
+            },
+            "other": {
+              "attack_weight": 0.0044004400440044,
+              "background_weight": 18.82136752136752
+            }
+          },
+          "other": {
+            "index": 28,
+            "feature": "host_same_service_100",
+            "value": "over_half",
+            "same": {
+              "attack_weight": 1.3333333333333333,
+              "background_weight": 175.39411976911975
+            },
+            "other": {
+              "attack_weight": 7.50813461627853,
+              "background_weight": 235.46024253524254
+            }
+          }
+        }
+      }
+    },
+    "in_UDP": {
+      "index": 24,
+      "feature": "host_count_2s",
+      "value": "zero",
+      "same": {
+        "index": 30,
+        "feature": "host_unique_sources_100",
+        "value": "5_to_19",
+        "same": {
+          "index": 29,
+          "feature": "host_same_src_port_100",
+          "value": "zero",
+          "same": {
+            "attack_weight": 1.5333333333333334,
+            "background_weight": 12.3125
+          },
+          "other": {
+            "attack_weight": 0,
+            "background_weight": 11.901785714285714
+          }
+        },
+        "other": {
+          "index": 4,
+          "feature": "peer_port_band",
+          "value": "system",
+          "same": {
+            "attack_weight": 0,
+            "background_weight": 40.22511655011655
+          },
+          "other": {
+            "index": 11,
+            "feature": "peer_port_diversity",
+            "value": "one",
+            "same": {
+              "attack_weight": 0.09014084507042254,
+              "background_weight": 12.280988455988457
+            },
+            "other": {
+              "attack_weight": 0,
+              "background_weight": 9.355999555999556
+            }
+          }
+        }
+      },
+      "other": {
+        "attack_weight": 2.627282728272827,
+        "background_weight": 2.052331002331002
+      }
+    },
+    "out_ICMP": {
+      "attack_weight": 0.13333333333333333,
+      "background_weight": 2.3333333333333335
+    },
+    "out_TCP": {
+      "index": 28,
+      "feature": "host_same_service_100",
+      "value": "all",
+      "same": {
+        "attack_weight": 0,
+        "background_weight": 1933.667334054834
+      },
+      "other": {
+        "index": 0,
+        "feature": "service_group",
+        "value": "mail",
+        "same": {
+          "attack_weight": 0,
+          "background_weight": 832.6533189033189
+        },
+        "other": {
+          "index": 30,
+          "feature": "host_unique_sources_100",
+          "value": "5_to_19",
+          "same": {
+            "index": 20,
+            "feature": "same_second_share",
+            "value": "majority",
+            "same": {
+              "attack_weight": 0.3333333333333333,
+              "background_weight": 15.490512265512265
+            },
+            "other": {
+              "attack_weight": 0,
+              "background_weight": 279.64128787878786
+            }
+          },
+          "other": {
+            "index": 0,
+            "feature": "service_group",
+            "value": "web",
+            "same": {
+              "attack_weight": 0,
+              "background_weight": 19.181349206349207
+            },
+            "other": {
+              "attack_weight": 0.9666666666666667,
+              "background_weight": 15.279365079365078
+            }
+          }
+        }
+      }
+    },
+    "out_UDP": {
+      "attack_weight": 0,
+      "background_weight": 371.6317404817405
+    }
+  },
+  "fitted": {
+    "validation": {
+      "pair": {
+        "TP": 14,
+        "FP": 30,
+        "FN": 974,
+        "TN": 4565,
+        "recall": 0.01417004048582996,
+        "FPR": 0.006528835690968444,
+        "precision": 0.3181818181818182,
+        "episodes": 6,
+        "total_episodes": 19
+      },
+      "bad_standalone": {
+        "TP": 14,
+        "FP": 125,
+        "FN": 974,
+        "TN": 4470,
+        "recall": 0.01417004048582996,
+        "FPR": 0.02720348204570185,
+        "precision": 0.10071942446043165,
+        "episodes": 6,
+        "total_episodes": 19
+      },
+      "bad_conditional": {
+        "TP": 14,
+        "FP": 30,
+        "FN": 38,
+        "TN": 199,
+        "recall": 0.2692307692307692,
+        "FPR": 0.13100436681222707,
+        "precision": 0.3181818181818182,
+        "episodes": 6,
+        "total_episodes": 13
+      }
+    },
+    "budget": 12,
+    "strategy": "mixed",
+    "train_marked": 29,
+    "train_background": 292,
+    "eligible_patterns": 21,
+    "patterns": [
+      {
+        "sequence": [
+          "in_UDP [ветвь 111]"
+        ],
+        "episodes": 3,
+        "background": 0,
+        "families": {
+          "probe": 2,
+          "dos": 1
+        },
+        "lift": 113.94444444444444
+      },
+      {
+        "sequence": [
+          "in_UDP [ветвь 111]",
+          "in_TCP [ветвь 0100]",
+          "in_UDP [ветвь 111]",
+          "in_TCP [ветвь 0100]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "probe": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "in_UDP [ветвь 111]",
+          "in_TCP [ветвь 0100]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "probe": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_TCP [ветвь 10]",
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "r2l": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_UDP [ветвь 111]",
+          "in_TCP [ветвь 0100]",
+          "in_UDP [ветвь 111]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "probe": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "in_UDP [ветвь 111]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "probe": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_TCP [ветвь 10]",
+          "out_TCP [ветвь 0000]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "r2l": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_UDP [ветвь 111]",
+          "in_TCP [ветвь 0100]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "probe": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "episodes": 2,
+        "background": 0,
+        "families": {
+          "r2l": 2
+        },
+        "lift": 81.38888888888889
+      },
+      {
+        "sequence": [
+          "in_UDP [ветвь 0]"
+        ],
+        "episodes": 3,
+        "background": 3,
+        "families": {
+          "dos": 2,
+          "probe": 1
+        },
+        "lift": 16.27777777777778
+      },
+      {
+        "sequence": [
+          "in_UDP [ветвь 1001]"
+        ],
+        "episodes": 2,
+        "background": 5,
+        "families": {
+          "probe": 2
+        },
+        "lift": 7.398989898989899
+      },
+      {
+        "sequence": [
+          "out_TCP [ветвь 0000]"
+        ],
+        "episodes": 3,
+        "background": 11,
+        "families": {
+          "r2l": 2,
+          "probe": 1
+        },
+        "lift": 4.954106280193237
+      }
+    ],
+    "bad_choices": [
+      {
+        "strategy": "empty",
+        "budget": 0,
+        "patterns": 0,
+        "pair": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 988,
+          "TN": 4595,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "precision": null,
+          "episodes": 0,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 988,
+          "TN": 4595,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "precision": null,
+          "episodes": 0,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 52,
+          "TN": 229,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "precision": null,
+          "episodes": 0,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "multi",
+        "budget": 6,
+        "patterns": 6,
+        "pair": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 988,
+          "TN": 4591,
+          "recall": 0.0,
+          "FPR": 0.0008705114254624592,
+          "precision": 0.0,
+          "episodes": 0,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 988,
+          "TN": 4591,
+          "recall": 0.0,
+          "FPR": 0.0008705114254624592,
+          "precision": 0.0,
+          "episodes": 0,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 0,
+          "FP": 4,
+          "FN": 52,
+          "TN": 225,
+          "recall": 0.0,
+          "FPR": 0.017467248908296942,
+          "precision": 0.0,
+          "episodes": 0,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "multi",
+        "budget": 12,
+        "patterns": 8,
+        "pair": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 987,
+          "TN": 4591,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0008705114254624592,
+          "precision": 0.2,
+          "episodes": 1,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 1,
+          "FP": 7,
+          "FN": 987,
+          "TN": 4588,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0015233949945593036,
+          "precision": 0.125,
+          "episodes": 1,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 51,
+          "TN": 225,
+          "recall": 0.019230769230769232,
+          "FPR": 0.017467248908296942,
+          "precision": 0.2,
+          "episodes": 1,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "multi",
+        "budget": 24,
+        "patterns": 8,
+        "pair": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 987,
+          "TN": 4591,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0008705114254624592,
+          "precision": 0.2,
+          "episodes": 1,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 1,
+          "FP": 7,
+          "FN": 987,
+          "TN": 4588,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0015233949945593036,
+          "precision": 0.125,
+          "episodes": 1,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 1,
+          "FP": 4,
+          "FN": 51,
+          "TN": 225,
+          "recall": 0.019230769230769232,
+          "FPR": 0.017467248908296942,
+          "precision": 0.2,
+          "episodes": 1,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "mixed",
+        "budget": 6,
+        "patterns": 6,
+        "pair": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 987,
+          "TN": 4595,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0,
+          "precision": 1.0,
+          "episodes": 3,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 987,
+          "TN": 4595,
+          "recall": 0.0010121457489878543,
+          "FPR": 0.0,
+          "precision": 1.0,
+          "episodes": 3,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 51,
+          "TN": 229,
+          "recall": 0.019230769230769232,
+          "FPR": 0.0,
+          "precision": 1.0,
+          "episodes": 3,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "mixed",
+        "budget": 12,
+        "patterns": 12,
+        "pair": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 974,
+          "TN": 4565,
+          "recall": 0.01417004048582996,
+          "FPR": 0.006528835690968444,
+          "precision": 0.3181818181818182,
+          "episodes": 6,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 14,
+          "FP": 125,
+          "FN": 974,
+          "TN": 4470,
+          "recall": 0.01417004048582996,
+          "FPR": 0.02720348204570185,
+          "precision": 0.10071942446043165,
+          "episodes": 6,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 14,
+          "FP": 30,
+          "FN": 38,
+          "TN": 199,
+          "recall": 0.2692307692307692,
+          "FPR": 0.13100436681222707,
+          "precision": 0.3181818181818182,
+          "episodes": 6,
+          "total_episodes": 13
+        }
+      },
+      {
+        "strategy": "mixed",
+        "budget": 24,
+        "patterns": 21,
+        "pair": {
+          "TP": 30,
+          "FP": 225,
+          "FN": 958,
+          "TN": 4370,
+          "recall": 0.030364372469635626,
+          "FPR": 0.04896626768226333,
+          "precision": 0.11764705882352941,
+          "episodes": 10,
+          "total_episodes": 19
+        },
+        "bad_standalone": {
+          "TP": 234,
+          "FP": 2546,
+          "FN": 754,
+          "TN": 2049,
+          "recall": 0.23684210526315788,
+          "FPR": 0.5540805223068552,
+          "precision": 0.0841726618705036,
+          "episodes": 14,
+          "total_episodes": 19
+        },
+        "bad_conditional": {
+          "TP": 30,
+          "FP": 225,
+          "FN": 22,
+          "TN": 4,
+          "recall": 0.5769230769230769,
+          "FPR": 0.982532751091703,
+          "precision": 0.11764705882352941,
+          "episodes": 10,
+          "total_episodes": 13
+        }
+      }
+    ],
+    "good": {
+      "TP": 52,
+      "FP": 229,
+      "FN": 936,
+      "TN": 4366,
+      "recall": 0.05263157894736842,
+      "FPR": 0.04983677910772579,
+      "precision": 0.18505338078291814,
+      "episodes": 13,
+      "total_episodes": 19,
+      "normal_fitness": 0.9963331675364444,
+      "marked_fitness": 0.9923967990243421,
+      "cutoff": 0.976744186047,
+      "size": {
+        "places": 80,
+        "arcs": 260,
+        "visible": 28,
+        "silent": 90
+      },
+      "name": "Глубина 4, минимум 16, шум 0.2"
+    }
+  },
+  "test": {
+    "good": {
+      "TP": 5268,
+      "FP": 537,
+      "FN": 3991,
+      "TN": 10145,
+      "recall": 0.5689599308780646,
+      "FPR": 0.05027148474068527,
+      "precision": 0.9074935400516796,
+      "episodes": 81,
+      "total_episodes": 140,
+      "normal_fitness": 0.9961074339068786,
+      "marked_fitness": 0.9182722373991381
+    },
+    "pair": {
+      "TP": 123,
+      "FP": 91,
+      "FN": 9136,
+      "TN": 10591,
+      "recall": 0.013284371962414948,
+      "FPR": 0.00851900393184797,
+      "precision": 0.5747663551401869,
+      "episodes": 39,
+      "total_episodes": 140
+    },
+    "bad_standalone": {
+      "TP": 225,
+      "FP": 346,
+      "FN": 9034,
+      "TN": 10336,
+      "recall": 0.024300680419051732,
+      "FPR": 0.03239093802658678,
+      "precision": 0.39404553415061294,
+      "episodes": 56,
+      "total_episodes": 140
+    },
+    "bad_conditional": {
+      "TP": 123,
+      "FP": 91,
+      "FN": 5145,
+      "TN": 446,
+      "recall": 0.02334851936218679,
+      "FPR": 0.16945996275605213,
+      "precision": 0.5747663551401869,
+      "episodes": 39,
+      "total_episodes": 81
+    },
+    "exact_good": {
+      "normal": {
+        "unknown": 10682
+      },
+      "marked": {
+        "unknown": 9259
+      }
+    },
+    "families": [
+      {
+        "family": "dos",
+        "total": 25,
+        "good": 19,
+        "pair": 4,
+        "family_pattern": 2
+      },
+      {
+        "family": "probe",
+        "total": 15,
+        "good": 15,
+        "pair": 9,
+        "family_pattern": 9
+      },
+      {
+        "family": "r2l",
+        "total": 51,
+        "good": 27,
+        "pair": 14,
+        "family_pattern": 12
+      },
+      {
+        "family": "u2r",
+        "total": 49,
+        "good": 20,
+        "pair": 12,
+        "family_pattern": 0
+      }
+    ],
+    "examples": [
+      {
+        "family": "dos",
+        "kind": "confirmed_multi",
+        "case": [
+          "2/thursday",
+          210124918,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/109",
+          "2/66"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.945767195767,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9457671957671958,
+          "score": 0.05423280423280419,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/109",
+              "name": "portsweep",
+              "family": "probe"
+            },
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/109",
+              "name": "portsweep",
+              "family": "probe"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "dos",
+        "kind": "confirmed_single",
+        "case": [
+          "2/friday",
+          210125189,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/66"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.941538461538,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9415384615384615,
+          "score": 0.058461538461538454,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "dos",
+        "kind": "unexplained",
+        "case": [
+          "2/friday",
+          210125249,
+          "172.016.115.005"
+        ],
+        "incidents": [
+          "2/138"
+        ],
+        "sequence": [
+          "local_TCP"
+        ],
+        "hits": [],
+        "good_fitness": 0.0,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 1.0,
+          "score": 1.0,
+          "unknown_activities": 1,
+          "missing_tokens": 0,
+          "remaining_tokens": 0
+        },
+        "known_steps": [
+          false
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/138",
+              "name": "land",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "dos",
+        "kind": "missed",
+        "case": [
+          "2/friday",
+          210125340,
+          "172.016.114.050"
+        ],
+        "incidents": [
+          "2/146"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0001]"
+        ],
+        "hits": [],
+        "good_fitness": 1.0,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 1.0,
+          "score": 0.0,
+          "unknown_activities": 0,
+          "missing_tokens": 0,
+          "remaining_tokens": 0
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/146",
+              "name": "apache2",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "probe",
+        "kind": "confirmed_multi",
+        "case": [
+          "2/thursday",
+          210124918,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/109",
+          "2/66"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.945767195767,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9457671957671958,
+          "score": 0.05423280423280419,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/109",
+              "name": "portsweep",
+              "family": "probe"
+            },
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/109",
+              "name": "portsweep",
+              "family": "probe"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "probe",
+        "kind": "confirmed_single",
+        "case": [
+          "2/thursday",
+          210124963,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/109",
+          "2/66"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.941538461538,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9415384615384615,
+          "score": 0.058461538461538454,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/109",
+              "name": "portsweep",
+              "family": "probe"
+            },
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "probe",
+        "kind": "unexplained",
+        "case": [
+          "2/friday",
+          210125212,
+          "172.016.112.002"
+        ],
+        "incidents": [
+          "2/134"
+        ],
+        "sequence": [
+          "in_ICMP"
+        ],
+        "hits": [],
+        "good_fitness": 0.89010989011,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.8901098901098902,
+          "score": 0.10989010989010983,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/134",
+              "name": "saint",
+              "family": "probe"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "probe",
+        "kind": "missed",
+        "case": [
+          "2/friday",
+          210125212,
+          "172.017.112.001"
+        ],
+        "incidents": [
+          "2/134"
+        ],
+        "sequence": [
+          "external_TCP"
+        ],
+        "hits": [],
+        "good_fitness": 1.0,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 1.0,
+          "score": 0.0,
+          "unknown_activities": 0,
+          "missing_tokens": 0,
+          "remaining_tokens": 0
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/134",
+              "name": "saint",
+              "family": "probe"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "r2l",
+        "kind": "confirmed_multi",
+        "case": [
+          "2/tuesday",
+          210124392,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/66",
+          "2/73"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.945767195767,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9457671957671958,
+          "score": 0.05423280423280419,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/73",
+              "name": "guest",
+              "family": "r2l"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "r2l",
+        "kind": "confirmed_single",
+        "case": [
+          "2/friday",
+          210125374,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/113e",
+          "2/66"
+        ],
+        "sequence": [
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0001]",
+          "out_TCP [ветвь 1]"
+        ],
+        "hits": [
+          [
+            0,
+            1,
+            12
+          ]
+        ],
+        "good_fitness": 0.962962962963,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.962962962962963,
+          "score": 0.03703703703703698,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 1
+        },
+        "known_steps": [
+          true,
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/113e",
+              "name": "httptunnel-e",
+              "family": "r2l"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "r2l",
+        "kind": "unexplained",
+        "case": [
+          "2/monday",
+          210124049,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/43b"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]"
+        ],
+        "hits": [],
+        "good_fitness": 0.8,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.8,
+          "score": 0.19999999999999996,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 7
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/43b",
+              "name": "xlock-b",
+              "family": "r2l"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "r2l",
+        "kind": "missed",
+        "case": [
+          "2/friday",
+          210125184,
+          "192.168.001.001"
+        ],
+        "incidents": [
+          "2/125"
+        ],
+        "sequence": [
+          "external_UDP"
+        ],
+        "hits": [],
+        "good_fitness": 1.0,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 1.0,
+          "score": 0.0,
+          "unknown_activities": 0,
+          "missing_tokens": 0,
+          "remaining_tokens": 0
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/125",
+              "name": "snmpgetattack",
+              "family": "r2l"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "u2r",
+        "kind": "confirmed_multi",
+        "case": [
+          "2/monday",
+          210124064,
+          "172.016.114.050"
+        ],
+        "incidents": [
+          "2/45s",
+          "2/50a",
+          "2/50b",
+          "2/50e"
+        ],
+        "sequence": [
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0101]",
+          "out_TCP [ветвь 0000]",
+          "in_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            2,
+            4,
+            9
+          ],
+          [
+            0,
+            1,
+            12
+          ],
+          [
+            2,
+            3,
+            12
+          ]
+        ],
+        "good_fitness": 0.965517241379,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9655172413793104,
+          "score": 0.03448275862068961,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 1
+        },
+        "known_steps": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/45s",
+              "name": "multihop-s",
+              "family": "u2r"
+            }
+          ],
+          [
+            {
+              "id": "2/45s",
+              "name": "multihop-s",
+              "family": "u2r"
+            },
+            {
+              "id": "2/50b",
+              "name": "sendmail-b",
+              "family": "r2l"
+            }
+          ],
+          [
+            {
+              "id": "2/50e",
+              "name": "sendmail-e",
+              "family": "r2l"
+            }
+          ],
+          [
+            {
+              "id": "2/50a",
+              "name": "sendmail-a",
+              "family": "r2l"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "u2r",
+        "kind": "confirmed_single",
+        "case": [
+          "2/thursday",
+          210124911,
+          "172.016.112.050"
+        ],
+        "incidents": [
+          "2/147s",
+          "2/66"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]",
+          "out_TCP [ветвь 0000]"
+        ],
+        "hits": [
+          [
+            1,
+            2,
+            12
+          ]
+        ],
+        "good_fitness": 0.941538461538,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.9415384615384615,
+          "score": 0.058461538461538454,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 2
+        },
+        "known_steps": [
+          true,
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/147s",
+              "name": "eject-s",
+              "family": "u2r"
+            },
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ],
+          [
+            {
+              "id": "2/66",
+              "name": "warez",
+              "family": "dos"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "u2r",
+        "kind": "unexplained",
+        "case": [
+          "2/thursday",
+          210124939,
+          "172.016.113.050"
+        ],
+        "incidents": [
+          "2/111"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0100]"
+        ],
+        "hits": [],
+        "good_fitness": 0.8,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 0.8,
+          "score": 0.19999999999999996,
+          "unknown_activities": 0,
+          "missing_tokens": 1,
+          "remaining_tokens": 7
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/111",
+              "name": "loadmodule",
+              "family": "u2r"
+            }
+          ]
+        ]
+      },
+      {
+        "family": "u2r",
+        "kind": "missed",
+        "case": [
+          "2/friday",
+          210125192,
+          "172.016.118.010"
+        ],
+        "incidents": [
+          "2/127b",
+          "2/127e"
+        ],
+        "sequence": [
+          "in_TCP [ветвь 0000]"
+        ],
+        "hits": [],
+        "good_fitness": 1.0,
+        "good_exact": {
+          "step": null,
+          "reason": null,
+          "status": "unknown",
+          "before": null
+        },
+        "fitness_detail": {
+          "token_fitness": 1.0,
+          "score": 0.0,
+          "unknown_activities": 0,
+          "missing_tokens": 0,
+          "remaining_tokens": 0
+        },
+        "known_steps": [
+          true
+        ],
+        "step_incidents": [
+          [
+            {
+              "id": "2/127b",
+              "name": "xterm-b",
+              "family": "u2r"
+            },
+            {
+              "id": "2/127e",
+              "name": "xterm-e",
+              "family": "u2r"
+            }
+          ]
+        ]
+      }
+    ],
+    "bad_size": {
+      "places": 8,
+      "arcs": 32,
+      "visible": 12,
+      "silent": 4
+    },
+    "family_networks": {
+      "dos": {
+        "size": {
+          "places": 2,
+          "arcs": 4,
+          "visible": 2,
+          "silent": 0
+        },
+        "patterns": 2
+      },
+      "probe": {
+        "size": {
+          "places": 6,
+          "arcs": 24,
+          "visible": 9,
+          "silent": 3
+        },
+        "patterns": 9
+      },
+      "r2l": {
+        "size": {
+          "places": 4,
+          "arcs": 10,
+          "visible": 4,
+          "silent": 1
+        },
+        "patterns": 4
+      }
+    },
+    "multi_control": {
+      "TP": 10,
+      "FP": 15,
+      "FN": 9249,
+      "TN": 10667,
+      "recall": 0.0010800302408467436,
+      "FPR": 0.0014042314173375772,
+      "precision": 0.4,
+      "episodes": 13,
+      "total_episodes": 140
+    },
+    "single": {
+      "TP": 123,
+      "FP": 91,
+      "FN": 9136,
+      "TN": 10591,
+      "recall": 0.013284371962414948,
+      "FPR": 0.00851900393184797,
+      "precision": 0.5747663551401869,
+      "episodes": 39,
+      "total_episodes": 140
+    },
+    "single_patterns": 4,
+    "whole_bad_matches": 0
+  }
+}
