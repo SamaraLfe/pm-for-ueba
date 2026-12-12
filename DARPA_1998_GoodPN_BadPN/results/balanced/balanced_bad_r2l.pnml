@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="training_variants" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>training_variants</text>
+    </name>
+    <page id="n0">
+      <place id="p_0">
+        <name>
+          <text>p_0</text>
+        </name>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_2">
+        <name>
+          <text>p_2</text>
+        </name>
+      </place>
+      <place id="p_1">
+        <name>
+          <text>p_1</text>
+        </name>
+      </place>
+      <transition id="t_0">
+        <name>
+          <text>in_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_3">
+        <name>
+          <text>in_TCP [ветвь 10]</text>
+        </name>
+      </transition>
+      <transition id="t_4">
+        <name>
+          <text>out_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_1">
+        <name>
+          <text>t_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1394c108-f904-45c5-b2a2-940e44669051"/>
+      </transition>
+      <transition id="t_2">
+        <name>
+          <text>out_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <arc id="1268393947744" source="p_1" target="t_1"/>
+      <arc id="1268393946016" source="t_0" target="p_0"/>
+      <arc id="1268413085408" source="t_4" target="p_1"/>
+      <arc id="1268393945872" source="p_2" target="t_2"/>
+      <arc id="1268393949328" source="t_2" target="p_1"/>
+      <arc id="1268393949616" source="t_1" target="p_0"/>
+      <arc id="1268393943280" source="p_3" target="t_3"/>
+      <arc id="1268393935792" source="t_3" target="p_2"/>
+      <arc id="1268393937232" source="p_3" target="t_4"/>
+      <arc id="1268413082384" source="p_1" target="t_0"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="p_0">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

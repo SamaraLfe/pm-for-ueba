@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="training_variants" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>training_variants</text>
+    </name>
+    <page id="n0">
+      <place id="p_0">
+        <name>
+          <text>p_0</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_2">
+        <name>
+          <text>p_2</text>
+        </name>
+      </place>
+      <place id="p_1">
+        <name>
+          <text>p_1</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_7">
+        <name>
+          <text>p_7</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <transition id="t_6">
+        <name>
+          <text>in_UDP [ветвь 111]</text>
+        </name>
+      </transition>
+      <transition id="t_13">
+        <name>
+          <text>t_13</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="03afc7c0-224b-40fa-a6a3-318773d0abf5"/>
+      </transition>
+      <transition id="t_15">
+        <name>
+          <text>t_15</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5433880d-de92-48df-8819-2404f4dd85e0"/>
+      </transition>
+      <transition id="t_5">
+        <name>
+          <text>in_UDP [ветвь 1001]</text>
+        </name>
+      </transition>
+      <transition id="t_14">
+        <name>
+          <text>in_TCP [ветвь 0100]</text>
+        </name>
+      </transition>
+      <transition id="t_4">
+        <name>
+          <text>in_UDP [ветвь 0]</text>
+        </name>
+      </transition>
+      <transition id="t_0">
+        <name>
+          <text>in_TCP [ветвь 0100]</text>
+        </name>
+      </transition>
+      <transition id="t_8">
+        <name>
+          <text>in_UDP [ветвь 111]</text>
+        </name>
+      </transition>
+      <transition id="t_2">
+        <name>
+          <text>in_TCP [ветвь 0100]</text>
+        </name>
+      </transition>
+      <transition id="t_3">
+        <name>
+          <text>in_TCP [ветвь 10]</text>
+        </name>
+      </transition>
+      <transition id="t_9">
+        <name>
+          <text>in_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_1">
+        <name>
+          <text>t_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d2ebf370-ed71-4a9f-9a4a-20e499382014"/>
+      </transition>
+      <transition id="t_10">
+        <name>
+          <text>t_10</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="319738ad-85e5-4b2f-9239-3aab74153991"/>
+      </transition>
+      <transition id="t_11">
+        <name>
+          <text>out_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <transition id="t_12">
+        <name>
+          <text>in_UDP [ветвь 111]</text>
+        </name>
+      </transition>
+      <transition id="t_7">
+        <name>
+          <text>out_TCP [ветвь 0000]</text>
+        </name>
+      </transition>
+      <arc id="1268304930304" source="t_0" target="p_0"/>
+      <arc id="1268304926848" source="t_8" target="p_1"/>
+      <arc id="1268304928000" source="t_14" target="p_5"/>
+      <arc id="1268304929152" source="p_7" target="t_3"/>
+      <arc id="1268304934912" source="t_6" target="p_6"/>
+      <arc id="1268304936064" source="p_7" target="t_5"/>
+      <arc id="1268304931456" source="t_9" target="p_0"/>
+      <arc id="1268304929296" source="t_4" target="p_0"/>
+      <arc id="1268304930448" source="t_7" target="p_3"/>
+      <arc id="1268304931600" source="p_3" target="t_10"/>
+      <arc id="1268304930592" source="t_1" target="p_0"/>
+      <arc id="1268304931744" source="t_10" target="p_0"/>
+      <arc id="1268304929584" source="t_2" target="p_2"/>
+      <arc id="1268304927280" source="p_5" target="t_13"/>
+      <arc id="1268304930736" source="p_2" target="t_8"/>
+      <arc id="1268304931888" source="t_11" target="p_3"/>
+      <arc id="1268304928576" source="p_6" target="t_15"/>
+      <arc id="1268304930880" source="t_15" target="p_0"/>
+      <arc id="1268304932032" source="p_7" target="t_6"/>
+      <arc id="1268304928720" source="p_7" target="t_2"/>
+      <arc id="1268304936784" source="p_7" target="t_7"/>
+      <arc id="1268304925264" source="t_3" target="p_4"/>
+      <arc id="1268304931024" source="t_5" target="p_0"/>
+      <arc id="1268304930016" source="p_4" target="t_11"/>
+      <arc id="1268304935776" source="t_12" target="p_1"/>
+      <arc id="1268304928864" source="p_7" target="t_4"/>
+      <arc id="1268304931168" source="p_3" target="t_9"/>
+      <arc id="1268304924256" source="p_1" target="t_1"/>
+      <arc id="1268304930160" source="p_1" target="t_0"/>
+      <arc id="1268304927856" source="p_6" target="t_14"/>
+      <arc id="1268304929008" source="p_5" target="t_12"/>
+      <arc id="1268304924400" source="t_13" target="p_0"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="p_0">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

@@ -1,0 +1,173 @@
+{
+  "rows": [
+    {
+      "width": 1,
+      "evaluations": [
+        12,
+        16,
+        16,
+        16
+      ],
+      "rules": [
+        {
+          "parent": "in_TCP",
+          "attribute": "service_group",
+          "value": "mail"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail]",
+          "attribute": "service_group",
+          "value": "web"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail] [service_group=web]",
+          "attribute": "host_same_service_100",
+          "value": "all"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail] [service_group=web] [host_same_service_100=all]",
+          "attribute": "service_other_host_2s",
+          "value": "all"
+        }
+      ],
+      "validation": {
+        "TP": 215,
+        "FP": 218,
+        "FN": 773,
+        "TN": 4377,
+        "recall": 0.21761133603238866,
+        "FPR": 0.04744287268770402,
+        "precision": 0.49653579676674364,
+        "episodes": 11,
+        "total_episodes": 19,
+        "normal_fitness": 0.9898536839423574,
+        "marked_fitness": 0.9579537637193309,
+        "cutoff": 0.870535714286
+      },
+      "test": {
+        "TP": 3138,
+        "FP": 563,
+        "FN": 6121,
+        "TN": 10119,
+        "recall": 0.33891348957770817,
+        "FPR": 0.0527054858640704,
+        "precision": 0.8478789516346933,
+        "episodes": 70,
+        "total_episodes": 140,
+        "normal_fitness": 0.9883772697320916,
+        "marked_fitness": 0.9008995169143328
+      },
+      "evidence": {
+        "pair": {
+          "TP": 52,
+          "FP": 187,
+          "FN": 9207,
+          "TN": 10495,
+          "recall": 0.005616157252403067,
+          "FPR": 0.017506085002808463,
+          "precision": 0.2175732217573222,
+          "episodes": 16,
+          "total_episodes": 140
+        },
+        "matched": 16,
+        "localized": 14,
+        "localized_multi": 14,
+        "localized_ids": [
+          "2/107",
+          "2/109",
+          "2/116",
+          "2/122",
+          "2/127s",
+          "2/43a",
+          "2/44",
+          "2/48a",
+          "2/55",
+          "2/66",
+          "2/68",
+          "2/73",
+          "2/80",
+          "2/89"
+        ]
+      }
+    },
+    {
+      "width": 3,
+      "evaluations": [
+        12,
+        16,
+        16,
+        16
+      ],
+      "rules": [
+        {
+          "parent": "in_TCP",
+          "attribute": "service_group",
+          "value": "mail"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail]",
+          "attribute": "dominant_service",
+          "value": "dispersed"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail] [dominant_service!=dispersed]",
+          "attribute": "peer_port_reuse",
+          "value": "all_distinct"
+        },
+        {
+          "parent": "in_TCP [service_group!=mail] [dominant_service=dispersed]",
+          "attribute": "largest_gap",
+          "value": "2_to_10s"
+        }
+      ],
+      "validation": {
+        "TP": 217,
+        "FP": 220,
+        "FN": 771,
+        "TN": 4375,
+        "recall": 0.21963562753036436,
+        "FPR": 0.04787812840043525,
+        "precision": 0.4965675057208238,
+        "episodes": 12,
+        "total_episodes": 19,
+        "normal_fitness": 0.9904961762613367,
+        "marked_fitness": 0.9523358634855962,
+        "cutoff": 0.885416666667
+      },
+      "test": {
+        "TP": 3285,
+        "FP": 569,
+        "FN": 5974,
+        "TN": 10113,
+        "recall": 0.3547899341181553,
+        "FPR": 0.05326717843100543,
+        "precision": 0.8523611831862999,
+        "episodes": 88,
+        "total_episodes": 140,
+        "normal_fitness": 0.9893755234486978,
+        "marked_fitness": 0.8954739745838046
+      },
+      "evidence": {
+        "pair": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 9259,
+          "TN": 10682,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "precision": null,
+          "episodes": 0,
+          "total_episodes": 140
+        },
+        "matched": 0,
+        "localized": 0,
+        "localized_multi": 0,
+        "localized_ids": []
+      }
+    }
+  ],
+  "archives": {
+    "truth-week1.tar.gz": "09af541a0030ca651622b420cc5ec508f5f9f30d864f64105041d30085902ba3",
+    "truth-week2.tar.gz": "b03a15658e752de619a1e9fe2226a223485a13e4bd3bddd9c5fef0224a6688f3"
+  }
+}

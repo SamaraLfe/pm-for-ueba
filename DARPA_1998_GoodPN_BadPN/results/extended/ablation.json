@@ -1,0 +1,1581 @@
+{
+  "ablation": [
+    {
+      "labels": "original",
+      "noise": 0.05,
+      "tuned": true,
+      "validation": {
+        "TP": 35,
+        "FP": 6,
+        "FN": 953,
+        "TN": 4589,
+        "recall": 0.0354251012145749,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.8536585365853658,
+        "episodes": 9,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.9959136121671366,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3144,
+        "FP": 31,
+        "FN": 6115,
+        "TN": 10651,
+        "recall": 0.3395615077222162,
+        "FPR": 0.0029020782624976597,
+        "precision": 0.990236220472441,
+        "episodes": 30,
+        "total_episodes": 140,
+        "normal_fitness": 0.9997146990599665,
+        "marked_fitness": 0.9530406222623858
+      }
+    },
+    {
+      "labels": "original",
+      "noise": 0.1,
+      "tuned": false,
+      "validation": {
+        "TP": 35,
+        "FP": 6,
+        "FN": 953,
+        "TN": 4589,
+        "recall": 0.0354251012145749,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.8536585365853658,
+        "episodes": 9,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.9959136121671366,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3144,
+        "FP": 31,
+        "FN": 6115,
+        "TN": 10651,
+        "recall": 0.3395615077222162,
+        "FPR": 0.0029020782624976597,
+        "precision": 0.990236220472441,
+        "episodes": 30,
+        "total_episodes": 140,
+        "normal_fitness": 0.9997146990599665,
+        "marked_fitness": 0.9530406222623858
+      }
+    },
+    {
+      "labels": "original",
+      "noise": 0.2,
+      "tuned": false,
+      "validation": {
+        "TP": 35,
+        "FP": 6,
+        "FN": 953,
+        "TN": 4589,
+        "recall": 0.0354251012145749,
+        "FPR": 0.0013057671381936887,
+        "precision": 0.8536585365853658,
+        "episodes": 9,
+        "total_episodes": 19,
+        "normal_fitness": 0.9999220787995349,
+        "marked_fitness": 0.9959136121671366,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3144,
+        "FP": 31,
+        "FN": 6115,
+        "TN": 10651,
+        "recall": 0.3395615077222162,
+        "FPR": 0.0029020782624976597,
+        "precision": 0.990236220472441,
+        "episodes": 30,
+        "total_episodes": 140,
+        "normal_fitness": 0.9997146990599665,
+        "marked_fitness": 0.9530406222623858
+      }
+    },
+    {
+      "labels": "tree",
+      "noise": 0.05,
+      "tuned": false,
+      "validation": {
+        "TP": 40,
+        "FP": 191,
+        "FN": 948,
+        "TN": 4404,
+        "recall": 0.04048582995951417,
+        "FPR": 0.04156692056583243,
+        "precision": 0.17316017316017315,
+        "episodes": 11,
+        "total_episodes": 19,
+        "normal_fitness": 0.9963300837184486,
+        "marked_fitness": 0.9913032406210476,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3464,
+        "FP": 453,
+        "FN": 5795,
+        "TN": 10229,
+        "recall": 0.37412247542931204,
+        "FPR": 0.04240778880359483,
+        "precision": 0.8843502680622926,
+        "episodes": 72,
+        "total_episodes": 140,
+        "normal_fitness": 0.9963396082092812,
+        "marked_fitness": 0.9630265235646218
+      }
+    },
+    {
+      "labels": "tree",
+      "noise": 0.1,
+      "tuned": false,
+      "validation": {
+        "TP": 41,
+        "FP": 216,
+        "FN": 947,
+        "TN": 4379,
+        "recall": 0.04149797570850203,
+        "FPR": 0.0470076169749728,
+        "precision": 0.15953307392996108,
+        "episodes": 11,
+        "total_episodes": 19,
+        "normal_fitness": 0.9968379634467569,
+        "marked_fitness": 0.9956150997838684,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3487,
+        "FP": 580,
+        "FN": 5772,
+        "TN": 10102,
+        "recall": 0.3766065449832595,
+        "FPR": 0.054296948137052985,
+        "precision": 0.8573887386279813,
+        "episodes": 78,
+        "total_episodes": 140,
+        "normal_fitness": 0.9960955041034785,
+        "marked_fitness": 0.9626728916332552
+      }
+    },
+    {
+      "labels": "tree",
+      "noise": 0.2,
+      "tuned": true,
+      "validation": {
+        "TP": 52,
+        "FP": 229,
+        "FN": 936,
+        "TN": 4366,
+        "recall": 0.05263157894736842,
+        "FPR": 0.04983677910772579,
+        "precision": 0.18505338078291814,
+        "episodes": 13,
+        "total_episodes": 19,
+        "normal_fitness": 0.9963331675364444,
+        "marked_fitness": 0.9923967990243421,
+        "cutoff": 0.976744186047
+      },
+      "test": {
+        "TP": 5268,
+        "FP": 537,
+        "FN": 3991,
+        "TN": 10145,
+        "recall": 0.5689599308780646,
+        "FPR": 0.05027148474068527,
+        "precision": 0.9074935400516796,
+        "episodes": 81,
+        "total_episodes": 140,
+        "normal_fitness": 0.9961074339068786,
+        "marked_fitness": 0.9182722373991381
+      }
+    },
+    {
+      "labels": "greedy",
+      "noise": 0.05,
+      "tuned": false,
+      "validation": {
+        "TP": 37,
+        "FP": 72,
+        "FN": 951,
+        "TN": 4523,
+        "recall": 0.03744939271255061,
+        "FPR": 0.015669205658324265,
+        "precision": 0.3394495412844037,
+        "episodes": 10,
+        "total_episodes": 19,
+        "normal_fitness": 0.9987924835487554,
+        "marked_fitness": 0.9959852636786569,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3176,
+        "FP": 231,
+        "FN": 6083,
+        "TN": 10451,
+        "recall": 0.3430176044929258,
+        "FPR": 0.02162516382699869,
+        "precision": 0.9321984150278838,
+        "episodes": 44,
+        "total_episodes": 140,
+        "normal_fitness": 0.9977023566413792,
+        "marked_fitness": 0.9622086036734353
+      }
+    },
+    {
+      "labels": "greedy",
+      "noise": 0.1,
+      "tuned": false,
+      "validation": {
+        "TP": 36,
+        "FP": 70,
+        "FN": 952,
+        "TN": 4525,
+        "recall": 0.03643724696356275,
+        "FPR": 0.015233949945593036,
+        "precision": 0.33962264150943394,
+        "episodes": 9,
+        "total_episodes": 19,
+        "normal_fitness": 0.9988849753877108,
+        "marked_fitness": 0.9962003446503168,
+        "cutoff": 1.0
+      },
+      "test": {
+        "TP": 3175,
+        "FP": 220,
+        "FN": 6084,
+        "TN": 10462,
+        "recall": 0.34290960146884114,
+        "FPR": 0.020595394120951134,
+        "precision": 0.93519882179676,
+        "episodes": 43,
+        "total_episodes": 140,
+        "normal_fitness": 0.9979211827039143,
+        "marked_fitness": 0.9622315543160533
+      }
+    },
+    {
+      "labels": "greedy",
+      "noise": 0.2,
+      "tuned": true,
+      "validation": {
+        "TP": 215,
+        "FP": 218,
+        "FN": 773,
+        "TN": 4377,
+        "recall": 0.21761133603238866,
+        "FPR": 0.04744287268770402,
+        "precision": 0.49653579676674364,
+        "episodes": 11,
+        "total_episodes": 19,
+        "normal_fitness": 0.9898536839423574,
+        "marked_fitness": 0.9579537637193309,
+        "cutoff": 0.870535714286
+      },
+      "test": {
+        "TP": 3138,
+        "FP": 563,
+        "FN": 6121,
+        "TN": 10119,
+        "recall": 0.33891348957770817,
+        "FPR": 0.0527054858640704,
+        "precision": 0.8478789516346933,
+        "episodes": 70,
+        "total_episodes": 140,
+        "normal_fitness": 0.9883772697320916,
+        "marked_fitness": 0.9008995169143328
+      }
+    }
+  ],
+  "diagnostics": {
+    "rows": [
+      {
+        "scheme": "existing",
+        "validation": {
+          "pair": {
+            "TP": 14,
+            "FP": 30,
+            "FN": 974,
+            "TN": 4565,
+            "recall": 0.01417004048582996,
+            "FPR": 0.006528835690968444,
+            "precision": 0.3181818181818182,
+            "episodes": 6,
+            "total_episodes": 19
+          },
+          "matched": 6,
+          "localized": 5,
+          "localized_multi": 1,
+          "localized_ids": [
+            "1/27a",
+            "1/27b",
+            "1/27e",
+            "1/34",
+            "1/39"
+          ]
+        },
+        "patterns": 12,
+        "networks": {
+          "all": {
+            "patterns": 12,
+            "places": 8,
+            "arcs": 32,
+            "visible": 12,
+            "silent": 4
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 0]"
+          ],
+          [
+            "in_UDP [ветвь 1001]"
+          ],
+          [
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 123,
+            "FP": 91,
+            "FN": 9136,
+            "TN": 10591,
+            "recall": 0.013284371962414948,
+            "FPR": 0.00851900393184797,
+            "precision": 0.5747663551401869,
+            "episodes": 39,
+            "total_episodes": 140
+          },
+          "matched": 39,
+          "localized": 21,
+          "localized_multi": 7,
+          "localized_ids": [
+            "2/109",
+            "2/113e",
+            "2/114",
+            "2/122",
+            "2/129s",
+            "2/132",
+            "2/45a",
+            "2/45s",
+            "2/48b",
+            "2/50a",
+            "2/50e",
+            "2/53",
+            "2/55",
+            "2/66",
+            "2/68",
+            "2/73",
+            "2/76e",
+            "2/78",
+            "2/80",
+            "2/87s",
+            "2/91a"
+          ]
+        },
+        "test_by_family": {
+          "dos": 3,
+          "probe": 7,
+          "r2l": 6,
+          "u2r": 5
+        }
+      },
+      {
+        "scheme": "global",
+        "validation": {
+          "pair": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 987,
+            "TN": 4595,
+            "recall": 0.0010121457489878543,
+            "FPR": 0.0,
+            "precision": 1.0,
+            "episodes": 3,
+            "total_episodes": 19
+          },
+          "matched": 3,
+          "localized": 2,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/27b",
+            "1/27e"
+          ]
+        },
+        "patterns": 4,
+        "networks": {
+          "all": {
+            "patterns": 4,
+            "places": 7,
+            "arcs": 18,
+            "visible": 8,
+            "silent": 1
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 1,
+            "FP": 14,
+            "FN": 9258,
+            "TN": 10668,
+            "recall": 0.00010800302408467438,
+            "FPR": 0.001310615989515072,
+            "precision": 0.06666666666666667,
+            "episodes": 1,
+            "total_episodes": 140
+          },
+          "matched": 1,
+          "localized": 0,
+          "localized_multi": 0,
+          "localized_ids": []
+        },
+        "test_by_family": {}
+      },
+      {
+        "scheme": "families",
+        "validation": {
+          "pair": {
+            "TP": 11,
+            "FP": 26,
+            "FN": 977,
+            "TN": 4569,
+            "recall": 0.011133603238866396,
+            "FPR": 0.0056583242655059846,
+            "precision": 0.2972972972972973,
+            "episodes": 2,
+            "total_episodes": 19
+          },
+          "matched": 2,
+          "localized": 2,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/34",
+            "1/39"
+          ]
+        },
+        "patterns": 4,
+        "networks": {
+          "dos": {
+            "patterns": 1,
+            "places": 2,
+            "arcs": 2,
+            "visible": 1,
+            "silent": 0
+          },
+          "probe": {
+            "patterns": 1,
+            "places": 5,
+            "arcs": 8,
+            "visible": 4,
+            "silent": 0
+          },
+          "r2l": {
+            "patterns": 1,
+            "places": 4,
+            "arcs": 6,
+            "visible": 3,
+            "silent": 0
+          },
+          "u2r": {
+            "patterns": 1,
+            "places": 2,
+            "arcs": 2,
+            "visible": 1,
+            "silent": 0
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0101]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 0]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 470,
+            "FP": 51,
+            "FN": 8789,
+            "TN": 10631,
+            "recall": 0.050761421319796954,
+            "FPR": 0.004774386818947762,
+            "precision": 0.9021113243761996,
+            "episodes": 16,
+            "total_episodes": 140
+          },
+          "matched": 16,
+          "localized": 12,
+          "localized_multi": 0,
+          "localized_ids": [
+            "2/109",
+            "2/114",
+            "2/132",
+            "2/134",
+            "2/45s",
+            "2/50b",
+            "2/53",
+            "2/55",
+            "2/66",
+            "2/73",
+            "2/78",
+            "2/80"
+          ]
+        },
+        "test_by_family": {
+          "dos": 3,
+          "probe": 6,
+          "r2l": 2,
+          "u2r": 1
+        }
+      },
+      {
+        "scheme": "global",
+        "validation": {
+          "pair": {
+            "TP": 1,
+            "FP": 4,
+            "FN": 987,
+            "TN": 4591,
+            "recall": 0.0010121457489878543,
+            "FPR": 0.0008705114254624592,
+            "precision": 0.2,
+            "episodes": 3,
+            "total_episodes": 19
+          },
+          "matched": 3,
+          "localized": 2,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/27b",
+            "1/27e"
+          ]
+        },
+        "patterns": 8,
+        "networks": {
+          "all": {
+            "patterns": 8,
+            "places": 8,
+            "arcs": 26,
+            "visible": 9,
+            "silent": 4
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 1,
+            "FP": 21,
+            "FN": 9258,
+            "TN": 10661,
+            "recall": 0.00010800302408467438,
+            "FPR": 0.001965923984272608,
+            "precision": 0.045454545454545456,
+            "episodes": 1,
+            "total_episodes": 140
+          },
+          "matched": 1,
+          "localized": 0,
+          "localized_multi": 0,
+          "localized_ids": []
+        },
+        "test_by_family": {}
+      },
+      {
+        "scheme": "families",
+        "validation": {
+          "pair": {
+            "TP": 25,
+            "FP": 123,
+            "FN": 963,
+            "TN": 4472,
+            "recall": 0.025303643724696356,
+            "FPR": 0.02676822633297062,
+            "precision": 0.16891891891891891,
+            "episodes": 5,
+            "total_episodes": 19
+          },
+          "matched": 5,
+          "localized": 5,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/26",
+            "1/30",
+            "1/34",
+            "1/37",
+            "1/39"
+          ]
+        },
+        "patterns": 8,
+        "networks": {
+          "dos": {
+            "patterns": 2,
+            "places": 2,
+            "arcs": 4,
+            "visible": 2,
+            "silent": 0
+          },
+          "probe": {
+            "patterns": 2,
+            "places": 5,
+            "arcs": 10,
+            "visible": 5,
+            "silent": 0
+          },
+          "r2l": {
+            "patterns": 2,
+            "places": 4,
+            "arcs": 8,
+            "visible": 3,
+            "silent": 1
+          },
+          "u2r": {
+            "patterns": 2,
+            "places": 2,
+            "arcs": 4,
+            "visible": 2,
+            "silent": 0
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0001]"
+          ],
+          [
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 0101]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 0]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 1449,
+            "FP": 265,
+            "FN": 7810,
+            "TN": 10417,
+            "recall": 0.15649638189869317,
+            "FPR": 0.024808088372963864,
+            "precision": 0.8453908984830805,
+            "episodes": 60,
+            "total_episodes": 140
+          },
+          "matched": 60,
+          "localized": 41,
+          "localized_multi": 0,
+          "localized_ids": [
+            "2/107",
+            "2/109",
+            "2/110",
+            "2/111",
+            "2/112",
+            "2/114",
+            "2/115",
+            "2/117",
+            "2/119",
+            "2/120",
+            "2/121",
+            "2/122",
+            "2/128a",
+            "2/129b",
+            "2/130a",
+            "2/132",
+            "2/134",
+            "2/141a",
+            "2/147s",
+            "2/42a",
+            "2/43a",
+            "2/43b",
+            "2/44",
+            "2/45s",
+            "2/49",
+            "2/50b",
+            "2/53",
+            "2/55",
+            "2/64",
+            "2/65",
+            "2/66",
+            "2/68",
+            "2/71a",
+            "2/73",
+            "2/75s",
+            "2/78",
+            "2/80",
+            "2/83",
+            "2/87b",
+            "2/88",
+            "2/97b"
+          ]
+        },
+        "test_by_family": {
+          "dos": 11,
+          "probe": 10,
+          "r2l": 10,
+          "u2r": 10
+        }
+      },
+      {
+        "scheme": "global",
+        "validation": {
+          "pair": {
+            "TP": 12,
+            "FP": 39,
+            "FN": 976,
+            "TN": 4556,
+            "recall": 0.012145748987854251,
+            "FPR": 0.008487486398258977,
+            "precision": 0.23529411764705882,
+            "episodes": 5,
+            "total_episodes": 19
+          },
+          "matched": 5,
+          "localized": 4,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/27b",
+            "1/27e",
+            "1/34",
+            "1/39"
+          ]
+        },
+        "patterns": 12,
+        "networks": {
+          "all": {
+            "patterns": 12,
+            "places": 8,
+            "arcs": 34,
+            "visible": 12,
+            "silent": 5
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 0101]"
+          ],
+          [
+            "in_TCP [ветвь 10]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 0]"
+          ],
+          [
+            "in_UDP [ветвь 1001]"
+          ],
+          [
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 478,
+            "FP": 105,
+            "FN": 8781,
+            "TN": 10577,
+            "recall": 0.05162544551247435,
+            "FPR": 0.009829619921363041,
+            "precision": 0.8198970840480274,
+            "episodes": 23,
+            "total_episodes": 140
+          },
+          "matched": 23,
+          "localized": 16,
+          "localized_multi": 0,
+          "localized_ids": [
+            "2/109",
+            "2/114",
+            "2/122",
+            "2/132",
+            "2/134",
+            "2/45a",
+            "2/45s",
+            "2/48b",
+            "2/50b",
+            "2/53",
+            "2/55",
+            "2/66",
+            "2/68",
+            "2/73",
+            "2/78",
+            "2/80"
+          ]
+        },
+        "test_by_family": {
+          "dos": 3,
+          "probe": 8,
+          "r2l": 3,
+          "u2r": 2
+        }
+      },
+      {
+        "scheme": "families",
+        "validation": {
+          "pair": {
+            "TP": 25,
+            "FP": 128,
+            "FN": 963,
+            "TN": 4467,
+            "recall": 0.025303643724696356,
+            "FPR": 0.027856365614798696,
+            "precision": 0.16339869281045752,
+            "episodes": 5,
+            "total_episodes": 19
+          },
+          "matched": 5,
+          "localized": 5,
+          "localized_multi": 0,
+          "localized_ids": [
+            "1/26",
+            "1/30",
+            "1/34",
+            "1/37",
+            "1/39"
+          ]
+        },
+        "patterns": 10,
+        "networks": {
+          "dos": {
+            "patterns": 2,
+            "places": 2,
+            "arcs": 4,
+            "visible": 2,
+            "silent": 0
+          },
+          "probe": {
+            "patterns": 3,
+            "places": 7,
+            "arcs": 16,
+            "visible": 7,
+            "silent": 1
+          },
+          "r2l": {
+            "patterns": 3,
+            "places": 4,
+            "arcs": 10,
+            "visible": 3,
+            "silent": 2
+          },
+          "u2r": {
+            "patterns": 2,
+            "places": 2,
+            "arcs": 4,
+            "visible": 2,
+            "silent": 0
+          }
+        },
+        "sequences": [
+          [
+            "in_TCP [ветвь 0001]"
+          ],
+          [
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ],
+          [
+            "in_TCP [ветвь 0101]"
+          ],
+          [
+            "in_TCP [ветвь 10]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]"
+          ],
+          [
+            "in_TCP [ветвь 10]",
+            "out_TCP [ветвь 0000]",
+            "in_TCP [ветвь 0000]"
+          ],
+          [
+            "in_UDP [ветвь 0]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]"
+          ],
+          [
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]",
+            "in_UDP [ветвь 111]",
+            "in_TCP [ветвь 0100]"
+          ]
+        ],
+        "test": {
+          "pair": {
+            "TP": 1450,
+            "FP": 286,
+            "FN": 7809,
+            "TN": 10396,
+            "recall": 0.15660438492277784,
+            "FPR": 0.026774012357236473,
+            "precision": 0.8352534562211982,
+            "episodes": 61,
+            "total_episodes": 140
+          },
+          "matched": 61,
+          "localized": 41,
+          "localized_multi": 0,
+          "localized_ids": [
+            "2/107",
+            "2/109",
+            "2/110",
+            "2/111",
+            "2/112",
+            "2/114",
+            "2/115",
+            "2/117",
+            "2/119",
+            "2/120",
+            "2/121",
+            "2/122",
+            "2/128a",
+            "2/129b",
+            "2/130a",
+            "2/132",
+            "2/134",
+            "2/141a",
+            "2/147s",
+            "2/42a",
+            "2/43a",
+            "2/43b",
+            "2/44",
+            "2/45s",
+            "2/49",
+            "2/50b",
+            "2/53",
+            "2/55",
+            "2/64",
+            "2/65",
+            "2/66",
+            "2/68",
+            "2/71a",
+            "2/73",
+            "2/75s",
+            "2/78",
+            "2/80",
+            "2/83",
+            "2/87b",
+            "2/88",
+            "2/97b"
+          ]
+        },
+        "test_by_family": {
+          "dos": 11,
+          "probe": 10,
+          "r2l": 10,
+          "u2r": 10
+        }
+      }
+    ],
+    "selected": {
+      "existing": 0,
+      "global": 5,
+      "families": 2
+    },
+    "eligible_by_family": {
+      "dos": 2,
+      "probe": 8,
+      "r2l": 3,
+      "u2r": 2
+    }
+  },
+  "holdout": [
+    {
+      "name": "apache2",
+      "family": "dos",
+      "test_episodes": 2,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 0,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 0,
+        "matched": 0,
+        "localized": 0,
+        "FP": 481,
+        "FPR": 0.045029020782624975
+      }
+    },
+    {
+      "name": "eject",
+      "family": "u2r",
+      "test_episodes": 4,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 1,
+      "seen": {
+        "detected": 3,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 0,
+        "matched": 0,
+        "localized": 0,
+        "FP": 463,
+        "FPR": 0.04334394308181989
+      }
+    },
+    {
+      "name": "format",
+      "family": "u2r",
+      "test_episodes": 3,
+      "training_episodes_removed": 2,
+      "validation_traces_removed": 1,
+      "seen": {
+        "detected": 1,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 1,
+        "matched": 0,
+        "localized": 0,
+        "FP": 500,
+        "FPR": 0.046807713911252574
+      }
+    },
+    {
+      "name": "neptune",
+      "family": "dos",
+      "test_episodes": 2,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 21,
+      "seen": {
+        "detected": 2,
+        "matched": 1,
+        "localized": 1,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 2,
+        "matched": 1,
+        "localized": 1,
+        "FP": 531,
+        "FPR": 0.04970979217375023
+      }
+    },
+    {
+      "name": "nmap",
+      "family": "probe",
+      "test_episodes": 2,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 197,
+      "seen": {
+        "detected": 2,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 2,
+        "matched": 2,
+        "localized": 2,
+        "FP": 757,
+        "FPR": 0.0708668788616364
+      }
+    },
+    {
+      "name": "pod",
+      "family": "dos",
+      "test_episodes": 4,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 20,
+      "seen": {
+        "detected": 4,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 4,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      }
+    },
+    {
+      "name": "portsweep",
+      "family": "probe",
+      "test_episodes": 4,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 4,
+        "matched": 4,
+        "localized": 4,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 4,
+        "matched": 4,
+        "localized": 4,
+        "FP": 555,
+        "FPR": 0.051956562441490356
+      }
+    },
+    {
+      "name": "ps-b",
+      "family": "u2r",
+      "test_episodes": 4,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 2,
+        "matched": 2,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 3,
+        "matched": 3,
+        "localized": 3,
+        "FP": 562,
+        "FPR": 0.0526118704362479
+      }
+    },
+    {
+      "name": "ps-s",
+      "family": "u2r",
+      "test_episodes": 4,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 2,
+        "matched": 2,
+        "localized": 2,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 3,
+        "matched": 3,
+        "localized": 2,
+        "FP": 562,
+        "FPR": 0.0526118704362479
+      }
+    },
+    {
+      "name": "satan",
+      "family": "probe",
+      "test_episodes": 3,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 1,
+      "seen": {
+        "detected": 3,
+        "matched": 1,
+        "localized": 1,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 3,
+        "matched": 0,
+        "localized": 0,
+        "FP": 522,
+        "FPR": 0.04886725332334769
+      }
+    },
+    {
+      "name": "sendmail-b",
+      "family": "r2l",
+      "test_episodes": 5,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 3,
+        "matched": 2,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 3,
+        "matched": 0,
+        "localized": 0,
+        "FP": 510,
+        "FPR": 0.04774386818947762
+      }
+    },
+    {
+      "name": "sendmail-e",
+      "family": "r2l",
+      "test_episodes": 5,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 3,
+        "matched": 2,
+        "localized": 2,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 3,
+        "matched": 0,
+        "localized": 0,
+        "FP": 510,
+        "FPR": 0.04774386818947762
+      }
+    },
+    {
+      "name": "smurf",
+      "family": "dos",
+      "test_episodes": 3,
+      "training_episodes_removed": 2,
+      "validation_traces_removed": 1,
+      "seen": {
+        "detected": 3,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 1,
+        "matched": 0,
+        "localized": 0,
+        "FP": 478,
+        "FPR": 0.04474817449915746
+      }
+    },
+    {
+      "name": "xterm",
+      "family": "u2r",
+      "test_episodes": 7,
+      "training_episodes_removed": 1,
+      "validation_traces_removed": 0,
+      "seen": {
+        "detected": 0,
+        "matched": 0,
+        "localized": 0,
+        "FP": 537,
+        "FPR": 0.05027148474068527
+      },
+      "held_out": {
+        "detected": 0,
+        "matched": 0,
+        "localized": 0,
+        "FP": 442,
+        "FPR": 0.04137801909754728
+      }
+    }
+  ],
+  "rolling": [
+    {
+      "day": "wednesday",
+      "results": {
+        "original": {
+          "TP": 4,
+          "FP": 2,
+          "FN": 211,
+          "TN": 2373,
+          "recall": 0.018604651162790697,
+          "FPR": 0.0008421052631578948,
+          "precision": 0.6666666666666666,
+          "episodes": 1,
+          "total_episodes": 9,
+          "normal_fitness": 0.9997192982456143,
+          "marked_fitness": 0.9987541528239163,
+          "cutoff": 1.0
+        },
+        "tree": {
+          "TP": 5,
+          "FP": 65,
+          "FN": 210,
+          "TN": 2310,
+          "recall": 0.023255813953488372,
+          "FPR": 0.02736842105263158,
+          "precision": 0.07142857142857142,
+          "episodes": 4,
+          "total_episodes": 9,
+          "normal_fitness": 0.9622711129846581,
+          "marked_fitness": 0.8861335785838232,
+          "cutoff": 0.826388888889
+        }
+      }
+    },
+    {
+      "day": "thursday",
+      "results": {
+        "original": {
+          "TP": 24,
+          "FP": 1,
+          "FN": 433,
+          "TN": 2273,
+          "recall": 0.0525164113785558,
+          "FPR": 0.00043975373790677223,
+          "precision": 0.96,
+          "episodes": 7,
+          "total_episodes": 12,
+          "normal_fitness": 0.9999725153913809,
+          "marked_fitness": 0.9916242496520021,
+          "cutoff": 1.0
+        },
+        "tree": {
+          "TP": 30,
+          "FP": 106,
+          "FN": 427,
+          "TN": 2168,
+          "recall": 0.06564551422319474,
+          "FPR": 0.04661389621811785,
+          "precision": 0.22058823529411764,
+          "episodes": 10,
+          "total_episodes": 12,
+          "normal_fitness": 0.9966644321787608,
+          "marked_fitness": 0.9908487574159387,
+          "cutoff": 1.0
+        }
+      }
+    },
+    {
+      "day": "friday",
+      "results": {
+        "original": {
+          "TP": 11,
+          "FP": 55,
+          "FN": 520,
+          "TN": 2266,
+          "recall": 0.02071563088512241,
+          "FPR": 0.023696682464454975,
+          "precision": 0.16666666666666666,
+          "episodes": 2,
+          "total_episodes": 7,
+          "normal_fitness": 0.998413436497835,
+          "marked_fitness": 0.999495994685838,
+          "cutoff": 1.0
+        },
+        "tree": {
+          "TP": 367,
+          "FP": 115,
+          "FN": 164,
+          "TN": 2206,
+          "recall": 0.6911487758945386,
+          "FPR": 0.049547608789314954,
+          "precision": 0.7614107883817427,
+          "episodes": 3,
+          "total_episodes": 7,
+          "normal_fitness": 0.9816525768397475,
+          "marked_fitness": 0.8011967391639963,
+          "cutoff": 0.894736842105
+        }
+      }
+    }
+  ],
+  "archives": {
+    "truth-week1.tar.gz": "09af541a0030ca651622b420cc5ec508f5f9f30d864f64105041d30085902ba3",
+    "truth-week2.tar.gz": "b03a15658e752de619a1e9fe2226a223485a13e4bd3bddd9c5fef0224a6688f3"
+  },
+  "audit": {
+    "validation": {
+      "cases": 5583,
+      "marked": 988,
+      "incidents": 19,
+      "steps": 11011,
+      "median_steps": 1,
+      "max_steps": 81
+    },
+    "train": {
+      "cases": 7431,
+      "marked": 239,
+      "incidents": 24,
+      "steps": 14388,
+      "median_steps": 1,
+      "max_steps": 159
+    },
+    "test": {
+      "cases": 19941,
+      "marked": 9259,
+      "incidents": 140,
+      "steps": 34365,
+      "median_steps": 1,
+      "max_steps": 229
+    }
+  }
+}
