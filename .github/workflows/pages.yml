@@ -1,0 +1,67 @@
+name: Publish research reports
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Проверка отчётов и подготовка сайта
+        shell: bash
+        run: |
+          mkdir site
+          cp .github/reports.html site/index.html
+          cp -R experiments review site/
+          cp README.md site/
+
+          # Сохраняем адреса отчётов, опубликованные до переноса экспериментов.
+          publish_report() {
+            local folder="$1" previous="$2"
+            python3 -B "site/experiments/$folder/verify.py"
+            mkdir "site/$previous"
+            local target="../experiments/$folder/report.html"
+            cat > "site/$previous/report.html" <<HTML
+          <!doctype html>
+          <html lang="ru">
+          <meta charset="utf-8">
+          <title>Переход к отчёту</title>
+          <link rel="canonical" href="$target">
+          <meta http-equiv="refresh" content="0;url=$target">
+          <script>location.replace("$target" + location.search + location.hash)</script>
+          <a href="$target">Открыть отчёт</a>
+          </html>
+          HTML
+          }
+
+          publish_report aggregation DARPA_detection_experiment
+          publish_report features DARPA_detection_feature_experiment
+          publish_report good_bad DARPA_1998_GoodPN_BadPN
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
